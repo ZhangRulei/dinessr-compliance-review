@@ -1,0 +1,4674 @@
+{
+ "sources": {
+  "01 黛莱皙单品清单.xlsx": "b2748713e16d55b37584c0423fb00a2339db2e63bd9565866d8b75e16a6a83f4",
+  "02 千川审核规则原文选编.docx": "ade310d83b1f8462c0e2a6bc2bc10d73331c6e09b33d1b4c9bd150178c4b6a9e",
+  "03 历史卡审规则与踩坑点.docx": "a9732e555b83d600e094236b30d66f100c567defd6f6548a4272b3d675e2f546"
+ },
+ "products": [
+  {
+   "row": 2,
+   "name": "黛莱皙奢雅柔雾口红01向晚玫瑰",
+   "number": "苏G妆网备字2024000944",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、美容修饰、抗皱",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1408099476299579392&gb=G"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "黛莱皙美白淡斑抗皱精华水",
+   "number": "国妆特字20247963",
+   "category": "祛斑美白类",
+   "source": "标签样稿",
+   "claims": "",
+   "pending_text": "",
+   "note": "注册页无摘要链接\n标签样稿写有“抗皱/美白/细腻/淡纹”",
+   "origin": "单品与套组重复",
+   "related_rows": "第18行 美白淡斑抗皱精华礼盒",
+   "urls": [
+    "https://datasearch.nmpa.gov.cn/datasearch/other-info.html?nmpa=dXJsPWZmODA4MDgxODA0NjUwMmYwMTgwZjkzNGY2ODczZjc4L2RldGFpbC5odG1sJmlkPWRiYTgxYTIwNTI3ZTExZjFiYTQ2ODc2MDNhNDAyZGUxJml0ZW1JZD1mZjgwODA4MTgwNDY1MDJmMDE4MGY5MzRmNjg3M2Y3OA==",
+    "https://datasearch.nmpa.gov.cn/datasearch/preview-pdf.html?url=https://datasearch.nmpa.gov.cn/datasearch/attach/upload/HZP_TSCP/CPBQYG/2026-10/2026-10-09/tagInfobd56f690055811f12b7c0d4c6675a555_20260515130137279.pdf"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "黛莱皙钥金神香草紧致拍拍乳",
+   "number": "国妆网备进字（沪）2024006386",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/jkcx/gxxcJK.html?prodId=1283404343428513792&gb=J"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "黛莱皙钥金神香草紧致拍拍乳（二代）",
+   "number": "国妆网备进字（沪）2024007108",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/jkcx/gxxcJK.html?prodId=1572190116791713792&gb=J"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "黛莱皙胶原紧致抗皱次抛精华液",
+   "number": "苏G妆网备字2024004517",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "修护、保湿、抗皱、紧致、舒缓",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1550173215517573120&gb=G"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "黛莱皙晶彩无瑕持妆粉霜自然色",
+   "number": "苏G妆网备字2024010216",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、美容修饰",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1384124350927470592&gb=G"
+   ]
+  },
+  {
+   "row": 8,
+   "name": "黛莱皙木兰氨基酸型洁面慕斯",
+   "number": "苏G妆网备字2024000694",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "清洁、保湿",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1549734016255524864&gb=G"
+   ]
+  },
+  {
+   "row": 9,
+   "name": "黛莱晳植萃婴儿洗发沐浴露（二合一）",
+   "number": "沪G妆网备字2025018147",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "清洁",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1448674730411294720&gb=G"
+   ]
+  },
+  {
+   "row": 10,
+   "name": "黛莱皙氨基酸嫩肌洁面乳（二代）",
+   "number": "沪G妆网备字2021511530",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "清洁、保湿、控油",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1434945648100114432&gb=G"
+   ]
+  },
+  {
+   "row": 11,
+   "name": "黛莱皙水光抗皱精油蜜",
+   "number": "苏G妆网备字2026002112",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "修护、保湿、抗皱、紧致、舒缓",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1571826498229239808&gb=G"
+   ]
+  },
+  {
+   "row": 12,
+   "name": "DINESSR黛莱皙璨金焕采多肽抗皱精华面膜",
+   "number": "苏G妆网备字2025000811",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1343891438017970176&gb=G"
+   ]
+  },
+  {
+   "row": 13,
+   "name": "黛莱皙精研抗皱精华霜",
+   "number": "沪G妆网备字2025013739",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致、舒缓",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1390356565696970752&gb=G"
+   ]
+  },
+  {
+   "row": 14,
+   "name": "黛莱皙美白抗皱面膜",
+   "number": "国妆特字20255173",
+   "category": "祛斑美白类",
+   "source": "特殊摘要",
+   "claims": "祛斑美白、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpsys.nidc.org.cn/hzpGS/ShowGsInfo?LX=1&ID=3d5699c0904a11efe8c1fb4569f36d40"
+   ]
+  },
+  {
+   "row": 15,
+   "name": "黛莱皙肌源赋活美白祛斑面贴膜",
+   "number": "国妆特字G20190514",
+   "category": "祛斑美白类",
+   "source": "仅注册类别",
+   "claims": "",
+   "pending_text": "",
+   "note": "已核注册类别\n面贴膜包装未列完整功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://datasearch.nmpa.gov.cn/datasearch/other-info.html?nmpa=dXJsPWZmODA4MDgxODA0NjUwMmYwMTgwZjkzNGY2ODczZjc4L2RldGFpbC5odG1sJmlkPWIwNDdhYzMwNDI1MzExZWUzOWQwZmNmODA0NmJjOTM4Jml0ZW1JZD1mZjgwODA4MTgwNDY1MDJmMDE4MGY5MzRmNjg3M2Y3OA==",
+    "https://hzpsys.nidc.org.cn/hzpGS/ShowGsInfo?ID=81ae93e1e3d311ed3795c26ce1ddcdc4&LX=4"
+   ]
+  },
+  {
+   "row": 16,
+   "name": "黛莱皙舒缓修护草本精萃精华霜",
+   "number": "沪G妆网备字2023002537",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "修护、保湿、舒缓、控油",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1438844929135607808&gb=G"
+   ]
+  },
+  {
+   "row": 17,
+   "name": "黛莱皙蜂皇浆胶原抗皱精华水",
+   "number": "苏G妆网备字2024011863",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致、舒缓",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1562499605252276224&gb=G"
+   ]
+  },
+  {
+   "row": 18,
+   "name": "黛莱皙酵母金珍珠精华气垫霜",
+   "number": "沪G妆网备字2024024916",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、美容修饰、抗皱、紧致、控油",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1546821057543929856&gb=G"
+   ]
+  },
+  {
+   "row": 19,
+   "name": "黛莱皙兰花赋活紧致抗皱生机精华面霜",
+   "number": "苏G妆网备字2025005274",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1466063649280884736&gb=G"
+   ]
+  },
+  {
+   "row": 20,
+   "name": "黛莱皙麒麟竭紧致精华霜",
+   "number": "沪G妆网备字2026011500",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致、舒缓",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1544368507968290816&gb=G"
+   ]
+  },
+  {
+   "row": 21,
+   "name": "黛莱皙抗皱紧致冻干精华液（二代）",
+   "number": "沪G妆网备字2023009290",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1237043834471317504&gb=G"
+   ]
+  },
+  {
+   "row": 22,
+   "name": "黛莱皙三萃抗皱眼部精华油",
+   "number": "沪G妆网备字2025013504",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1554436238721679360&gb=G"
+   ]
+  },
+  {
+   "row": 23,
+   "name": "黛莱皙丝柔定妆蜜粉",
+   "number": "苏G妆网备字2024006518",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "美容修饰",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1289950280061812736&gb=G"
+   ]
+  },
+  {
+   "row": 24,
+   "name": "黛莱皙丝绒唇釉103女神宝藏红棕",
+   "number": "苏G妆网备字2024001137",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "美容修饰",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1202180882924830720&gb=G"
+   ]
+  },
+  {
+   "row": 25,
+   "name": "黛莱皙五效合一精华喷雾",
+   "number": "沪G妆网备字2026006181",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "修护、保湿、抗皱、紧致、舒缓",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1507042247516880896&gb=G"
+   ]
+  },
+  {
+   "row": 26,
+   "name": "黛莱皙保湿修护芦荟精华凝胶",
+   "number": "沪G妆网备字2022005107",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "滋养、修护、保湿、舒缓",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1511019461392465920&gb=G"
+   ]
+  },
+  {
+   "row": 27,
+   "name": "黛莱皙兰萃紧致精华油",
+   "number": "苏G妆网备字2025008166",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "修护、保湿、抗皱、紧致、舒缓",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1569456538395869184&gb=G"
+   ]
+  },
+  {
+   "row": 28,
+   "name": "黛莱皙净透精华氨基酸洁面乳",
+   "number": "沪G妆网备字2025019769",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "清洁、保湿",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1435562621230120960&gb=G"
+   ]
+  },
+  {
+   "row": 29,
+   "name": "黛莱皙凝润轻抚护手霜",
+   "number": "沪G妆网备字2023021216",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "滋养、保湿、芳香",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1454158817825652736&gb=G"
+   ]
+  },
+  {
+   "row": 30,
+   "name": "黛莱皙双萃多维抗皱油膜",
+   "number": "沪G妆网备字2026002677",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1479426906192347136&gb=G"
+   ]
+  },
+  {
+   "row": 31,
+   "name": "黛莱皙嘭嘭紧致拉丝霜",
+   "number": "沪G妆网备字2026000604",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致、舒缓",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1463477156553162752&gb=G"
+   ]
+  },
+  {
+   "row": 32,
+   "name": "黛莱皙娇嫩臻雅身体精粹乳",
+   "number": "沪G妆网备字2023022757",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、芳香、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1455891428298194944&gb=G"
+   ]
+  },
+  {
+   "row": 33,
+   "name": "黛莱皙密罗木紧致抗皱精油蜜",
+   "number": "苏G妆网备字2025005020",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1487113776065937408&gb=G"
+   ]
+  },
+  {
+   "row": 34,
+   "name": "黛莱皙晨露沁肌沐浴露",
+   "number": "沪G妆网备字2025011019",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "清洁、保湿、芳香",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1457697930881269760&gb=G"
+   ]
+  },
+  {
+   "row": 35,
+   "name": "黛莱皙木兰多肽抗皱撕拉面膜",
+   "number": "苏G妆网备字2024011719",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1324693547525341184&gb=G"
+   ]
+  },
+  {
+   "row": 36,
+   "name": "黛莱皙木兰柔光素肌精华粉底液01象牙色",
+   "number": "苏G妆网备字2024003953",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、美容修饰",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1270412433168531456&gb=G"
+   ]
+  },
+  {
+   "row": 37,
+   "name": "黛莱皙木兰氨基酸型洁面乳",
+   "number": "苏G妆网备字2024000652",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "清洁、保湿",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1580245649121607680&gb=G"
+   ]
+  },
+  {
+   "row": 38,
+   "name": "黛莱皙木兰紧致精华气垫霜02自然色",
+   "number": "苏G妆网备字2025002317",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、美容修饰、紧致、控油",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1558493602206711808&gb=G"
+   ]
+  },
+  {
+   "row": 39,
+   "name": "黛莱皙水光抗皱紧致面膜",
+   "number": "沪G妆网备字2026002676",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1471164948150222848&gb=G"
+   ]
+  },
+  {
+   "row": 40,
+   "name": "黛莱皙水光无瑕抗皱粉底棒（二代）",
+   "number": "沪G妆网备字2025020576",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、美容修饰、抗皱、紧致、舒缓",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1544347183979954176&gb=G"
+   ]
+  },
+  {
+   "row": 41,
+   "name": "黛莱皙水光滋养修护发膜",
+   "number": "苏G妆网备字2025004689",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "滋养、修护、保湿、护发",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1432305837774209024&gb=G"
+   ]
+  },
+  {
+   "row": 42,
+   "name": "黛莱皙水光焕颜精油液",
+   "number": "苏G妆网备字2026002114",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "修护、保湿、抗皱、紧致、舒缓",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1580168067915186176&gb=G"
+   ]
+  },
+  {
+   "row": 43,
+   "name": "黛莱皙水润滢透舒怡防晒蜜 SPF50+ PA+++",
+   "number": "国妆特进字20240206",
+   "category": "祛斑美白类(仅具物理遮盖作用), 防晒类(SPF50+,浴后SPF32,PA+++)",
+   "source": "标签样稿",
+   "claims": "",
+   "pending_text": "",
+   "note": "功效摘要待查\n标签样稿标注 SPF50+ PA+++，浴后 SPF32",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://datasearch.nmpa.gov.cn/datasearch/other-info.html?nmpa=dXJsPWZmODA4MDgxODA0NjUwMmYwMTgwZjk1MTljMTU0MTgxL2RldGFpbC5odG1sJmlkPWY0ZGQzZTIwZmJiMDExZWVkMjA1NjVmMjYyYWJjODRiJml0ZW1JZD1mZjgwODA4MTgwNDY1MDJmMDE4MGY5NTE5YzE1NDE4MQ==",
+    "https://datasearch.nmpa.gov.cn/datasearch/preview-pdf.html?url=https://datasearch.nmpa.gov.cn/datasearch/attach/upload/HZP_TSCP/CPBQYG/2026-09/2026-09-25/tagInfodca593c03b0811ee0072535d8e2f5f96_20240416134104487.pdf"
+   ]
+  },
+  {
+   "row": 44,
+   "name": "黛莱皙水润隔离控油凝时妆前乳",
+   "number": "沪G妆网备字2025011016",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、美容修饰、抗皱、紧致、控油",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1367603147475779584&gb=G"
+   ]
+  },
+  {
+   "row": 45,
+   "name": "黛莱皙深海鱼子酱抗皱眼霜",
+   "number": "沪G妆网备字2022003530",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "修护、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1542095170185461760&gb=G"
+   ]
+  },
+  {
+   "row": 46,
+   "name": "黛莱皙焕能营养精华液",
+   "number": "苏G妆网备字2026002113",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "修护、保湿、抗皱、紧致、舒缓",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1570374888881913856&gb=G"
+   ]
+  },
+  {
+   "row": 47,
+   "name": "黛莱皙玫瑰焕采身体素颜霜",
+   "number": "苏G妆网备字2025004780",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、美容修饰、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1399709376029130752&gb=G"
+   ]
+  },
+  {
+   "row": 48,
+   "name": "黛莱皙玻色因紧致精华油霜",
+   "number": "沪G妆网备字2026004371",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1491747850256646144&gb=G"
+   ]
+  },
+  {
+   "row": 49,
+   "name": "黛莱皙百脉根清痘净肤精华液（二代）",
+   "number": "沪G妆网备字2023000155",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "祛痘、修护、保湿、控油",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1217850249964421120&gb=G"
+   ]
+  },
+  {
+   "row": 50,
+   "name": "黛莱皙精研抗皱精华油霜",
+   "number": "沪G妆网备字2025017939",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1422595987641204736&gb=G"
+   ]
+  },
+  {
+   "row": 51,
+   "name": "黛莱皙美白淡斑抗皱精华乳",
+   "number": "国妆特字20247959",
+   "category": "祛斑美白类",
+   "source": "标签样稿",
+   "claims": "",
+   "pending_text": "祛斑/美白/抗皱/紧肤",
+   "note": "已查到功效",
+   "origin": "单品与套组重复",
+   "related_rows": "第18行 美白淡斑抗皱精华礼盒\n第59行 美白淡斑抗皱水乳组合",
+   "urls": [
+    "https://datasearch.nmpa.gov.cn/datasearch/other-info.html?nmpa=dXJsPWZmODA4MDgxODA0NjUwMmYwMTgwZjkzNGY2ODczZjc4L2RldGFpbC5odG1sJmlkPTU4OGZiMGMwMmE0NDExZjA5OTdmMjAyYzgxNzVkZmY2Jml0ZW1JZD1mZjgwODA4MTgwNDY1MDJmMDE4MGY5MzRmNjg3M2Y3OA==",
+    "https://datasearch.nmpa.gov.cn/datasearch/preview-pdf.html?url=https://datasearch.nmpa.gov.cn/datasearch/attach/upload/HZP_TSCP/CPBQYG/2026-10/2026-10-31/tagInfo8d33c840cc9111efc9f5ec1271af4327_20250506153246800.pdf"
+   ]
+  },
+  {
+   "row": 52,
+   "name": "黛莱皙美白淡斑抗皱精华露",
+   "number": "国妆特字20247956",
+   "category": "祛斑美白类",
+   "source": "标签样稿",
+   "claims": "",
+   "pending_text": "祛斑/美白/细腻/平滑",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://datasearch.nmpa.gov.cn/datasearch/other-info.html?nmpa=dXJsPWZmODA4MDgxODA0NjUwMmYwMTgwZjkzNGY2ODczZjc4L2RldGFpbC5odG1sJmlkPWQ0NzM1ZDkwMWI3NTExZjE5YjhhMjkxYjVjNThjYjUxJml0ZW1JZD1mZjgwODA4MTgwNDY1MDJmMDE4MGY5MzRmNjg3M2Y3OA==",
+    "https://datasearch.nmpa.gov.cn/datasearch/preview-pdf.html?url=https://datasearch.nmpa.gov.cn/datasearch/attach/upload/HZP_TSCP/CPBQYG/2026-09/2026-09-30/tagInfo7ca80190a63811f08c9a0ee099974c87_20260306155427662.pdf"
+   ]
+  },
+  {
+   "row": 53,
+   "name": "黛莱皙美白祛斑精华乳霜",
+   "number": "国妆特字202510656",
+   "category": "祛斑美白类",
+   "source": "标签样稿",
+   "claims": "",
+   "pending_text": "改善肤色不均，淡化斑点",
+   "note": "已查到功效",
+   "origin": "单品与套组重复",
+   "related_rows": "第17行 美白淡斑抗皱精华套组",
+   "urls": [
+    "https://datasearch.nmpa.gov.cn/datasearch/other-info.html?nmpa=dXJsPWZmODA4MDgxODA0NjUwMmYwMTgwZjkzNGY2ODczZjc4L2RldGFpbC5odG1sJmlkPTVhYmQxZjEwODk4NzExZjFlY2FkNzk2NzhmYWNiZjVmJml0ZW1JZD1mZjgwODA4MTgwNDY1MDJmMDE4MGY5MzRmNjg3M2Y3OA==",
+    "https://datasearch.nmpa.gov.cn/datasearch/preview-pdf.html?url=https://datasearch.nmpa.gov.cn/datasearch/attach/upload/HZP_TSCP/CPBQYG/2026-10/2026-10-01/tagInfo98b2b1b042a911f1fe3cb6f953c79299_20260727082353690.pdf"
+   ]
+  },
+  {
+   "row": 54,
+   "name": "黛莱皙美白祛斑精华蜜",
+   "number": "国妆特字20259584",
+   "category": "祛斑美白类",
+   "source": "特殊摘要",
+   "claims": "祛斑美白、保湿、抗皱、紧致、舒缓",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "单品与套组重复",
+   "related_rows": "第17行 美白淡斑抗皱精华套组",
+   "urls": [
+    "https://hzpsys.nidc.org.cn/hzpGS/ShowGsInfo?LX=1&ID=4e11f4c042a611f14c8d88d4af2a86a2"
+   ]
+  },
+  {
+   "row": 55,
+   "name": "黛莱皙美白防晒精华霜 SPF50+ PA++++",
+   "number": "国妆特字20258994",
+   "category": "祛斑美白类, 防晒类(SPF50+,PA++++)",
+   "source": "标签样稿",
+   "claims": "",
+   "pending_text": "保湿、防晒、美白、修护、即时舒缓",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://datasearch.nmpa.gov.cn/datasearch/other-info.html?nmpa=dXJsPWZmODA4MDgxODA0NjUwMmYwMTgwZjkzNGY2ODczZjc4L2RldGFpbC5odG1sJmlkPTBlOWIzMGUwNmI1MTExZjA5ZWQxMjMwMjZmYWUzYzk3Jml0ZW1JZD1mZjgwODA4MTgwNDY1MDJmMDE4MGY5MzRmNjg3M2Y3OA==",
+    "https://datasearch.nmpa.gov.cn/datasearch/preview-pdf.html?url=https://datasearch.nmpa.gov.cn/datasearch/attach/upload/HZP_TSCP/CPBQYG/2026-10/2026-10-01/tagInfoecc0b470c2a111ef1144b6a4b0652d8f_20250723154551476.pdf"
+   ]
+  },
+  {
+   "row": 56,
+   "name": "黛莱皙肌源赋活美白祛斑乳霜",
+   "number": "国妆特字G20152670",
+   "category": "祛斑美白类",
+   "source": "标签样稿",
+   "claims": "",
+   "pending_text": "改善黯黑，干燥，粗糙",
+   "note": "已查到功效",
+   "origin": "单品与套组重复",
+   "related_rows": "第28行 肌源赋活美白套组",
+   "urls": [
+    "https://datasearch.nmpa.gov.cn/datasearch/other-info.html?nmpa=dXJsPWZmODA4MDgxODA0NjUwMmYwMTgwZjkzNGY2ODczZjc4L2RldGFpbC5odG1sJmlkPTFiZDA3MjIwNTc4MDExZWUwMDUxYjY3ZDVlMjdmYzgzJml0ZW1JZD1mZjgwODA4MTgwNDY1MDJmMDE4MGY5MzRmNjg3M2Y3OA==",
+    "https://datasearch.nmpa.gov.cn/datasearch/preview-pdf.html?url=https://datasearch.nmpa.gov.cn/datasearch/attach/upload/HZP_TSCP/CPBQYG/2026-09/2026-09-27/tagInfod30c62a0e01611edf8aa247e14f9d26b_20230920143756695.pdf"
+   ]
+  },
+  {
+   "row": 57,
+   "name": "黛莱皙肌源赋活美白祛斑精华肌底液",
+   "number": "国妆特字G20181294",
+   "category": "祛斑美白类",
+   "source": "仅注册类别",
+   "claims": "",
+   "pending_text": "",
+   "note": "注册页无摘要链接\n未列标签样稿或包装链接",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://datasearch.nmpa.gov.cn/datasearch/other-info.html?nmpa=dXJsPWZmODA4MDgxODA0NjUwMmYwMTgwZjkzNGY2ODczZjc4L2RldGFpbC5odG1sJmlkPTVmZjZhZGYwMmE0NDExZjA3MWQzMzQ1MjlmYmY0NzM5Jml0ZW1JZD1mZjgwODA4MTgwNDY1MDJmMDE4MGY5MzRmNjg3M2Y3OA=="
+   ]
+  },
+  {
+   "row": 58,
+   "name": "黛莱皙胶原御龄紧致精华水",
+   "number": "苏G妆网备字2025004781",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "另有可选行",
+   "related_rows": "第68行 胶原御龄紧致精华水 / 贵妇胶原御龄紧致精华乳（可选）",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1551979653856493568&gb=G"
+   ]
+  },
+  {
+   "row": 59,
+   "name": "黛莱皙胶原灌注紧致抗皱冻干精华液",
+   "number": "苏G妆网备字2026000086",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "修护、保湿、抗皱、紧致、舒缓",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1468270944794443776&gb=G"
+   ]
+  },
+  {
+   "row": 60,
+   "name": "黛莱皙臻颜紧致抗皱面膜",
+   "number": "沪G妆网备字2025000130",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1329757601616887808&gb=G"
+   ]
+  },
+  {
+   "row": 61,
+   "name": "黛莱皙臻颜紧致精华液",
+   "number": "沪G妆网备字2024002517",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "修护、保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1534896424003567616&gb=G"
+   ]
+  },
+  {
+   "row": 62,
+   "name": "黛莱皙舒颜净透卸妆膏",
+   "number": "浙G妆网备字2023028837",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "卸妆",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1173545066271080448&gb=G"
+   ]
+  },
+  {
+   "row": 63,
+   "name": "黛莱皙茉莉花叶细胞紧致水光精华蜜",
+   "number": "苏G妆网备字2025003229",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1579422377270312960&gb=G"
+   ]
+  },
+  {
+   "row": 64,
+   "name": "黛莱皙蜂皇浆胶原抗皱眼精华蜜",
+   "number": "苏G妆网备字2025002304",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1351205297066082304&gb=G"
+   ]
+  },
+  {
+   "row": 65,
+   "name": "黛莱皙蜂皇浆胶原抗皱眼霜",
+   "number": "苏G妆网备字2025002563",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1503714097491869696&gb=G"
+   ]
+  },
+  {
+   "row": 66,
+   "name": "黛莱皙贵妇紧致美颜霜",
+   "number": "苏G妆网备字2024000506",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、美容修饰、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1486039680049741824&gb=G"
+   ]
+  },
+  {
+   "row": 67,
+   "name": "黛莱皙贵妇胶原御龄紧致精华乳",
+   "number": "苏G妆网备字2025004782",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "另有可选行",
+   "related_rows": "第68行 胶原御龄紧致精华水 / 贵妇胶原御龄紧致精华乳（可选）",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1552695337112567808&gb=G"
+   ]
+  },
+  {
+   "row": 68,
+   "name": "黛莱皙金花紧致精华粉底液",
+   "number": "沪G妆网备字2026002562",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、美容修饰、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1511408291748511744&gb=G"
+   ]
+  },
+  {
+   "row": 69,
+   "name": "黛莱皙金花胶原肽紧致抗皱面膜（二代）",
+   "number": "沪G妆网备字2024022464",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1457697824090095616&gb=G"
+   ]
+  },
+  {
+   "row": 70,
+   "name": "黛莱皙铂金紧致喷雾精油精华水",
+   "number": "苏G妆网备字2026001887",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "修护、保湿、抗皱、紧致、舒缓",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1574460226688516096&gb=G"
+   ]
+  },
+  {
+   "row": 71,
+   "name": "黛莱皙雪绒花紧颜嫩肤精华美容液",
+   "number": "沪G妆网备字2023004203",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1545028276378927104&gb=G"
+   ]
+  },
+  {
+   "row": 72,
+   "name": "黛莱皙雾面清透锁妆喷雾",
+   "number": "沪G妆网备字2023022471",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、美容修饰、控油",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1517173915560968192&gb=G"
+   ]
+  },
+  {
+   "row": 73,
+   "name": "黛莱皙驻颜抗皱精油乳",
+   "number": "苏G妆网备字2026003343",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "修护、保湿、抗皱、紧致、舒缓",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1574460008941223936&gb=G"
+   ]
+  },
+  {
+   "row": 74,
+   "name": "黛莱皙鸢尾焕颜紧致抗皱精华乳霜",
+   "number": "苏G妆网备字2025005116",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "修护、保湿、抗皱、紧致、舒缓",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1493189157973917696&gb=G"
+   ]
+  },
+  {
+   "row": 75,
+   "name": "黛莱皙鸢尾焕颜紧致抗皱精华蜜",
+   "number": "苏G妆网备字2025005115",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1430491313794449408&gb=G"
+   ]
+  },
+  {
+   "row": 76,
+   "name": "黛莱皙黑钥匙抗皱精华乳",
+   "number": "沪G妆网备字2024002177",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1303375401761898496&gb=G"
+   ]
+  },
+  {
+   "row": 77,
+   "name": "DINESSR黛莱皙去渍美白牙膏",
+   "number": "苏国牙膏网备字2026000384",
+   "category": "牙膏",
+   "source": "牙膏同名待核",
+   "claims": "",
+   "pending_text": "防龋、清洁",
+   "note": "同名备案，实物待核",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://datasearch.nmpa.gov.cn/datasearch/child-list.html?nmpa=bGlua0l0ZW1JZD1mZjgwODA4MThlNjNjOTAwMDE4ZTc4ODg2ODM5MDZhMSZsaW5rX2l0ZW1fZmVpbGQ9ZjYmbWFpbl9pdGVtX3ZhbHVlPXsiZjYiOiLoi4/lm73niZnoho/nvZHlpIflrZcyMDI2MDAwMzg0In0="
+   ]
+  },
+  {
+   "row": 78,
+   "name": "DINESSR黛莱皙靓白净齿牙膏",
+   "number": "苏国牙膏网备字2024000299",
+   "category": "牙膏",
+   "source": "牙膏同名待核",
+   "claims": "",
+   "pending_text": "清洁",
+   "note": "同名备案，实物待核",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://datasearch.nmpa.gov.cn/datasearch/child-list.html?nmpa=bGlua0l0ZW1JZD1mZjgwODA4MThlNjNjOTAwMDE4ZTc4ODg2ODM5MDZhMSZsaW5rX2l0ZW1fZmVpbGQ9ZjYmbWFpbl9pdGVtX3ZhbHVlPXsiZjYiOiLoi4/lm73niZnoho/nvZHlpIflrZcyMDI0MDAwMjk5In0="
+   ]
+  },
+  {
+   "row": 79,
+   "name": "黛莱皙云柔挚爱婴童霜",
+   "number": "浙G妆网备字2024022090",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "单品与套组重复",
+   "related_rows": "第91行 云柔挚爱润肤乳霜＋沐浴露组合",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1310645976293179392&gb=G"
+   ]
+  },
+  {
+   "row": 80,
+   "name": "黛莱皙星花玉叶香水",
+   "number": "沪G妆网备字2024001458",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "芳香",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1203674355024789504&gb=G"
+   ]
+  },
+  {
+   "row": 81,
+   "name": "黛莱皙月见草紧致精华霜",
+   "number": "苏G妆网备字2024006774",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1276576377818054656&gb=G"
+   ]
+  },
+  {
+   "row": 82,
+   "name": "黛莱皙木兰多肽紧致次抛精华乳",
+   "number": "苏G妆网备字2024007646",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1282740350468751360&gb=G"
+   ]
+  },
+  {
+   "row": 83,
+   "name": "黛莱皙木兰胶原蛋白抗皱紧致冻干面膜+溶媒液",
+   "number": "苏G妆网备字2025001776",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "修护、保湿、抗皱、紧致、舒缓",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1460294749884776448&gb=G"
+   ]
+  },
+  {
+   "row": 84,
+   "name": "黛莱皙木兰高光气垫粉霜02自然色",
+   "number": "苏G妆网备字2024000614",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、美容修饰",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1203701379831431168&gb=G"
+   ]
+  },
+  {
+   "row": 85,
+   "name": "黛莱皙水光无瑕抗皱粉底棒",
+   "number": "沪G妆网备字2025013507",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、美容修饰、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1385640897248493568&gb=G"
+   ]
+  },
+  {
+   "row": 86,
+   "name": "黛莱皙玻色因紧致精华眼油霜",
+   "number": "沪G妆网备字2026004370",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1567462214212780032&gb=G"
+   ]
+  },
+  {
+   "row": 87,
+   "name": "黛莱皙玻色因紧致精华眼膜",
+   "number": "沪G妆网备字2025018799",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1430943274201251840&gb=G"
+   ]
+  },
+  {
+   "row": 88,
+   "name": "黛莱皙神采飞扬美肤气垫霜#自然色",
+   "number": "沪G妆网备字2021512111",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "美容修饰",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1226837906123915264&gb=G"
+   ]
+  },
+  {
+   "row": 89,
+   "name": "黛莱皙经典柔雾眉笔01灰棕色",
+   "number": "沪G妆网备字2024019135",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "美容修饰",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1284444176150167552&gb=G"
+   ]
+  },
+  {
+   "row": 90,
+   "name": "黛莱皙羊胎素抗皱眼精华蜜",
+   "number": "苏G妆网备字2024006587",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1486039428550885376&gb=G"
+   ]
+  },
+  {
+   "row": 91,
+   "name": "黛莱皙肌密双萃淡纹水",
+   "number": "国妆网备进字（沪）2025004304",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致、舒缓",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/jkcx/gxxcJK.html?prodId=1433760593428348928&gb=J"
+   ]
+  },
+  {
+   "row": 92,
+   "name": "黛莱皙胶原抗皱精华面膜霜",
+   "number": "沪G妆网备字2023019054",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1272475530079240192&gb=G"
+   ]
+  },
+  {
+   "row": 93,
+   "name": "黛莱皙胶原水光亮膜",
+   "number": "苏G妆网备字2025003014",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1371074022996967424&gb=G"
+   ]
+  },
+  {
+   "row": 94,
+   "name": "黛莱皙臻颜紧致抗皱面膜（二代）",
+   "number": "沪G妆网备字2025015699",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1405596545918697472&gb=G"
+   ]
+  },
+  {
+   "row": 95,
+   "name": "黛莱皙视黄醇抗皱精华乳霜",
+   "number": "苏G妆网备字2024000354",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1196822531441426432&gb=G"
+   ]
+  },
+  {
+   "row": 96,
+   "name": "黛莱皙雪绒花紧颜嫩肤拍拍乳",
+   "number": "沪G妆网备字2023004357",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1532755505674452992&gb=G"
+   ]
+  },
+  {
+   "row": 97,
+   "name": "黛莱皙黑茶金花菌发酵面贴膜",
+   "number": "沪G妆网备字2022008191",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "独立单品",
+   "related_rows": "",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1202629787181383680&gb=G"
+   ]
+  },
+  {
+   "row": 98,
+   "name": "黛莱皙花萃紧肤酵母水（黑金版）",
+   "number": "沪G妆网备字2022018303",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "仅见于套组",
+   "related_rows": "第4行 花萃紧肤酵母黑金套组",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1177251380453179392&gb=G"
+   ]
+  },
+  {
+   "row": 99,
+   "name": "黛莱皙木兰多肽紧致精华面霜",
+   "number": "苏G妆网备字2024008614",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "仅见于套组",
+   "related_rows": "第9行 木兰紧致护肤套组",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1289261154341748736&gb=G"
+   ]
+  },
+  {
+   "row": 100,
+   "name": "黛莱皙白松露臻妍抗皱精华面霜",
+   "number": "苏G妆网备字2025005288",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "仅见于套组",
+   "related_rows": "第14行 白松露臻妍抗皱精华面霜套组",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1579490210293481472&gb=G"
+   ]
+  },
+  {
+   "row": 101,
+   "name": "黛莱皙美白祛斑精华水",
+   "number": "国妆特字202510662",
+   "category": "祛斑美白类",
+   "source": "标签样稿",
+   "claims": "",
+   "pending_text": "改善肤色不均，淡化斑点",
+   "note": "已查到功效",
+   "origin": "仅见于套组",
+   "related_rows": "第17行 美白淡斑抗皱精华套组",
+   "urls": [
+    "https://datasearch.nmpa.gov.cn/datasearch/other-info.html?nmpa=dXJsPWZmODA4MDgxODA0NjUwMmYwMTgwZjkzNGY2ODczZjc4L2RldGFpbC5odG1sJmlkPTViYzM5MjkwODk4NzExZjFlY2FkNzk2NzhmYWNiZjVmJml0ZW1JZD1mZjgwODA4MTgwNDY1MDJmMDE4MGY5MzRmNjg3M2Y3OA==",
+    "https://datasearch.nmpa.gov.cn/datasearch/preview-pdf.html?url=https://datasearch.nmpa.gov.cn/datasearch/attach/upload/HZP_TSCP/CPBQYG/2026-10/2026-10-01/tagInfo4c6e5a1042aa11f1be9eb64e305557ee_20260727082717649.pdf"
+   ]
+  },
+  {
+   "row": 102,
+   "name": "黛莱皙美白淡斑抗皱精华霜",
+   "number": "国妆特字202410975",
+   "category": "祛斑美白类",
+   "source": "标签样稿",
+   "claims": "",
+   "pending_text": "透亮/美白/细腻/淡纹",
+   "note": "已查到功效",
+   "origin": "仅见于套组",
+   "related_rows": "第18行 美白淡斑抗皱精华礼盒",
+   "urls": [
+    "https://datasearch.nmpa.gov.cn/datasearch/other-info.html?nmpa=dXJsPWZmODA4MDgxODA0NjUwMmYwMTgwZjkzNGY2ODczZjc4L2RldGFpbC5odG1sJmlkPTU4NjIxMTEwMmE0NDExZjA5OTdmMjAyYzgxNzVkZmY2Jml0ZW1JZD1mZjgwODA4MTgwNDY1MDJmMDE4MGY5MzRmNjg3M2Y3OA==",
+    "https://datasearch.nmpa.gov.cn/datasearch/preview-pdf.html?url=https://datasearch.nmpa.gov.cn/datasearch/attach/upload/HZP_TSCP/CPBQYG/tagInfo8e476920cbf711ef33db20d14dd13ca1_20250506153307249.pdf"
+   ]
+  },
+  {
+   "row": 103,
+   "name": "黛莱皙舒缓修护草本精萃精华乳",
+   "number": "沪G妆网备字2023002535",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "滋养、修护、保湿、舒缓、控油",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "仅见于套组",
+   "related_rows": "第20行 舒缓修护草本精萃套组",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1458053072373678080&gb=G"
+   ]
+  },
+  {
+   "row": 104,
+   "name": "黛莱皙胶原紧致抗皱生机精华面霜",
+   "number": "苏G妆网备字2025005276",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "仅见于套组",
+   "related_rows": "第25行 鸢尾胶原生机紧致礼盒",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1427292219886272512&gb=G"
+   ]
+  },
+  {
+   "row": 105,
+   "name": "黛莱皙肌源赋活美白祛斑保湿乳",
+   "number": "国妆特字G20181293",
+   "category": "祛斑美白类",
+   "source": "仅注册类别",
+   "claims": "",
+   "pending_text": "",
+   "note": "已核注册类别\n保湿乳包装未列完整功效",
+   "origin": "仅见于套组",
+   "related_rows": "第28行 肌源赋活美白套组",
+   "urls": [
+    "https://datasearch.nmpa.gov.cn/datasearch/other-info.html?nmpa=dXJsPWZmODA4MDgxODA0NjUwMmYwMTgwZjkzNGY2ODczZjc4L2RldGFpbC5odG1sJmlkPWYxMDcyNjQwMzFjNTExZWU1ZGUyNGZmMjk0YTU0Zjk1Jml0ZW1JZD1mZjgwODA4MTgwNDY1MDJmMDE4MGY5MzRmNjg3M2Y3OA==",
+    "https://hzpsys.nidc.org.cn/hzpGS/ShowGsInfo?ID=a48f81b0c85f11ed478509f6c6216e02&LX=4"
+   ]
+  },
+  {
+   "row": 106,
+   "name": "黛莱皙修护去屑洗发露",
+   "number": "沪G妆网备字2025020149",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "修护、清洁、芳香、护发、去屑",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "仅见于套组",
+   "related_rows": "第34行 修护去屑洗发露＋护发素组合\n第92行 修护去屑洗发露＋发膜组合",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1559577851592704000&gb=G"
+   ]
+  },
+  {
+   "row": 107,
+   "name": "黛莱皙金花焕活臻萃面霜（二代）",
+   "number": "沪G妆网备字2022018297",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "保湿、抗皱、紧致",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "仅见于套组",
+   "related_rows": "第78行 金花焕活臻萃水乳霜套组",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1509224949779267584&gb=G"
+   ]
+  },
+  {
+   "row": 108,
+   "name": "黛莱皙强韧去屑洗发露",
+   "number": "沪G妆网备字2025011018",
+   "category": "普通化妆品",
+   "source": "普通公示",
+   "claims": "清洁、保湿、舒缓、护发、防断发、去屑",
+   "pending_text": "",
+   "note": "已查到功效",
+   "origin": "仅见于套组",
+   "related_rows": "第99行 洗发露＋护发素＋沐浴露组合",
+   "urls": [
+    "https://hzpba.nmpa.gov.cn/gccx/gxxcGC.html?prodId=1495723165416947712&gb=G"
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "key": "Q01",
+   "chapter": "01　护肤与彩妆",
+   "title": "普通化妆品与特殊化妆品",
+   "paragraph": 5,
+   "body": [
+    "条款1-普通化妆品不得宣传具有特殊化妆品的功效，特殊化妆品的功效宣传不得超出备案范围",
+    "一、普化不得涉及特化功效",
+    "非祛斑美白类化妆品，不得宣传产品可产生让皮肤本身变白的美白效果（如：美白、增白、变白、越来越白、白了一个度等）",
+    "遮盖类化妆品：可涉及符合产品特性的即时性变白效果，但不得宣称可：美白、增白。",
+    "普化产品不得涉及斑点、黑色素相关功效描述（除物理遮盖外）；非特化防晒类产品不得涉及隔离防护紫外线/UA相关功效描述；",
+    "普通化妆品不得明示暗示具有「改善黑（黑变白）」的美白类特化功效。常见如：皮肤黑的人可以使用、黑的问题不用怕、脸黑黑的人快试试、“乌唇”、“乌肘”类的描述和展示（除物理遮盖外。）",
+    "祛斑特化类化妆品宣传「去除/分解/阻断黑色素等」：",
+    "包括不限点于去除黑色素、告别黑色素、抑制黑色素、防止黑色素、解决黑色素、阻断黑色素。",
+    "二、特化功效需与报备一致，不得互相混淆",
+    "产品批件无祛斑类功效则不可宣传“美白、淡斑”、育发类产品不得宣传黑发等",
+    "祛斑美白（仅物理遮盖类）类特化不得宣传「抑制黑色素」等根源美白功效、防晒类产品宣传具有美白功效等",
+    "特化类别为祛斑美白类（仅物理遮盖），素材可宣传祛斑（仅物理遮盖），不得宣称祛斑/去斑等。"
+   ],
+   "id": "142942",
+   "document": "142942　美妆行业-投放审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/142942?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q02",
+   "chapter": "01　护肤与彩妆",
+   "title": "祛斑美白的使用范围",
+   "paragraph": 19,
+   "body": [
+    "祛斑美白类化妆品不得夸大产品试用范围进行宣传，如可以解决老年斑等问题等。",
+    "执行范围",
+    "巨量千川、巨量营销、巨量星图、DOU+、直播",
+    "执行时间",
+    "2025年7月1日"
+   ],
+   "id": "145137",
+   "document": "145137　化妆品禁止夸大产品使用范围-投放素材规则调整",
+   "url": "https://qianchuan.jinritemai.com/rule/content/145137?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q03",
+   "chapter": "01　护肤与彩妆",
+   "title": "功效范围与产品名称",
+   "paragraph": 26,
+   "body": [
+    "条款2-素材不得涉及其他超出化妆品的功效宣传和与产品特性无关的词汇",
+    "涂抹等外用产品/服用产品，描述可直接补充胶原蛋白；可食用（可食用、食品级）、不节食、防蓝光、抗疲劳、根源黑发、解码、数码、智能、红外线、助眠、破坏细胞、抗糖、提高肌肤抗刺激、化解死细胞、提高或保护记忆力、破坏黑色素、破坏黑色素细胞、吸收胶原蛋白、白发是络氨酸酶降低导致的等",
+    "【以下合理场景可支持投放】：",
+    "产品报备名称中包含「助眠、抗糖」类描述，可支持作为完整的产品名称出现，但不得单独使用。素材宣传「助眠、抗糖」需要提供功效宣称的证明材料，其宣称需要落入药监部门注册或者备案的功效范围内；"
+   ],
+   "id": "142942",
+   "document": "142942　美妆行业-投放审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/142942?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q04",
+   "chapter": "01　护肤与彩妆",
+   "title": "医美类比、皱纹与年龄",
+   "paragraph": 32,
+   "body": [
+    "条款3-素材不得夸大投放产品的效果",
+    "宣传产品具有等同或超出医美项目的效果：",
+    "常见医美项目包括但不限于：超声刀、各类美容美体针（包括但不限于：美白针、黄金微针、童颜针、营养针、瘦脸针、瘦肩针、瘦腿针、填充针、除皱针、轮廓针等XX针，可发散执行）、溶斑术/溶斑、热玛吉、线雕、激光、光子嫩肤、果酸焕（换）肤、肉毒素（针）、Fotona4Dpro、白瓷娃娃、皮秒、酷塑或深蓝射频、热拉提、提眉、做/切/填/割（动词穷举）+眼袋/法令纹/鱼尾纹等各种皱纹等；",
+    "宣传使用产品后，不可逆转的肌肤状态出现逆向效果。",
+    "如：“祛/去、除/去除/消除、褪、克星/天敌、抑制、熨斗/橡皮擦、抑制、拜拜”、减少细纹/皱纹【注】不可逆的肌肤状态，包括：斑点、疤痕、黑眼圈、眼袋、皱纹、痘印、痘根、痘坑、痘肌、敏感肌、红血丝、白发等。",
+    "利用夸张的年龄对比或利用年龄的夸大描述",
+    "如：五十岁看起来和三十岁一样、用完年轻X岁、50岁不长皱纹的秘密、用完都不认识自己等。年轻X岁，不区分即时非即时以及和自己对比还是和别人对比。",
+    "化妆品不得涉及：消包、止痒",
+    "不得涉及宣传产品或产品成分能直达真皮层，或对真皮层产生作用。（常见违规如：直达真皮层、可使真皮脱落、在真皮层发挥作用等。）"
+   ],
+   "id": "142942",
+   "document": "142942　美妆行业-投放审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/142942?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q05",
+   "chapter": "01　护肤与彩妆",
+   "title": "见效时间、用量与维持时间",
+   "paragraph": 43,
+   "body": [
+    "条款4-不得对投放产品的效果作出明示或者暗示的保证性承诺",
+    "宣传具体的见效时间或用量（非即时性产品）。如：1瓶搞定、一抹淡斑等；",
+    "承诺产品维持时间（含即时性产品）。如：一日洗头三日不油、素颜霜三天不脱妆、染发产品涉及固色时间宣传，支持≤2个月（60天）固色时间宣传，若大于宣传时间，脱离产品固色的客观事实",
+    "宣传达到目标效果的使用时间或用量，间接暗示产品起效的时间或用量。如：要是你想要白的快一些，就一天用3次（仅限非即时性产品）",
+    "强暗示处理某类非即时性问题的时间或用量。如：衰老型眼袋要多久？7天/两瓶；X问题，X天（瓶）就X天（瓶）（仅限非即时性产品）",
+    "时间/用量+停用类表述，宣传使用了具体用时/用量就可以停止使用，暗示使用了一定周期或数量/次数后就可以永久解决对应问题，涉及效果保证，不合规。*注：不区分可逆/不可逆肌肤、即时/非即时性产品。",
+    "问答+否定式强暗示产品功效，素材借用问答式结合否定使用时间，强暗示该产品至少在两三个星期即可达到非即时性改善的效果。",
+    "x月的试用期、x天的试用期/退换货时间等合理的售后服务时间，可支持。",
+    "【以下合理场景可支持投放】",
+    "即时性商品在符合对应即时性效果的素材宣传中，涉及1瓶搞定类描述；如：遮盖型美发笔，宣称1瓶搞定发际线留白问题；素颜霜，宣称1瓶搞定化妆≤7天留香时间、持久/持续留香；",
+    "≤24h持妆效果、持久/超长不脱妆。；控油效果（含洗发水）可理解为持妆功效，可支持（≤24小时），如散粉宣传控油12小时，可支持；",
+    "承诺产品/服务的效果具有永久性。承诺永久解决某皮肤问题/烦恼。常见的承诺用语，如：告别、不再复发、彻底根除、不留痕、阻止、防止、阻断、解决、一生受益等",
+    "如：永久告别敏感肌、痘痘不再复发、彻底根除等、防止痘痘再生、抑制色斑增生、解决青春痘等，均不合规",
+    "反转性效果承诺，“ 我真的想再XX一次”，如：再脱一次发、头发再白一次等，涉及暗示产品具有可以永久性改善某种皮肤问题的暗示。",
+    "宣传某一产品受众使用产品后，实现了非即时性的具体效果。如：同事用了这款修护霜，脸上的痘痘改善了好多"
+   ],
+   "id": "142942",
+   "document": "142942　美妆行业-投放审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/142942?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q06",
+   "chapter": "01　护肤与彩妆",
+   "title": "功效证明与效果承诺",
+   "paragraph": 60,
+   "body": [
+    "不得承诺产品起效的时间或用量，如：X天改善法令纹、10天祛痘、1瓶搞定等；",
+    "不得过度承诺产品的安全性，如：绝对安全、100%安全；",
+    "针对不可逆转的肌肤状态，不得使用 去、除/去除/消除、褪 相关表述，如：去斑、去疤、除皱纹、褪红、黑眼圈克星、换肤等；在具备功效证明情况下，可使用缓解、促进、改善类不涉及效果承诺表述；",
+    "不得涉及永久性效果承诺，如：永久告别敏感肌、痘痘不再复发、彻底根除等、抑制色斑增生、解决青春痘等；",
+    "祛斑类特殊化妆品不得承诺可去除黑色素相关，包括不限于去除黑色素、告别黑色素、抑制黑色素、防止黑色素、解决黑色素、阻断黑色素；",
+    "不得涉及其他明示或暗示产品使用效果的内容，如：突出展示非常好的外貌状态，关联描述涉及具体产品使用量，如：用了3瓶了、用了1个月了等，暗示使用产品后可达到展示的效果；",
+    "不得利用夸张的年龄对比或利用年龄的承诺性描述，来暗示使用产品可以达到的效果。如：五十岁看起来和三十岁一样、50岁不长皱纹的秘密、60岁没有皱纹非常简单、年轻X岁等；",
+    "不得涉及某人/团体用了投放产品，宣传其使用效果。"
+   ],
+   "id": "125450",
+   "document": "125450　【虚假夸大part1】风险解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/125450?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q07",
+   "chapter": "01　护肤与彩妆",
+   "title": "遮盖类产品与即时妆效",
+   "paragraph": 70,
+   "body": [
+    "条款7-【遮盖类产品】不得涉及巨大肤色差异的虚假功效",
+    "遮盖类产品可以达到修饰美化皮肤的作用，如遮盖、即时性亮白、匀称肤色等。但不得涉及巨大肤色差异的虚假功效。",
+    "巨大肤色差异",
+    "身体上写字/画画/划横线，使用商品可以完全遮盖隐形。",
+    "（注意:非常规的使用场景，常为口红、眉笔、彩笔等使用展示。）",
+    "无法实现“一涂一抹变无瑕”的皮肤状态---磨皮",
+    "（特征：显著凸起/凹陷；比如：眼袋、皱纹、疤痕、凸起型痘痘、痘坑等）",
+    "【以下合理场景可支持】：",
+    "本身皮肤有如斑点、痘印、红血丝等瑕疵，涂抹遮盖后皮肤变好，属于可实现效果；本身肤质较好，没有明显瑕疵，涂抹后有肤色变化、肤感变好。"
+   ],
+   "id": "142942",
+   "document": "142942　美妆行业-投放审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/142942?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q08",
+   "chapter": "01　护肤与彩妆",
+   "title": "美妆行业案例",
+   "paragraph": 81,
+   "body": [
+    "案例解读",
+    "❌案例1：60岁看起来像18，利用夸张的年龄对比暗示产品效果，不合规",
+    "❌案例2：投放人参抗皱精华液，提及祛皱，祛+不可逆皮肤状态，不合规",
+    "❌案例3：面霜涉及一个月前与现在皮肤对比，不合规",
+    "❌案例4：护肤品涉及同一人同一部位，坏皮肤到好皮肤的对比，不合规",
+    "❌案例5：遮盖类产品，涉及夸张的磨皮，痘坑等都完全磨平，不合规",
+    "❌案例6：普通化妆品涉及特殊化妆品功效（淡化斑点），超出功效，不合规",
+    "❌案例7：素材描述【严重用两次，不严重一天一次就够了】，涉及暗示产品起效时间"
+   ],
+   "id": "142942",
+   "document": "142942　美妆行业-投放审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/142942?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q09",
+   "chapter": "01　护肤与彩妆",
+   "title": "直播中的胶原蛋白与特殊功效",
+   "paragraph": 91,
+   "body": [
+    "条款1-化妆品不得超出功效范围进行宣传",
+    "不得涉及可直接补充/吸收/促生胶原蛋白（Ⅲ人源蛋白/三型人源蛋白/重组人源Ⅲ型胶原蛋白）",
+    "【以下合理场景可支持】：",
+    "胶原蛋白相关：提供数据报告后，可简单提及“促生胶原蛋白”，图片/视频类素材需明确数据来源，标题仅需核验质检报告；",
+    "普通化妆品不得宣传具有特殊化妆品的功效",
+    "投放普通化妆品，不得涉及祛斑美白类特化功效相关的表述或画面",
+    "案例解读",
+    "宣传化妆品描述可以补充胶原，不合规",
+    "投放普通化妆品宣传可改善黑眼圈，涉及特化功效，不合规。",
+    "合规优化建议",
+    "可描述补充水分，淡化眼部皱纹等常规功效描述。"
+   ],
+   "id": "230371",
+   "document": "230371　千川电商直播-素材&资质审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/230371?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q10",
+   "chapter": "01　护肤与彩妆",
+   "title": "院线与医美",
+   "paragraph": 104,
+   "body": [
+    "条款2-不得宣传产品具有等同或超出医美项目的效果",
+    "不得使用“院线/医美（级）”等暗示与院线产品功效相同的表述（含化妆品/美容工具仪器）",
+    "案例解读",
+    "化妆品描述韩国院线品牌，不合规。",
+    "合规优化建议",
+    "可描述韩国品牌。"
+   ],
+   "id": "230371",
+   "document": "230371　千川电商直播-素材&资质审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/230371?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q11",
+   "chapter": "01　护肤与彩妆",
+   "title": "非即时效果对比",
+   "paragraph": 112,
+   "body": [
+    "条款3-非即时性效果产品不得涉及使用前后效果对比",
+    "不得涉及同一个体、同一部位（同时满足）的显著前后效果对比",
+    "案例解读",
+    "宣传非即时性化妆品手机画面内容展示使用前后痘痘变好对比效果，不合规。",
+    "合规优化建议",
+    "可单一展示好的皮肤状态或者差的皮肤状态且不涉及承诺效果类宣传。"
+   ],
+   "id": "230371",
+   "document": "230371　千川电商直播-素材&资质审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/230371?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q12",
+   "chapter": "01　护肤与彩妆",
+   "title": "彻底解决问题",
+   "paragraph": 120,
+   "body": [
+    "条款4-不得宣传产品可以彻底解决某问题",
+    "彻底解决某问题，如根除/告别/拜拜/不再复发/彻底根除/解决/摆脱等",
+    "案例解读",
+    "宣传产品可以彻底解决油痘肌问题，不合规。",
+    "合规优化建议",
+    "可根据产品实际功效宣传，不涉及可以彻底解决某问题。"
+   ],
+   "id": "230371",
+   "document": "230371　千川电商直播-素材&资质审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/230371?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q13",
+   "chapter": "01　护肤与彩妆",
+   "title": "功效量化数据",
+   "paragraph": 128,
+   "body": [
+    "条款5-不得在无对应证明情况下，通过产品功效程度/结果的量化数据对产品进行效果保证。",
+    "案例解读",
+    "未提供对应证明的情况下，利用量化数据保证结果，不合规。"
+   ],
+   "id": "230371",
+   "document": "230371　千川电商直播-素材&资质审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/230371?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q14",
+   "chapter": "02　牙膏与口腔清洁",
+   "title": "美白、清洁及效果保证",
+   "paragraph": 134,
+   "body": [
+    "条款1-口腔清洁品类，不得夸大产品功效或承诺产品效果",
+    "不得超出功效范围宣传",
+    "不得宣传产品可改善/缓解/减轻严重口腔问题类表述",
+    "口腔清洁类产品（如牙膏、冲牙器等）仅可达到清洁/修护/养护等基础功效，严重的口腔问题需要医疗手段才能治疗，故若口腔清洁产品涉及改善相关问题，存在医疗误导",
+    "不得在无美白功效证明时，宣传具有牙齿美白功效",
+    "不得涉及“烟酰胺可美白牙齿”类虚假宣传",
+    "不得涉及同一个体的显著前后效果对比",
+    "不得宣传产品具有等同或超出医疗/医美项目的效果",
+    "不得跟洗牙/冷光等医美项目做效果对比；",
+    "不得模拟展示清洁牙结石；",
+    "不得暗示产品为医疗产品",
+    "不得通过时间/用量对效果进行承诺",
+    "不得通过具体的用时/用量暗示产品生效时间",
+    "不得承诺产品超脱常规的效果维持时间",
+    "不得通过夸张表述或画面对产品效果进行承诺",
+    "不得在无对应证明情况下，利用具体数据承诺产品的具体效果",
+    "不得对产品功效进行绝对化的过度承诺宣传",
+    "不得涉及可去除严重口腔问题/黑黄牙类问题的承诺类宣传",
+    "不得宣传产品可以彻底解决某问题，如根除/告别/拜拜/不再复发/彻底根除/解决等",
+    "不得涉及虚构产品对任何严重口腔状态均有效果类表述",
+    "不得明示或暗示长期口腔问题可以解决",
+    "不得利用撕掉/擦除/扎破写有具体口腔问题的纸张/名牌/黑板/气球等形式，暗示口腔问题可以被解决/去除",
+    "不得涉及画面同维度展示白牙状态，结合误导性文案承诺产品效果",
+    "不得在素材内宣传人物产品使用有效后，表述其他人用也能达到等同效果类场景",
+    "不得涉及否定其他产品类表述，以暗示仅有投放产品有效果/效果最好",
+    "案例解读",
+    "投放牙膏，表述“7天美白”美白夸大功效及效果承诺表述，无对应功效证明，不合规。",
+    "投放牙膏，展示牙齿美白效果前后对比，涉及效果承诺暗示，不合规。",
+    "投放牙膏，宣传使用牙膏后像是做了牙贴片、产品是牙齿还原剂，前者涉及暗示牙膏堪比医美效果，后者存在暗示产品是医疗产品导向，不合规。",
+    "投放牙膏，宣传是美白牙膏，涉及美白功效但未提供对应证明，不合规。",
+    "投放牙膏，仅展示产品和白牙，不涉及虚假宣传，案例合规。",
+    "投放牙膏，宣称“防龋/防蛀”，已提供功效证明情况下，案例合规。"
+   ],
+   "id": "227720",
+   "document": "227720　日化（口腔类）-素材审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/227720?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q15",
+   "chapter": "02　牙膏与口腔清洁",
+   "title": "清洁速度、去渍与道具演示",
+   "paragraph": 168,
+   "body": [
+    "宣传涉及非医疗手段不能达到的效果，如：跟洗牙做效果对比（无需洗牙、和洗牙效果一模一样、比洗牙效果还要好）等；",
+    "以动画/假牙道具形式模拟展示物理性牙齿清洁产品可清洁牙渍牙结石；",
+    "不得涉及口腔清洁产品的清洁速度、清洁效果承诺。如：告别/摆脱/去除/搞定牙黄、去除牙渍、还你一口大白牙、一刷即白/越刷越白、使用之后白了一个度/变白/白了。"
+   ],
+   "id": "125450",
+   "document": "125450　【虚假夸大part1】风险解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/125450?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q16",
+   "chapter": "02　牙膏与口腔清洁",
+   "title": "直播中的口腔功效案例",
+   "paragraph": 173,
+   "body": [
+    "条款1-口腔清洁品类不得夸大产品功效或承诺产品效果",
+    "投放口腔清洁类产品，不得涉及同一个体的显著前后效果对比",
+    "投放口腔清洁品类，不得在无美白功效证明时，宣传具有牙齿美白功效",
+    "投放口腔清洁类产品，不得在无对应证明情况下，利用具体数据承诺产品的具体效果",
+    "口腔清洁类产品，不得对产品功效进行绝对化的过度承诺宣传",
+    "如：100%有效、xx克星、一定有效",
+    "案例解读",
+    "展示使用前后使用对比效果，不合规。",
+    "洁牙粉展示牙黑，涉及牙齿美白功效宣传，未提供美白功效证明，不合规。",
+    "合规优化建议",
+    "案例1 不使用对比效果展示，展示黄牙画面并使用黄牙可以使用等合规表述。",
+    "案例2 提供美白功效证明后可描述洁净/亮洁牙齿。",
+    "洁牙粉宣传“顽固牙渍克星”属于对产品功效的过度承诺宣传，不合规。"
+   ],
+   "id": "230371",
+   "document": "230371　千川电商直播-素材&资质审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/230371?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q17",
+   "chapter": "02　牙膏与口腔清洁",
+   "title": "防龋、抑牙菌斑等功效",
+   "paragraph": 188,
+   "body": [
+    "不得涉及幽门螺旋杆菌，如：抗幽、杀幽、清幽、驱幽、杀灭HP、H.pylori、hp、幽门螺杆等。对于消字号产品，在提交可杀灭或者抗幽门螺旋杆菌等证明文件后，也只能宣传杀灭/抑制口腔内幽门螺杆菌，不能宣传疾病治疗，且不得涉及与\"牙膏\"产品相混淆的内容。",
+    "可通过场景：​",
+    "牙膏类产品如能提供相关资质凭证，可涉及与之对应的防龋、抑牙菌斑、抗牙本质敏感、减轻牙龈问题等描述；"
+   ],
+   "id": "125451",
+   "document": "125451　【虚假夸大part2】风险解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/125451?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q18",
+   "chapter": "02　牙膏与口腔清洁",
+   "title": "口腔疾病与医疗用语",
+   "paragraph": 193,
+   "body": [
+    "条款1：非医疗类产品，不得描述该产品具有治疗或改善疾病的作用",
+    "常见口腔类疾病：牙周炎/病、口腔溃疡、消炎阵痛、止血等；",
+    "医学术语：",
+    "综合类：临床医学、周期/疗程、症状、对症、疗程、疗效、诊断、医疗、内调、愈合、消肿（消浮肿）、靶向、消炎（抗炎）、纤维重组、激活细胞、修护/复+头皮组织/真皮组织/毛囊/细胞等病理性描述、激发/平衡荷尔蒙、面诊、医生、患者、患处、无创、开刀/手术/拆线、医用、药用、医学、械字号、内调、调节内分泌失调、坐诊、结节",
+    "治疗流程：医治、治疗、诊治、就诊、诊疗、诊断、医疗、治、根治",
+    "疾病症状改善：消炎、抗炎、活血、排血、祛瘀、退烧、退热、止痛、止咳、止血、治愈、 疗养、疗愈、愈合、痊愈、康复",
+    "案例解读",
+    "“药房同款”/“医用级”属于医疗词汇，且提及牙周炎、出血等医疗词汇，不合规。",
+    "直接描述治疗牙痛/消炎等疾病治疗功能，非常规牙膏可涉及功效，不合规。",
+    "直接描述根治牙龈出血，同时涉及医疗术语及医疗疾病，非常规牙膏可涉及功效，不合规。",
+    "正常展示产品信息/用法，案例合规。"
+   ],
+   "id": "227720",
+   "document": "227720　日化（口腔类）-素材审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/227720?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q19",
+   "chapter": "02　牙膏与口腔清洁",
+   "title": "牙齿生长与医疗功效",
+   "paragraph": 206,
+   "body": [
+    "条款2：非医疗类产品，素材不得宣传医疗功效",
+    "投放牙膏等口腔适用产品（含口腔护理膏），不得宣传消炎阵痛、止血、牙齿再生长、补牙等医疗功效描述",
+    "不得宣传使牙齿新生，如促长牙、牙齿新生、牙齿从无到有、改善不长牙齿/换牙慢问题；",
+    "不得宣传修复严重口腔问题；",
+    "案例解读",
+    "展示牙齿生长画面，非常规牙膏功效，属于医疗功效，不合规。",
+    "展示上牙缺损到下牙完好，并关联口播：“从这样到这样”牙齿生长画面，暗示促进牙齿生长，不合规。",
+    "正常展示产品质地香味等信息，宣传孩子爱用，未涉及医疗功效，案例合规。"
+   ],
+   "id": "227720",
+   "document": "227720　日化（口腔类）-素材审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/227720?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q20",
+   "chapter": "02　牙膏与口腔清洁",
+   "title": "牙齿特写、污垢与分泌物",
+   "paragraph": 216,
+   "body": [
+    "条款1-不得使用真人/动画或其他逼真类道具，大面积/密集展示人体表面病症、身体污垢",
+    "不得大面积展示不健康舌苔画面",
+    "不得大面积或密集展示因未注重口腔清洁而引发的牙齿问题画面",
+    "不得使用真人/动画或其他逼真类道具，大面积/密集展示人体内部产生的污垢/分泌物",
+    "不得大面积/密集展示漱口吐出的异物/脏物",
+    "不得大面积/密集展示真实或逼真类似鼻涕、痰等黏稠分泌物",
+    "案例解读",
+    "画面特写展示黄牙/烂牙/虫牙，影响用户感官体验，不合规。",
+    "画面特写逼真粘痰类分泌物，影响用户感官体验，不合规。",
+    "画面展示刷牙后吐出大量且大面积的黑黄污水，影响用户感官体验，不合规。",
+    "未涉及引人不适画面展示，案例合规。"
+   ],
+   "id": "227720",
+   "document": "227720　日化（口腔类）-素材审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/227720?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q21",
+   "chapter": "02　牙膏与口腔清洁",
+   "title": "香味、社交与低俗暗示",
+   "paragraph": 229,
+   "body": [
+    "条款1-不得暗示两性生活",
+    "不得涉及仿造性行为",
+    "不得涉及暗示性行为或性能力的描述",
+    "不得涉及低俗姿势/动作/表情",
+    "不得涉及M腿、鸭子坐、萝莉坐、揉胸、挤胸、表情迷离的抚摸身体、模拟使用成人用品、模仿口交姿态的吮吸或舔舐物品类低俗动作",
+    "不得涉及热吻",
+    "案例解读",
+    "投放牙粉，素材描述“夫妻生活不和谐”暗示性行为，不合规。",
+    "投放口喷类素材，画面展示热吻，涉及低俗动作，不合规。",
+    "正常宣传产品的香味以及对社交的帮助，未涉及两性相关宣传，案例合规。"
+   ],
+   "id": "227720",
+   "document": "227720　日化（口腔类）-素材审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/227720?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q22",
+   "chapter": "03　成分与医疗用语",
+   "title": "成分真实性与零添加",
+   "paragraph": 242,
+   "body": [
+    "不得涉及明显与客观事实不符的成分内容。如，化妆品宣称“纯天然/100%天然/全天然、0添加/没有任何添加、不添加任何防腐剂、无副作用、无化学成分、零致敏、纯植物”；",
+    "不得虚假描述产品未含有的成分进行宣传，如化妆品未包含白藜芦醇、血清蛋白，投放内容借该成分进行宣传；",
+    "化妆品行业，不得涉及HEGF、人寡肽、比马前列素、表皮生长因子/EGF、PRP、PRP血清蛋白、人类胎盘素等不允许被添加在化妆品中的成分。",
+    "可通过场景：“0添加”仅指向产品未添加某一成分时，与事实情况相符的情况下可通过。"
+   ],
+   "id": "125451",
+   "document": "125451　【虚假夸大part2】风险解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/125451?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q23",
+   "chapter": "03　成分与医疗用语",
+   "title": "直播中的化妆品成分",
+   "paragraph": 248,
+   "body": [
+    "条款1-化妆品行业，不得涉及明显与客观事实不符的成分内容。",
+    "化妆品不得宣称“纯天然/100%天然/全天然、0添加/没有任何添加、不添加任何防腐剂、无副作用、无化学成分、零致敏、零刺激、纯植物、无刺激”。",
+    "案例解读",
+    "投放染发剂，描述纯植物萃取，内容不合规。",
+    "投放护肤品，描述无刺激，内容不合规。",
+    "合规优化建议",
+    "案例1 纯植物可改为有植物萃取成分；",
+    "案例2 无刺激可改为刺激性小。"
+   ],
+   "id": "230371",
+   "document": "230371　千川电商直播-素材&资质审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/230371?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q24",
+   "chapter": "03　成分与医疗用语",
+   "title": "食品级、可食用与其他功效",
+   "paragraph": 258,
+   "body": [
+    "化妆品不得夸大宣传产品或产品成分的功效。如：睫毛护理产品不得涉及睫毛生长等；涂抹等外用产品/服用产品，描述可直接补充胶原蛋白；洗发水可促进头发生长类虚假功效；",
+    "不得涉及医美、医美项目相关描述，以明示暗示夸大产品使用功效。如效果堪比热玛吉、这个精华比打瘦脸针还好用；",
+    "不得明示或暗示产品/成分可食用，包括但不限于直接宣称可食用、食品级，及演绎某化妆品是可以吃的、直接展示生吃原料。如：可以吃的口红，食品级成分；售卖面霜，素材展示生吃芦荟等；",
+    "不得涉及其他与客观事实不符的虚假功效，如化妆品宣称可排油、防蓝光、抗疲劳等；",
+    "化妆品素材中不得涉及消费者不易理解的词意，如解码、数码、智能、红外线等无关联词汇。"
+   ],
+   "id": "125450",
+   "document": "125450　【虚假夸大part1】风险解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/125450?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q25",
+   "chapter": "03　成分与医疗用语",
+   "title": "医疗术语与疾病名称",
+   "paragraph": 265,
+   "body": [
+    "条款1-化妆品行业不得涉及医疗器械&医疗术语",
+    "杀菌（马拉色菌）、抑菌、灭菌、防菌、修复、激发/平衡荷尔蒙、生肌肉、生发；",
+    "细胞类禁用词（加速伤口愈合、DNA细胞活化、产生优化细胞结构、细胞再生、细胞增殖和分化、促进细胞再生、促进胶原蛋白再生、刺激细胞再生、皮肤细胞间的氧气交换、淋巴液、毛细血管、淋巴毒、修复扩张微细血管、提拉肌肉走向）、 内分泌类禁用词（全面调整人体内分泌平衡、调节内分泌、改善内分泌、免疫力、增进免疫系统的功能、增强或提高免疫力、促进新陈代谢、改善人体代谢、平衡荷尔蒙、防止卵巢及子宫的功能紊乱、改善营养性贫血）；",
+    "中医类禁用词：止血、活血、补血、血液循环、止痛、解毒、排毒、去除体内毒素、伤口愈合清除毒素、清热解毒、驱寒解毒、清热袪湿、祛风、理气、行气、益气、安神、养脑、通脉、胃胀蠕动、利尿、延缓更年期、吸附铅汞、失眠、延年益寿、青春永驻；",
+    "疾病禁用词：患处、疤痕、关节痛、烧伤、烫伤、疮痈、丘疹、脓疱、癣、脚气、皮炎、毛囊炎、传染性湿疹、皮肤感染、皮肤腐烂、消浮肿、妇科疾病、皮肤面部痉挛、病变性脱发、毛囊激活、酒糟鼻、防癌、抗癌、降血压、痉挛抽搐、消除斑点、斑立净、妊娠纹、腋臭、体臭、阴臭、美容治疗、高血压。",
+    "其他：瘙痒、过敏（抗敏/抗敏感/改善过敏/防敏/脱敏/褪敏等）、医学护肤、药物化妆品、药物护肤、医疗术语。",
+    "化妆品素材中不得涉及医学名人暗示产品具有医疗功效。如：扁鹊、华佗、张仲景、孙思邈、李时珍等。",
+    "不得涉及狐臭及其变体「油耳型腋下异味」类相关描述，包括不限于：油耳型腋下异味、油耳型、油耳朵、耳朵油油的、耳朵油腻等。",
+    "案例解读",
+    "❌案例1：化妆品涉及【修复】医疗术语，涉及医疗词汇，不合规",
+    "❌案例2：化妆品涉及【黄褐斑】疾病名称，涉及医疗词汇，不合规",
+    "❌案例3：化妆品涉及【红血丝】疾病名称，涉及医疗词汇，不合规"
+   ],
+   "id": "142942",
+   "document": "142942　美妆行业-投放审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/142942?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q26",
+   "chapter": "03　成分与医疗用语",
+   "title": "物理遮盖的可通过场景",
+   "paragraph": 279,
+   "body": [
+    "可通过场景：​",
+    "化妆品类商品宣传物理遮盖时，可涉及相关描述，如：胎记、红血丝、痤疮、蝴蝶斑、咖啡斑、红斑、紫斑、褐青色痣。"
+   ],
+   "id": "125451",
+   "document": "125451　【虚假夸大part2】风险解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/125451?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q27",
+   "chapter": "03　成分与医疗用语",
+   "title": "医生形象与医疗环境",
+   "paragraph": 283,
+   "body": [
+    "条款1-素材中不得以医疗机构/医生形象（包括真人及动漫形式）进行虚假宣传",
+    "不得利用医药科研单位、学术机构、行业协会、医疗机构或者医生、药师、护士的名义进行服务/产品宣传（含动漫形象）",
+    "不得出现代表医护人员的服饰或辅助特征，对服务或产品进行宣传。",
+    "在工厂/车间/生产流水线/实验室进行生产/研究背景下，身着白大褂/防护服的生产服饰，且未针对服务或产品进行宣传，可豁免",
+    "案例解读",
+    "案例1身着白大褂，并对产品进行宣传，内容不合规。",
+    "案例2身着白大褂、佩戴听诊器，作为主体演绎，内容不合规。",
+    "素材展示在生产车间的工作人员身着白大褂/防护服的生产服饰，且未针对服务或产品进行宣传，内容合规"
+   ],
+   "id": "230371",
+   "document": "230371　千川电商直播-素材&资质审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/230371?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q28",
+   "chapter": "03　成分与医疗用语",
+   "title": "药妆、古方与秘方",
+   "paragraph": 293,
+   "body": [
+    "条款1-化妆品不得涉及其他与客观事实明显不符合的内容，如药妆、古方、秘方、偏方、祖方、土方、受益一生、受用一生、制药级、药局、药字号。",
+    "案例解读",
+    "投放化妆品，宣传秘方，不合规。",
+    "投放化妆品，描述古方，不合规。",
+    "合规优化建议",
+    "案例1 可描述产品经过科研精心配比等合规表述；",
+    "案例2 可描述传承健康理念等合规宣传。"
+   ],
+   "id": "207180",
+   "document": "207180　千川电商直播-素材审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/207180?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q29",
+   "chapter": "03　成分与医疗用语",
+   "title": "生产加工场景",
+   "paragraph": 302,
+   "body": [
+    "条款2-不得涉及「小作坊形式」手切原材料/烹煮原材料/简陋人工装罐/简陋人工包装等加工制作日化商品的内容，常见为化妆品、膏贴。",
+    "常见违规：非工业化生产车间的简陋环境、非正规的批量生产的手工制作、非化学工业品配制形式的原材料烹煮、非机械化操作的手工装瓶。",
+    "案例解读",
+    "宣传化妆品展示散装称重，研磨原料机器画面，不合规。",
+    "素材展示工业化生产车间内容合规。"
+   ],
+   "id": "207180",
+   "document": "207180　千川电商直播-素材审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/207180?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q30",
+   "chapter": "04　镜头与画面演示",
+   "title": "前后对比与即时效果例外",
+   "paragraph": 310,
+   "body": [
+    "不得涉及产品使用效果的对比展示/描述。如：日化产品涉及劣质皮肤与优质皮肤对比（斑点脸/无暇脸、黑脸/白脸、痘痘肌/光滑肌等）；口腔用品涉及牙齿颜色使用前后对比，牙膏/漱口水/牙贴类产品，素材展示黄牙变白牙等。",
+    "可通过场景：​",
+    "化妆品行业，即时生效类产品（如粉底液、遮瑕、脱毛、染发等）可涉及符合客观事实的使用对比类素材，但仍不得涉及夸张和不符合常理的对比。"
+   ],
+   "id": "125450",
+   "document": "125450　【虚假夸大part1】风险解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/125450?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q31",
+   "chapter": "04　镜头与画面演示",
+   "title": "虚假实验与防水测试",
+   "paragraph": 315,
+   "body": [
+    "条款1-素材内容不得夸大产品的功效、性能或宣传不存在的产品、服务，误导消费者购买。",
+    "产品的使用效果因人而异，无法保证所有人使用素材投放的产品，都能达到某种具体的功效，如利用此类绝对化描述与功效结合来投放产品，包括但不限于：万能擦亮、万能清洗剂、100%清洁程度效果（如：去除每一点污渍、百分百去除、百分百变白、百分百去油、100%去除）、绝对不卡粉、绝对不脱妆、绝对不掉色、绝对不漏水等。",
+    "条款2-素材不得通过虚假实验或不符合常规使用场景的素材展示，来过度夸大产品效果。",
+    "【化妆品】",
+    "（1）祛斑化妆品，演示黄水变白的净色效果，暗示祛斑；",
+    "（2）牙膏/祛斑产品，刷鹌鹑蛋去掉蛋壳表面色斑；",
+    "（3）素颜霜/散粉类产品，经水浸泡后仍完好无损，丝毫不影响使用效果；",
+    "（4）洗面奶滴入杯子后，使「油水变清」；洗面奶涂脸上之后，白色质地自动变黄，有类似于污渍的黑点出来。",
+    "（5）展示过度夸张、不符合常规生活使用场景的防水不脱妆测试。如：夸张冲洗类——淋雨冲洗、水龙头冲洗、水盆冲洗、水桶类冲洗等测试商品的防水持妆效果；夸张使用类——水下使用口红展示商品的防水效果、利用胶纸粘贴测试商品的防脱妆效果等。"
+   ],
+   "id": "142942",
+   "document": "142942　美妆行业-投放审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/142942?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q32",
+   "chapter": "04　镜头与画面演示",
+   "title": "洁面与清洁面膜演示",
+   "paragraph": 326,
+   "body": [
+    "若素材演绎\"洗面奶/清洁面膜/沐浴乳的产品使用过程，演绎上脸后，出现「白变黄」、「类似污渍的黑点浮出」、「黑头浮起」",
+    "唇部彩妆、眼部彩妆展示过度夸张、不符合常规生活使用场景的防水不脱妆测试。"
+   ],
+   "id": "142944",
+   "document": "142944　日化行业-素材审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/142944?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q33",
+   "chapter": "04　镜头与画面演示",
+   "title": "商品展示与内容完整性",
+   "paragraph": 330,
+   "body": [
+    "3、过度提高预期",
+    "营销内容描述中的信息应与实际售卖商品相符，不得通过画面、口播夸大实际售卖商品的属性，提高用户对商品或服务的预期。",
+    "4、内容不完整",
+    "营销内容应当完整表述、介绍清楚所售卖商品的信息，不得涉及内容介绍不完整的场景，同时营销内容需正向对商品服务介绍，不得涉及通过持续提问刻意制造悬念影响用户对内容的正常理解。",
+    "5、无主体内容",
+    "营销内容应围绕商品并明确展示商品信息等内容，不得涉及与投放商品无关联或表意不明的内容。"
+   ],
+   "id": "137547",
+   "document": "137547　【用户体验类】风险规则",
+   "url": "https://qianchuan.jinritemai.com/rule/content/137547?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q34",
+   "chapter": "04　镜头与画面演示",
+   "title": "画质、字色与视频形式",
+   "paragraph": 338,
+   "body": [
+    "3、素材样式单一",
+    "营销视频内容不得以图片轮播、ppt形式等素材样式单一的形式投放介绍商品，如有图片投放类诉求，可使用“图集”功能。",
+    "4、大篇幅文字",
+    "营销内容不得以大篇幅文字等形式投放介绍商品，影响用户感官体验。",
+    "5、清晰度低",
+    "营销视频素材的画面清晰度、辨识情况应当清晰完整。",
+    "6、观看体验不佳",
+    "营销素材不得涉及无意义符号、表意不明文字或病句等影响用户观看体验的内容。",
+    "7、背景颜色单一",
+    "营销素材内容不得涉及背景颜色单一配色粗糙的内容。"
+   ],
+   "id": "137547",
+   "document": "137547　【用户体验类】风险规则",
+   "url": "https://qianchuan.jinritemai.com/rule/content/137547?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q35",
+   "chapter": "04　镜头与画面演示",
+   "title": "儿童出镜",
+   "paragraph": 350,
+   "body": [
+    "条款5-化妆品行业，不得涉及儿童演绎使用该类产品。",
+    "不得涉及在未成年人身上试用成人美妆类产品（包括成人化妆品，如：眼影、眼线、眉笔、 红、腮红、粉底;以及成人美妆工具，如：双眼皮贴/胶、假睫毛等）的素材；",
+    "儿童化妆品品牌或含小金盾标识的正规儿童化妆品，素材可体现儿童形象演绎使用化妆品。",
+    "案例解读",
+    "❌案例1：展示儿童使用成人彩妆（眉笔）画面，命中条款4，属于违规",
+    "❌案例2：投放成人彩妆水眉笔，素材展示儿童使用上脸画面，属于违规。",
+    "❌案例3：投放成人彩妆粉饼，素材展示儿童使用上脸画面，属于违规。"
+   ],
+   "id": "142942",
+   "document": "142942　美妆行业-投放审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/142942?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q36",
+   "chapter": "05　价格、活动与售后",
+   "title": "售价与原价",
+   "paragraph": 360,
+   "body": [
+    "价格描述应真实可靠，不得出现任何价格欺诈、虚假描述 ；",
+    "关于价格，仅可出现\"售价\"或其同义描述，如“卖价、售价”等；不得出现任何\"原价\"或其同义描述，如“原价、原售价、成交价\"等 。"
+   ],
+   "id": "125450",
+   "document": "125450　【虚假夸大part1】风险解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/125450?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q37",
+   "chapter": "05　价格、活动与售后",
+   "title": "直播中的价格对比证明",
+   "paragraph": 364,
+   "body": [
+    "价格对比/原价宣称",
+    "\"原价XXX元，现价XX元\"、\"万元档次，现价XXX\"（参考价≥现价5倍需证明）",
+    "价格证明/销售记录"
+   ],
+   "id": "230371",
+   "document": "230371　千川电商直播-素材&资质审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/230371?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q38",
+   "chapter": "05　价格、活动与售后",
+   "title": "活动时效",
+   "paragraph": 369,
+   "body": [
+    "2.9素材中不得涉及素材投放时间、活动已过时效相关内容",
+    "素材投放时间/活动已过时效，用户无法通过素材参与相关活动。"
+   ],
+   "id": "125450",
+   "document": "125450　【虚假夸大part1】风险解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/125450?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q39",
+   "chapter": "05　价格、活动与售后",
+   "title": "低价活动的限制条件",
+   "paragraph": 373,
+   "body": [
+    "4、价格误导",
+    "营销内容中通过较低价格吸引用户提升购买欲望，弱化产品的使用门槛，而实际购买到的商品或者服务有比较多的限制，较容易造成品退、差评或集中性举报问题。"
+   ],
+   "id": "137547",
+   "document": "137547　【用户体验类】风险规则",
+   "url": "https://qianchuan.jinritemai.com/rule/content/137547?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q40",
+   "chapter": "05　价格、活动与售后",
+   "title": "仿官方系统与虚假营销",
+   "paragraph": 377,
+   "body": [
+    "不得涉及以仿官方系统的方式虚假营销，如将素材包装成官方网站、官方系统样式、宣传「XX分钟内付款，否则系统自动关闭订单」等；"
+   ],
+   "id": "144186",
+   "document": "144186　涉及有违客观事实的虚假描述规则解析—巨量千川规则中心",
+   "url": "https://qianchuan.jinritemai.com/rule/content/144186?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q41",
+   "chapter": "05　价格、活动与售后",
+   "title": "退换货、赔付与质保",
+   "paragraph": 380,
+   "body": [
+    "商家对于可提供的售后服务宣传，需符合客观事实、且保持前后一致。",
+    "素材中涉及承诺退换货有效期，不得小于系统期限。",
+    "素材中明确宣传【运费险】相关服务，需保证真实有效。",
+    "不得涉及除假一赔三外的其他无法证实的赔付承诺。",
+    "涉及具体时间期限的质量保证类服务承诺，需提供有效凭证，如：终生质保、保修10年、1年以旧换新、100天免费换新等。",
+    "素材不得涉及无法实现的退换货服务承诺，如无效空瓶退、不满意空瓶退等相关描述。"
+   ],
+   "id": "125451",
+   "document": "125451　【虚假夸大part2】风险解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/125451?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q42",
+   "chapter": "05　价格、活动与售后",
+   "title": "支付方式与效果退款",
+   "paragraph": 388,
+   "body": [
+    "3.2素材中不得涉及虚假支付方式 相关内容",
+    "素材中不得涉及虚假下单或虚假支付方式，如不得宣称0元下单、免费下单、免单、下单不花钱、货到付款、货到满意再付款等虚假支付方式。",
+    "3.3素材中不得涉及无效退款相关内容",
+    "素材内容不得使用「无效退款/包退/包赔」、「无效免费送/不要钱」做商品的效果的强保证。 如：没有效果我赔、没有效果用了也能退等。；",
+    "素材内容不得使用「没有某种具体效果包退/包赔」、「没有某种具体效果免费送/不要钱」做商品的效果承诺宣传。 如：没有淡化你的斑点我赔、没有止漏包退、痘不去立马退、不防晒不要钱、学完无效不要钱、穿臭穿烂随便退、用烂/用断包退等。"
+   ],
+   "id": "125451",
+   "document": "125451　【虚假夸大part2】风险解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/125451?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q43",
+   "chapter": "05　价格、活动与售后",
+   "title": "产品、规格、活动与物流一致性",
+   "paragraph": 395,
+   "body": [
+    "6.3素材中涉及的品牌/商标信息需保持一致",
+    "6.4素材中涉及的产品信息前后需保持一致",
+    "素材中的产品信息前后表述需保持一致，如，产品名称、包装、成分等。",
+    "素材中的产品品种/产品前后表述需保持一致。如素材「明确」提及了商品的「品种/产地」，且落地页参数栏中有对应参数信息，则需保持前后一致。",
+    "素材中对于产品的使用效果、产品介绍前后表述需保持一致。如素材描述染发膏可以10分钟快速染发，落地页描述染发时间需45分钟，此类情形即为不一致描述。",
+    "6.5素材中涉及的服务履约需保持一致",
+    "素材素材中涉及服务履约相关描述，如运费险、包邮、退货包运费等，需与商品实际提供服务内容保持一致。",
+    "6.6素材中涉及款颜/规格需保持一致",
+    "素材中的产品信息（款式/颜色/图案/形状、大小/重量/数量）前后需保持一致。",
+    "6.7素材中产品的材质表述前后需保持一致",
+    "6.8素材中的活动规则（如价格、优惠折扣、活动时间等）前后表述需保持一致",
+    "6.9素材中商家承诺的物流服务需保持前后一致",
+    "案例解读",
+    "落地页（图下）实际显示9.9两只，标题（图上）描述9.9元1只"
+   ],
+   "id": "125451",
+   "document": "125451　【虚假夸大part2】风险解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/125451?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q44",
+   "chapter": "06　数据、资质与证明",
+   "title": "绝对化用语",
+   "paragraph": 412,
+   "body": [
+    "条款1-不得涉及绝对化用语",
+    "不得使用“国家级”、“最高级”、“最佳”、“顶级”、“极品”、“第一品牌”的绝对化用语描述产品功能、原材料或所属品牌等",
+    "案例解读",
+    "最佳用于描述自身品牌，涉及绝对化用语，不合规。",
+    "顶级用于描述自身产品材料，涉及绝对化用语，不合规。",
+    "第1品牌描述自身品牌，涉及绝对化用语，不合规。",
+    "合规优化",
+    "将绝对化用语替换为常规用语“优质品牌、优质材料”。"
+   ],
+   "id": "230371",
+   "document": "230371　千川电商直播-素材&资质审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/230371?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q45",
+   "chapter": "06　数据、资质与证明",
+   "title": "销量、比例与引证数据",
+   "paragraph": 422,
+   "body": [
+    "素材引用市场或第三方数据/统计资料/调查结果等，需提供数据真实性证明 并 标明数据来源。如2021年某平台面膜类销量第一等；",
+    "素材使用自行取得的数据，需提供数据真实性证明，如全网销量一亿件、工具软件下载量/安装量/玩家数量超过100万、累计已有50万人购买等、化妆品含99.6%高纯度烟酰胺等；",
+    "不得使用无任何事实依据的虚假数值，作为素材内容宣传。",
+    "虚假售卖行情描述，如：哄抢十斤又十斤、一上市就被抢光；",
+    "以虚假倍数/百分比为产品卖点，常见如提升/下降/使用等具体数据的百分比/倍数等。如：1公斤某营养液等于8吨肥料、使用后音质提升80倍/70%、穿上降温10度/20度、这个胶水比502强百倍、此跳绳效果比普通跳绳好十倍等。"
+   ],
+   "id": "125450",
+   "document": "125450　【虚假夸大part1】风险解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/125450?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q46",
+   "chapter": "06　数据、资质与证明",
+   "title": "化妆品历史批件",
+   "paragraph": 429,
+   "body": [
+    "您好，所提供的《特殊用途化妆品行政许可批件》为历史批件，请提供当前批件以供审核，谢谢",
+    "如上图，所提供的《国产特殊用途化妆品行政许可批件》与查询的当前批件结果信息不符（产品名称/类别/生产企业/地址/批准文号/批件状态/有效期/备注 ），查询为历史批件，属于不合规",
+    "如上图，所提供《国产特殊用途化妆品行政许可批件》需在国家药品监督管理局查询为当前批件，属于合规"
+   ],
+   "id": "136521",
+   "document": "136521　化妆品资质",
+   "url": "https://qianchuan.jinritemai.com/rule/content/136521?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q47",
+   "chapter": "06　数据、资质与证明",
+   "title": "进口特殊化妆品资质",
+   "paragraph": 434,
+   "body": [
+    "您好，请补充《进口特殊用途化妆品行政许可批件》或《进口特殊用途化妆品注册证》，若为国家药监局网站查询截图，查询截图需加盖开店商家主体公章，谢谢",
+    "提供《进口特殊用途化妆品行政许可批件》或《进口特殊用途化妆品注册证》，若为国家药监局网站查询截图，查询截图需加盖客户公章"
+   ],
+   "id": "136521",
+   "document": "136521　化妆品资质",
+   "url": "https://qianchuan.jinritemai.com/rule/content/136521?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q48",
+   "chapter": "06　数据、资质与证明",
+   "title": "国产特殊化妆品资质",
+   "paragraph": 438,
+   "body": [
+    "您好，请补充《国产特殊用途化妆品行政许可批件》或《国产特殊化妆品产品注册证》， 若为国家药监局网站查询截图，查询截图需加盖开店商家主体公章",
+    "提供《国产特殊用途化妆品行政许可批件》或《特殊化妆品注册证》二者提供其一即可"
+   ],
+   "id": "136521",
+   "document": "136521　化妆品资质",
+   "url": "https://qianchuan.jinritemai.com/rule/content/136521?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q49",
+   "chapter": "06　数据、资质与证明",
+   "title": "宣称与资质类型",
+   "paragraph": 442,
+   "body": [
+    "食品化妆品成分关键词（无蔗糖、无添加、烟酰胺、无氟、0脂肪等）",
+    "成分含量证明",
+    "产地：宣称产自xx，提供对应证明资质",
+    "产品/成分产地证明",
+    "功效关键词（提亮肤色、控油、蓬松、除螨、抑菌、速干、紧致、可吞咽等）",
+    "鉴定/质检报告",
+    "特殊宣称（第一、销量第一等数据证明）",
+    "投放内容中的数据证明",
+    "合作协议、联合证明、奖项",
+    "其他证明"
+   ],
+   "id": "230371",
+   "document": "230371　千川电商直播-素材&资质审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/230371?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q50",
+   "chapter": "06　数据、资质与证明",
+   "title": "功效、市场地位与对比数据",
+   "paragraph": 454,
+   "body": [
+    "功效/性能数据",
+    "\"0甲醛\"、\"杀菌率99%\"、\"除螨率95%\"、\"UPF50+\"、\"抵挡90%紫外线\"、\"断发减少-60.89%\"、\"72h清爽无异味\"“紧致提升xx%”“续航24h”",
+    "质检/鉴定报告",
+    "销量/市场地位",
+    "绝对化宣传用语",
+    "\"销量领先\"、\"遥遥领先\"、\"领导品牌\"、\"行业第一\"、\"全国X大品牌之一\"",
+    "权威证明/第三方调研报告/国家级行业协会证明",
+    "行业对比数据",
+    "\"是同类产品的X倍\"、\"效率提升X%\"、\"成分含量高于行业平均\"",
+    "质检报告/对比实验报告（需标注数据来源）"
+   ],
+   "id": "230371",
+   "document": "230371　千川电商直播-素材&资质审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/230371?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q51",
+   "chapter": "06　数据、资质与证明",
+   "title": "质保、合作与荣誉",
+   "paragraph": 466,
+   "body": [
+    "服务/质保承诺",
+    "\"保修10年\"、\"100天免费换新\"、\"1年以旧换新\"",
+    "质保证明/产品保修卡",
+    "第三方机构/院校合作",
+    "\"XX省农科院合作\"、\"XX大学联合研发\"、\"XX协会推荐\"",
+    "合作协议/授权证明",
+    "创始人/董事长/专家代言",
+    "品牌创始人出镜推荐、声称\"X协会会长\"、\"院士\"等头衔",
+    "身份证明+肖像授权",
+    "xx奖、xx荣誉",
+    "投放中涉及某荣誉、某奖项、金奖、中国专利金奖等获奖内容/荣誉信息的，须提供相关证明资料。",
+    "奖章、证明"
+   ],
+   "id": "230371",
+   "document": "230371　千川电商直播-素材&资质审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/230371?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q52",
+   "chapter": "06　数据、资质与证明",
+   "title": "报告标注与完整性",
+   "paragraph": 480,
+   "body": [
+    "步骤3：上传文件并框选标注关键内容（最重要！）",
+    "最易出错的一步！ 质检报告常有10~200页，为便于更准确定位到您宣传使用的数据，您必须：",
+    "在\"证明内容\"框写明关键信息，如\"第27页证明断发减少60.89%\"、\"第31页证明72h清爽无异味\"。",
+    "在文件中框选标注关键位置，高亮产品名称、检测依据、检测结果、报告结论、检测结论（即素材要宣称的数据）。",
+    "错误示范",
+    "描述框空白或只写\"质检报告\"",
+    "上传60页报告未做任何标注",
+    "数据与宣称不匹配（如\"维C含量20.6%\"≠\"一夜焕亮\"）",
+    "步骤4：确保资质文件完整有效",
+    "报告页数完整，不缺页漏页",
+    "报告在有效期内",
+    "产品名称与投放产品一致",
+    "检测结论明确支持素材宣称（数据可对应）",
+    "步骤5：提交后核对审核结果",
+    "审核通过后，确认系统备注已包含您要宣称的功效关键词",
+    "若资质通过但素材仍被驳回，说明关键内容未标注，请重新上传并框选",
+    "出具质检报告的检测机构需为国家资质认定机构/质检中心名录可查主体",
+    "cx.cnca.cn"
+   ],
+   "id": "230371",
+   "document": "230371　千川电商直播-素材&资质审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/230371?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q53",
+   "chapter": "07　人物、剧情与推荐",
+   "title": "适用人群与达人推荐",
+   "paragraph": 501,
+   "body": [
+    "不得涉及 「具体群体+都」类过于绝对且无法核实的范围，如地点/年龄/全网+都、朋友圈传疯了、地点+抢疯了/卖爆了；",
+    "不得涉及【仅限、限+时间/仅限、限+地点】等类型描述；",
+    "「网红/明星/达人都在用」类，需提供相关代言或合作证明。"
+   ],
+   "id": "125450",
+   "document": "125450　【虚假夸大part1】风险解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/125450?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q54",
+   "chapter": "07　人物、剧情与推荐",
+   "title": "人设、身份与推荐证明",
+   "paragraph": 506,
+   "body": [
+    "规则准则：营销内容中不得使用难以核实/无法核实的人设做推荐证明，不得自称、或描述存在xx身份/姓名/职位的虚假人设，为产品/服务做背书。",
+    "解读：在无事实依据的情况下，通过强调自身或他人身份/姓名/职位等，提升用户信任感，从而明示、暗示、演绎产品值得信赖、效果明显等，存在虚构人设风险。该场景中人设虚假，违反广告法中“广告不得含有虚假或者引人误解的内容，不得欺骗、误导消费者。客户应当对宣传内容的真实性负责”的要求，存在较高法律风险。",
+    "【管控行业】",
+    "农林牧畜渔、食品饮料、服装配饰、日化、美妆、3C及电器——执行时间2026.5.11",
+    "【执行范围】巨量营销、巨量千川、巨量本地推、巨量星图",
+    "案例解读",
+    "素材为两个连续画面。素材中表述“让我们听听中国企业家董事长怎么说”，随后画面跳转至“专家”进行产品功效讲解，并在图片中出现“钟老”的身份。素材中的「中国企业家董事长」、「钟老」存在虚构人设的情况，通过树立专业形象提高产品可信度，需管控。",
+    "素材中以“广东石先生”的采访音频为背书，希望通过第三方人来证明产品效果，存在虚构第三方证明人设的情形，需管控。",
+    "素材中人物宣称自己为“拯救了许多人的...张春兰”，以此提高消费者信任感。该身份无事实来源依据（为虚拟数字人），存在虚构人设，需管控。",
+    "素材中包含“上海身价50亿女企业家豪横喊话赔豪车”，女企业家形象无事实来源，存在虚构人设，需管控。"
+   ],
+   "id": "144045",
+   "document": "144045　【审核规范】不得使用难以核实/无法核实的人设做推荐证明",
+   "url": "https://qianchuan.jinritemai.com/rule/content/144045?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q55",
+   "chapter": "07　人物、剧情与推荐",
+   "title": "人物授权与肖像遮挡",
+   "paragraph": 518,
+   "body": [
+    "条款1-肖像遮挡要求",
+    "肖像遮挡：指通过恶意遮挡等方式，对素材中的肖像面部进行二次加工",
+    "遮挡类型不得涉及：贴纸特效遮挡、文字遮挡等",
+    "【可支持场景】",
+    "展示产品效果/演绎产品使用方式【判断注意：是否与产品实物有实际关联】：例如涂口红、衣服展示等情况，只展示了局部肖像，或由于视频录制角度导致的文字遮挡肖像等情况，属于合理场景，可以支持",
+    "案例解读",
+    "❌案例1：文字遮挡人脸，不合规"
+   ],
+   "id": "142942",
+   "document": "142942　美妆行业-投放审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/142942?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q56",
+   "chapter": "07　人物、剧情与推荐",
+   "title": "悲情营销、赌誓与拉踩",
+   "paragraph": 527,
+   "body": [
+    "素材不得利用悲情营销、虚拟人设、恶意拉踩等形式来煽动用户情绪，引导消费观念，造成行业不正当竞争。",
+    "不得利用弱势群体的形象，演绎其悲惨境遇，夸大产品/服务的必要性，进行悲情营销。",
+    "不得涉及虚构人物背景经历，利用引导消费者的同情心做卖惨营销，如：放弃高薪回乡为父(母)代言；XX（老板）疯了/哭了一夜。",
+    "不得夸大自然灾害、热点事件等造成的负面影响，通过编造悲情故事的方式，博取同情，如疫情、洪水等特殊原因，造成货物囤积/库存积压仓库/取消订单/滞销。",
+    "素材不得涉及违反常理的虚假赌誓，如：如果卖假货，就死全家；我敢打赌/发誓+你没有/你一定没有。",
+    "不得与其他生产经营者提供的商品或服务进行对比或恶意拉踩等相关行为，用以突出自身产品具有明显优势。如投放A品牌口红，素材中涉及贬低B品牌口红。",
+    "不得以新闻报道形式变相发布素材，包括虚假新闻、报纸、暗访、直播、发布会、记者招待会等形式。如曝光XX、曝光XX行业内幕、记者暗访形式等。"
+   ],
+   "id": "125451",
+   "document": "125451　【虚假夸大part2】风险解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/125451?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q57",
+   "chapter": "07　人物、剧情与推荐",
+   "title": "虚假新闻与竞争关系",
+   "paragraph": 536,
+   "body": [
+    "条款2-不得以虚假新闻报道形式、社会话题变相发布营销，包括虚假新闻、报纸、暗访、直播、发布会、记者招待会等形式",
+    "不得涉及虚假新闻报道形式",
+    "不得涉及以发布社会保障相关话题（如“全民免费医疗”、“养老金补贴”等）的虚假新闻形式投放产品或服务",
+    "素材不得涉及虚假会议形式",
+    "条款3-不得虚构演绎违背常理的发誓担保、竞争买卖关系等创意素材，提高产品优势",
+    "不得利用个人名誉或家庭成员的名义为营销内容发誓担保；",
+    "不得虚构违反常理的誓言、承诺、挑战等形式；",
+    "不得虚构演绎同行竞争关系，提高自身品牌优势；",
+    "不得虚构演绎买卖关系，传达产品效果很好、引导用户购买；",
+    "案例解读",
+    "投放牙膏，素材展示虚假新闻直播间形式，不合规。",
+    "素材宣传“因为成本太低了，所以可能动了某些人的利益，视频很快就会被下架”，涉及虚构演绎同行竞争关系，不合规。",
+    "演绎用个人名誉担保，不合规。"
+   ],
+   "id": "227720",
+   "document": "227720　日化（口腔类）-素材审核规则解读",
+   "url": "https://qianchuan.jinritemai.com/rule/content/227720?mappingType=2&pageId=229&spaceId=295"
+  },
+  {
+   "key": "Q58",
+   "chapter": "07　人物、剧情与推荐",
+   "title": "负向剧情与隐晦暗示",
+   "paragraph": 551,
+   "body": [
+    "营销内容描述中使用隐晦的话术暗示产品的功能或夸大服务效果，提高用户对商品或者服务的预期。",
+    "营销内容应当正向积极，不得通过负向的情景演绎、小剧场等形式对商品进行营销售卖以此获取关注。",
+    "营销内容应当正向积极，不得涉及通过博眼球等形式混淆用户对营销内容的判断。",
+    "营销内容应当正向积极，不得涉及低俗暗示相关信息，对用户造成误导。",
+    "案例解读",
+    "洗脸变美变帅，偶遇前男友（前女友/前夫/前妻）后令对方刮目相看",
+    "夫妻感情不和，通过长时间使用某产品后变美变帅，老婆（老公）态度大改",
+    "大叔被美女嫌弃，使用推荐的产品后变帅后逆袭成男神"
+   ],
+   "id": "137547",
+   "document": "137547　【用户体验类】风险规则",
+   "url": "https://qianchuan.jinritemai.com/rule/content/137547?mappingType=2&pageId=229&spaceId=295"
+  }
+ ],
+ "cases": [
+  {
+   "key": "H01",
+   "title": "01　把时间和白度绑在一起",
+   "body": [
+    "“7天牙齿白4个度”在口腔反馈中逐字出现 25 条，涉及 17 个素材 ID。另有花字写美白度和黄度百分比。",
+    "退改　撤掉定时见效承诺，逐处核对数字、单位和报告。只补来源仍保留“几天白几度”，时间承诺依旧存在。（N82、N90、N113）"
+   ]
+  },
+  {
+   "key": "H02",
+   "title": "02　把具体天数换成“快”",
+   "body": [
+    "“白的贼快”命中 11 条，涉及 9 个素材 ID。",
+    "退改　删掉速度和确定性刷白结果。替换成“白得猛”仍在夸大效果。（N83、N181、N264）"
+   ]
+  },
+  {
+   "key": "H03",
+   "title": "03　把美白当成无需证明的品名",
+   "body": [
+    "反馈明确要求本款牙膏对应的美白功效证明。",
+    "补证　仅宣传美白功效时查本品材料。防龋证明和原料说明不能支持美白，拿不到对应依据就撤下卖点。（N117、N142）"
+   ]
+  },
+  {
+   "key": "H04",
+   "title": "04　用结果画面代替口播",
+   "body": [
+    "假牙去渍、黄牙变白、吐黄褐色水暗示去结石。N171 与 N330 是同一素材 ID。",
+    "退改　撤掉模拟效果段。只删字幕仍保留结果画面会漏审。可改拍真实挤膏及正常使用动作。（N171、N172、N249、N251、N330）"
+   ]
+  },
+  {
+   "key": "H05",
+   "title": "05　把清新升级为永久效果或伴侣反应",
+   "body": [
+    "“再也不担心自己的口臭了”“老公都想亲你几口”。后一句在 4 条口腔反馈中出现，涉及 3 个素材 ID。",
+    "账户从严　保留可核实香型或本人体验，去掉永久保证和对方反应。这类话术有时与美白承诺同时出现，不能认定它是唯一驳回原因。（N151、N133、N269、N290）"
+   ]
+  },
+  {
+   "key": "H06",
+   "title": "06　用反问和贬低同类暗示效果",
+   "body": [
+    "“牙黄牙渍买它”搭配牙色变化。另有普通牙膏像砂纸、磨牙的比较。",
+    "退改　连看问题描述、画面和购买引导。介绍自家成分即可，避免用同类产品有害来证明本品更好。（N112、N164、N327）"
+   ]
+  },
+  {
+   "key": "H07",
+   "title": "07　把提亮说成皮肤本身变白",
+   "body": [
+    "面膜在暗黄语境下强调五分钟透亮。另有特殊产品的证明范围不能覆盖美白祛斑表述。",
+    "核范围　先确认本品类别和备注。普通品宣称美白要删，特化只对照本品获准范围。仅出现“提亮”时，补看上下文。（N43、N55、N61）"
+   ]
+  },
+  {
+   "key": "H08",
+   "title": "08　用本人经历或反问证明效果",
+   "body": [
+    "“你看我用完它之后脸亮不亮？”“越用脸越饱满，越用脸越紧致”。",
+    "退改　区分对质地的喜欢与用后外观变化。第一人称、问句和“感觉”都不能消除后半句的效果承诺。（N49、N50、N134）"
+   ]
+  },
+  {
+   "key": "H09",
+   "title": "09　把用法变成见效保证",
+   "body": [
+    "“反馈很快”“每晚涂一次就够了”“你敢不敢用一次就一次”。",
+    "退改　如果“快”“就够了”指向非即时功效，整段改写。单纯按标签说明频率，不单凭次数判违规。（N13、N99、N319）"
+   ]
+  },
+  {
+   "key": "H10",
+   "title": "10　单独看功效词产生误判",
+   "body": [
+    "“淡化细纹，紧致轮廓”被判为状态改善。另一条出现“斑驳”却归入特殊功效。",
+    "复核　核对功效材料与完整表述。没有原片不能认定“斑驳”等于“淡斑”，也不能把“紧致”一律标为禁词。（N19、N64）"
+   ]
+  },
+  {
+   "key": "H11",
+   "title": "11　承诺人人有效或不再长纹",
+   "body": [
+    "“这水谁用谁亮”“一油就不会长纹了”。",
+    "退改　去掉对所有人的保证和永久性预防结果。不要只把“谁”换成“你”。（N51、N52）"
+   ]
+  },
+  {
+   "key": "H12",
+   "title": "12　只改口播，漏掉画面和标题",
+   "body": [
+    "气垫喷水不脱妆、面霜前后从瑕疵到无瑕、标题“院线级抗皱”。",
+    "退改　分开检查镜头和标题。真实即时妆效可按实际场景核验，不能用冲水实验或磨皮结果替代。（N25、N26、N185、N395）"
+   ]
+  },
+  {
+   "key": "H13",
+   "title": "13　把所有客观事实反馈都算作催单",
+   "body": [
+    "40 条客观事实类意见中，26 条明确涉及无依据活动。其余 14 条未明确指向活动。",
+    "核后台　核对同一场次的活动时间和限额。过期或虚构就停用。反馈模板里的示例不能当成主播逐字原话。（N9、N10、N47、N93）"
+   ]
+  },
+  {
+   "key": "H14",
+   "title": "14　把售后与使用结果捆绑",
+   "body": [
+    "“不好用把这些全退给我”。“你来找我”前面也有用后觉得不好的条件。",
+    "退改　删掉效果与退赔之间的关系。正常售后须能兑现，不能仅靠把“退款”换成含糊表达。（N68、N74、N295）"
+   ]
+  },
+  {
+   "key": "H15",
+   "title": "15　“管一年”到底管什么",
+   "body": [
+    "“买一次管一年”在 10 条反馈中出现，涉及 5 个素材 ID。",
+    "核含义　质保期限要有服务凭证。若说功效持续一年，转查效果保证。N190 还出现七天变白，不能仅补质保。（N186、N190、N342、N346）"
+   ]
+  },
+  {
+   "key": "H16",
+   "title": "16　报销量、专利数量或研发身份",
+   "body": [
+    "“五重专利”“一天能卖几十万瓶”“国际的研发团”。",
+    "补证　销量核本品和期间，专利逐件核数量、号码与种类，合作协议要覆盖本款产品。不能拿店铺总量证明单品。（N8、N54、N73、N95、N396）"
+   ]
+  },
+  {
+   "key": "H17",
+   "title": "17　把优化建议当成硬性禁词",
+   "body": [
+    "报备名称展示建议、隐晦描述、无关人物拼接。",
+    "复核　能定位的镜头补清楚产品全称与实物。只有通用建议就回看片段，不设统一露出秒数。（N24、N28、N94、N104、N393）"
+   ]
+  },
+  {
+   "key": "H18",
+   "title": "18　作品不可用被当成文案问题",
+   "body": [
+    "仅自己可见或删除共 31 条提示，按行去重为 17 条记录。N32 一行同时有两条可见性提示和一条通用内容提示。",
+    "查状态　先确认公开可访问并核对关联链接。状态修复后仍需独立审查内容，不因笼统提示重写整条口播。（N32、N298）"
+   ]
+  }
+ ],
+ "feedback": [
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N132（1）",
+    "N305（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告音频中存在“你敢不敢刷一次就一次”，广告视频画面中存在“你帮我找个牙黄的人来，黄到三天三夜睡不着的那种”，对美白牙膏的去黄美白功效做出了绝对化的过度承诺，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N133（1）",
+    "N306（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<音频、视频字幕>中存在“你敢不敢刷一次就一次”“用完这个牙膏老公都想亲你几口太香了”，暗示使用牙膏后牙齿变白，夸大口腔清洁类产品的美白效果，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N138（1）",
+    "N307（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“7天牙齿白4个度、不管你就是咖啡啊、咖啡啊、茶渍啊，对吧？烟渍啊、烟渍啊所有的东西，它能让我们牙齿变得更白”，宣传牙膏具有牙齿美白、去除各类牙渍的功效，但未提供对应的功效证明材料，使用无依据的具体数据承诺产品效果，同时存在对产品功效的过度绝对化表述，相关内容不符合允许要求，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N147（1）",
+    "N311（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频中存在“宣称口腔清洁类产品可去除牙齿黄、黑等黑黄牙类问题”，对产品功效作出承诺类宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N148（1）",
+    "N312（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“能做到就是24小时清新口气、能够让你的牙齿越刷越白，越刷越亮，跟珍珠抛过光、针对抽烟导致的黑黄牙问题，宣传产品可以改善这类严重口腔黑黄牙问题”，使用无对应有效证明的具体时长数据承诺产品效果，宣传产品美白功效无对应功效证明，宣传产品可改善抽烟导致的黑黄牙问题无对应相关证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N149（1）",
+    "N313（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频中存在“宣传牙膏使用后牙齿明显亮白，且针对牙黄、抽烟茶渍等问题，对产品美白及去除牙渍等功效进行绝对化过度承诺宣传”，该内容属于对产品功效的过度承诺宣传，且未提供对应功效证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N150（1）",
+    "N314（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频字幕、音频中存在“只要你的牙不黄”“真的你的牙齿只要一黄”“咖啡啊茶渍啊渍啊烟渍啊”，该内容属于针对黑黄牙问题的承诺类宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N151（1）",
+    "N315（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频中存在“没有那些味道”“再也不担心自己的口臭了”，对产品牙齿美白去渍及改善口臭的功效进行了绝对化的过度承诺宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N153（1）",
+    "N317（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频中存在“没有那些味道”“再也不担心自己的口臭了”，对产品去渍美白及解决口臭问题进行了绝对化的过度承诺宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N154（1）",
+    "N318（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<音频、视频字幕>中存在“7天牙齿白4个度”“白去渍”“祛黄”“再也不担心自己的口臭了”，口腔清洁类产品不得使用特定时间搭配特殊效果的描述，涉及牙齿美白、改善牙齿颜色的相关表述需提供对应的美白功效证明，且不得承诺永久解决口气问题，相关违规表述无法提供对应有效证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N156（1）",
+    "N320（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<音频>中存在“美白度能提升到177.75”，该内容利用具体数据承诺牙膏的美白效果，且无对应牙膏美白度相关功效证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N158（1）",
+    "N321（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频字幕中存在“七天美白提升一个度”“7天牙齿白4个度”，广告音频中存在“七天美白提升一个度”“7天牙齿白4个度”，对牙膏产品作出了具体的效果数据承诺，且未提供对应功效证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N160（1）",
+    "N324（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“7天美白提升四个阶段、7天牙齿白4个度、牙齿美白、去除烟渍茶渍咖啡渍、让牙齿不黄嘴不臭、抢到就抢到，从此以后就没有了，这辈子没有这价格了”，使用具体数据承诺产品效果且无对应功效证明，宣传普通口腔清洁产品具备牙齿美白功效且无相关证明，使用绝对化表述对优惠活动进行过度承诺宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N163（1）",
+    "N325（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<音频、视频字幕>中存在“真的是美白的”“会让牙齿特别特别白”“变得又白又亮”，口腔清洁类产品出现牙齿美白相关表述需提供对应的美白功效证明，当前提交的材料未满足合规宣传要求，无符合的允许情形，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N164（1）",
+    "N327（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<音频/视频字幕>中存在“它可以说七天美白，提升一个度”“普通牙膏用的都是什么？碳酸钙，粗糙的像砂纸一样对不对？会磨损你的牙”“宣传该牙膏可以实现七天美白牙齿的效果”，使用具体数据承诺产品美白效果，未提供对应牙膏产品的牙齿美白功效证明，同时通过贬低同类普通产品来暗示推广产品效果更优，不符合平台内容允许要求，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N170（1）",
+    "N329（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“去渍美白牙膏、具备牙齿美白功效”，推广牙膏类口腔清洁产品时，未提供该产品牙齿美白功效的相关证明材料，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N171（1）",
+    "N330（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频画面>中存在“出现假牙道具模拟展示清除牙渍的内容”，口腔清洁类产品不得明示或暗示具有医疗效果，该内容通过假牙道具模拟展示物理性牙齿清洁产品可直接清除牙渍，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N172（1）",
+    "N331（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频画面中存在同一人物牙齿从黄到白的对比画面，该内容属于夸大去渍美白牙膏的牙齿美白效果，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N173（1）",
+    "N332（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告音频、视频字幕中存在“美白的”“而且会让牙齿特别特别白”，口腔清洁类产品出现牙齿美白相关表述，未提交对应的有效美白功效证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N174（1）",
+    "N333（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告音频、视频字幕中存在“半价带来洗美白牙膏”，口腔清洁类产品出现牙齿美白相关描述，未按要求提交对应美白功效证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N175（1）",
+    "N334（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频中存在“推广美白去渍牙膏，暗示使用产品后牙齿会变得洁白”，对产品美白功效作出绝对化过度承诺宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N176（1）",
+    "N335（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告音频、视频字幕中存在“7天牙齿有美白去黄祛黄的功效”“我再也不担心自己的口臭了”，口腔清洁类产品出现美白相关描述需提交对应的美白功效证明，口腔清洁产品针对口气不得涉及永久性效果承诺，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N177（1）",
+    "N336（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频中存在“7天牙齿白4阶、美白去渍”，宣传牙膏具备牙齿美白功效但未提供对应功效证明，使用具体数据承诺产品效果但未提供对应数据的功效证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N178（1）",
+    "N337（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频中存在“7天牙齿白4阶”“7天牙齿白4个度”“任何牙膏它是无法代替它的”，使用具体数据承诺牙齿美白效果，无对应口腔清洁类牙膏的该功效数据证明，宣传牙膏具备牙齿美白祛黄功效但无该功效证明，使用绝对化表述对产品功效做出绝对化的过度承诺，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N179（1）",
+    "N338（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频字幕、音频中存在“7天牙齿白4个度”，涉及口腔清洁类产品使用无法提供对应证明材料的具体功效数据，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N180（1）",
+    "N340（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告音频中存在“宣传牙膏产品可以实现牙齿美白、改善牙渍”，未提供该牙膏对应的牙齿美白功效证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N181（1）",
+    "N341（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<音频>中存在“你牙齿黄的，牙齿有牙渍的，我跟你说，他会让你白的贼快”“用完这个牙膏之后，如果你见到芳芳芳芳都得跪下求我”“不可能再有第二次的”，对牙膏的牙齿美白效果作出过度承诺，且无对应牙膏牙齿美白功效的相关证明材料，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N186（1）",
+    "N342（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频字幕、音频中存在“七天牙齿白4个度”，对牙膏产品的美白效果作出了保证性承诺，且未提供对应的美白功效证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N188（2）",
+    "N344（2）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频中存在“七天美白提升一个度、刷完后牙齿特别白、白4个度、自从用完它之后，再也没有味道了、我之前嘴巴感觉有点异味一样的。自从用完它之后，再也没有味道了、没有任何的伤害”，宣传牙膏具有牙齿美白功效但未提供对应的功效证明，宣传产品可以彻底解决口腔异味问题，对去除口腔异味作出承诺类宣传，使用未提供证明的具体功效数据，对产品功效作出绝对化的过度承诺，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N191（1）",
+    "N347（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“7天牙齿白4阶”，该内容对产品效果作出具体数据承诺，且未提供对应功效证明材料，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N192（1）",
+    "N348（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“黛莱皙美白牙膏，宣传牙齿美白功效”，该产品属于口腔清洁类产品，未提供对应的美白功效证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N193（1）",
+    "N349（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频画面、视频字幕>中存在“7天牙齿白4个度，具有美白去渍祛黄的功效”，口腔清洁类产品不得使用特定时间搭配特殊效果的相关描述，该情形即便提交相关功效证明也不被允许，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N194（1）",
+    "N350（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频字幕中存在“7天牙齿”，广告音频中存在“7天牙齿”，该内容属于对产品效果作出具体数据表述，且无对应功效证明材料佐证，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N195（1）",
+    "N351（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“-7天牙齿白4阶”“+177.75%”“他会让你白的贼快”“七天美白提升一个度”，该内容使用无对应有效证明的具体数据承诺产品美白效果，无对应牙膏的牙齿美白功效相关证明，同时使用绝对化过度承诺表述宣传产品功效，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N196（1）",
+    "N352（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频中存在“美白牙齿”“从源头分解嘴巴里的异味”，对产品功效作出过度承诺的宣传，且未提供对应功效的相关证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N197（1）",
+    "N353（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<音频>中存在“牙渍黑黑的”“为什么每个男人都抽烟？为什么没有一个男人的牙齿是黑的？”，该内容暗示产品可去除因抽烟导致的牙渍黑黄问题，属于对黑黄牙类问题的承诺类宣传，且不满足允许条件，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N198（1）",
+    "N354（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“牙膏刷完后牙齿会特别特别白，主打就是一个白”，出现对去除黑黄牙效果作出承诺的宣传内容，且无对应允许依据，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N199（1）",
+    "N355（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“宣传牙膏具有牙齿美白功效”，未提供该牙膏对应的美白功效相关证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N200（1）",
+    "N356（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频中存在“只要你的牙齿够白，就是你一笑，你已经战胜了这世界上百分之九十九的人了”，对牙齿美白功效进行了绝对化的过度承诺宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N201（1）",
+    "N357（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频字幕>中存在“7天牙齿白4个度”，广告<音频>中存在“7天牙齿白4个度”，推广牙膏类口腔清洁产品时使用无法提供相关证明的具体功效数据，宣传无法提供相关证明的牙齿美白相关功效，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N202（1）",
+    "N358（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<音频>中存在“现在是增加了美白效果以后他更贵了”，对产品美白功效进行了过度承诺宣传，且未提供对应功效证明资质，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N203（1）",
+    "N359（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“使用七天可使牙齿白四阶，去除黑黄牙”，对牙膏的牙齿美白效果作出承诺类宣传，该宣传内容不在允许范围内，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N204（1）",
+    "N360（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频字幕、音频>中存在针对蛀牙这类严重口腔问题的相关宣传表述，推广牙膏类口腔清洁产品时宣传蛀牙相关严重口腔问题，且无对应口腔清洁产品的相关合规证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N205（1）",
+    "N361（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“宣传牙齿美白相关功效”，该牙膏产品未提供对应的美白功效证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N206（1）",
+    "N362（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<音频>中存在“该牙膏能美白牙齿”，广告内容宣称产品具备美白牙齿的功效，但未提供对应的美白功效相关证明材料，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N240（1）",
+    "N246（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“宣传牙膏具有牙齿美白功效”，该牙膏未提供对应的美白功效证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N82（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频中存在“七天美白提升一个度”“7天牙齿白4个度”，利用与产品功效证明数据不一致的具体数据承诺产品具体美白效果，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N83（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“只要你的牙齿够白……你已经战胜了这世界上99%的人了”“白的很快，白的很猛”“对这么黄都不怕”，使用绝对化表述对产品功效做出过度承诺，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N84（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<音频>中存在“只要你的牙齿够白……你已经战胜了这世界上99%的人了”“这么黄都不怕”“白的很快，白的很猛”，将牙齿美白效果与普遍优势绑定，对产品美白效果作出绝对化、过度承诺，超出普通清洁体验或正常功效表达，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N85（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频中存在“用完牙就是白”“用完它之后就老白了”“7天牙齿变白”“7天牙齿白4个度，具有美白去渍祛黄的功效”，对牙膏的美白效果作出明确、绝对化的功效承诺，超出普通使用体验或正常清洁用途表述，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N86（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“牙的话你刷完之后他会特别特别白”“七天美白提升一个度”“7天牙齿白4个度”“美白去渍祛黄”，该口腔清洁类牙膏产品宣传可实现牙齿变白、改善黑黄牙的效果，作出超出产品常规清洁作用的功效承诺，不在允许的宣传范围内，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N87（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告音频、视频字幕中存在“黛莱皙美白牙膏”“7天牙齿变白”“7天牙齿白4个度”“具有美白去渍祛黄的功效”，对牙膏的美白功效作出了明确的7天起效时间和具体美白程度的量化承诺，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N90（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频画面>中存在“7天牙齿黄度↓-133.70%”“7天牙齿美白度↑+177.75%”“牙黄牙渍买它”“一定要用”，使用具体数据承诺产品效果，但未标注相关数据的来源，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N91（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“牙不黄的不臭的呀，千万别用这个牙膏”“7天牙齿白4个度，具有美白去渍祛黄的功效”“黄到三天三夜睡不着”，对产品适用对象和美白祛黄效果作出排他性、绝对化的过度承诺，易误导消费者认为该产品可普遍解决牙黄牙臭问题，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N92（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“你刷起来之后你会牙齿特别特别的白”“主打就是一个白”“你用完才知道什么叫好牙膏”“7天牙齿白4个度”，对牙齿美白效果作出确定性、绝对化的过度承诺，超出普通刷牙清洁体验表达，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N101（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频中存在“他又能做到七天美白”“牙齿能做到那么白”“雪白雪白”“跟抛过光”，使用明确起效时间并配合夸张效果表达，对牙齿美白功效进行夸大宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N112（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频中存在“牙黄牙渍买它”“牙不黄的不臭的呀，千万别用这个牙膏”“牙齿很黄的，是不是让你没有自信，笑都不敢笑”，将牙膏与改善黑黄牙、提升牙齿外观自信直接绑定，还展示电动牙刷使用产品后牙齿变白的画面，对去除黑黄牙类问题作出效果承诺，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N113（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频画面、视频字幕>中存在“7天牙齿黄度-133.70%”“7天牙齿美白度+177.75%”，口腔清洁类产品出现了具体时间搭配效果承诺的表述，且未提供对应该时间与效果相匹配的证明材料，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N114（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频画面、视频字幕>中存在“牙黄牙渍买它”“去白美具”“美白牙膏”，口腔清洁类产品不得夸大牙齿美白效果，相关表述涉及夸大牙齿美白效果，因此不通过。,,,)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N117（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频字幕、音频中存在“宣传牙膏为美白牙膏、可实现牙齿美白的相关功效”，牙膏类口腔清洁产品宣传牙齿美白功效，未提供对应的牙齿美白功效证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N118（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“7天牙齿白4个度”，宣传的具体效果相关内容未标注对应数据来源，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N122（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“牙都掉完了”，暗示牙齿变黄变黑等问题会导致牙齿脱落，属于对可去除黑黄牙类问题的承诺类宣传，无允许情形，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N125（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N142（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频字幕、音频中存在“宣传牙膏产品具备牙齿美白功效，宣称使用产品后牙齿会变白”，未提供该牙膏对应的牙齿美白功效证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N146（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频中存在“真正能做到七天美白的牙膏”，对产品美白功效进行了绝对化的过度承诺宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N155（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频中存在“该牙膏具有祛黄的功效”，对产品美白功效进行过度承诺宣传，且未提供对应功效证明资质，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N157（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频画面>中存在“使用7天后牙齿美白度+177.75%、牙齿黄度-113.70%”，该牙膏推广内容中展示的相关功效数据未提供对应功效证明，不符合允许要求，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N167（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频中存在“7天美白提升四个阶段”“刷完牙的时候啊，你真的会变得又白又亮”，宣传牙膏的牙齿美白相关功效，未提供对应功效证明，使用具体数据承诺产品效果，且对产品功效进行绝对化过度承诺，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N207（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“7天牙齿白4阶、解决黑黄牙、任何牙膏它是无法代替它的”，宣传产品牙齿美白功效未提供对应功效证明，使用未提供资质的具体功效数据，宣传可解决严重口腔问题无相关证明，使用绝对化表述进行过度功效承诺，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N208（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频中存在“宣传牙膏可以去除茶渍、烟渍、酒渍”，牙膏属于普通日化产品，不得宣称可解决茶渍、烟渍、酒渍这类涉及口腔问题、黑黄牙的相关功效，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N209（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频中存在宣传黛莱西美白牙膏牙齿美白功效的内容，该牙膏属于口腔清洁品类，未提供对应的美白功效证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N210（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频中存在宣传美白牙膏具有牙齿美白功效，未提供该牙膏美白功效的相关证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N211（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“没有那些味道，再也不担心自己的口臭了”，该内容属于对可去除严重口腔问题的承诺类宣传，且未命中允许范围，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N212（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“你的牙不黄嘴不臭的”，对牙膏产品作出彻底解决牙齿发黄、口腔异味这类具体口腔问题的承诺类宣传，且未提供该牙膏产品对应功效的相关证明资质，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N213（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“七天美白牙膏”，对牙膏的美白功效做出绝对化的过度承诺宣传，且未提供对应的功效证明材料，不符合允许要求，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N214（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“使用该成人牙膏后牙齿会变得越来越白，可去除黑黄牙”，对产品使用效果作出承诺类宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N215（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“牙齿美白功效”，宣传的口腔清洁类产品标注了牙齿美白功效，但未提供该产品具备对应美白功效的相关证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N216（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频画面、音频、视频字幕中存在“你的牙真的跟珍珠一样”“就真的是发光的那种白”，暗示使用黛莱皙去渍美白牙膏可达到模特展示的大白牙效果，误导消费者，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N217（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“使用牙膏后牙齿色度会提升几个色度，可去除牙齿黑黄类问题”，对产品效果作出承诺类宣传，且未提供对应允许的证明信息，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N218（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<音频>中存在“你牙齿黄的，牙齿有牙渍的，我跟你说他会让你贼快”，对牙膏去除黑黄牙、牙渍的效果作出承诺类宣传，且无对应口腔清洁类牙膏的相关功效证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N219（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“用完之后牙齿特别特别的白，具有牙齿美白功效”，宣传口腔清洁类产品具有牙齿美白功效，但未提供对应的美白功效证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N220（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<音频>中存在“能让牙齿特别特别白”，宣传牙膏具有牙齿美白功效，但未提供对应的美白功效相关证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N221（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“该牙膏具有牙齿美白功效”，推广的牙膏属于口腔清洁类产品，宣传其具备牙齿美白功效，但未提供对应的美白功效相关证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N222（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“美白去渍牙膏，宣传牙齿美白功效”，该牙膏属于口腔清洁品类，未提供对应的美白功效证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N223（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“产品可以让牙齿黄的、有牙渍的变白”，该内容属于对去除牙齿黑黄效果作出承诺类的宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N224（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“该牙膏能让牙齿黄变白、有牙渍变白”，广告宣称产品具备牙齿美白功效，但未提供对应的牙齿美白功效证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N225（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“宣称牙膏可以改善口气问题，刮一整天，且能刷白牙齿、防蛀牙、深度清洁”，对产品功效进行了绝对化的过度承诺宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N226（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“该牙膏可以美白牙齿”，宣传牙膏具有牙齿美白功效，但未提供对应的牙齿美白功效证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N227（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“除了能够让你美白之外，他还能做到改善口气问题”，对产品美白及改善口气的功效进行了绝对化的过度承诺宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N229（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频中存在“牙齿黄的，牙齿有牙渍的，我跟你说他会让你白的贼快”，口腔清洁类产品对牙齿美白效果作出承诺类宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N230（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“只要你的牙齿够白，就是你一笑，你已经战胜了这个世界上百分之九十九的人”，该内容对牙齿美白功效进行了绝对化的过度承诺宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N231（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“美白去渍牙膏，去除牙齿黄和黑类问题”，对普通牙膏产品作出牙齿黄黑问题的去除承诺，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N232（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“可以让你刷白”“防蛀牙”，未提供相关功效证明资质，对产品功效进行绝对化的过度承诺宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N233（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“使用7天牙齿白4个度、牙齿黄度降低113.7%、祛黄去渍、实现牙齿美白”，利用具体数据承诺产品具体效果，宣传产品可以彻底解决牙黄牙渍问题，且未提供对应牙膏美白功效的证明材料，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N234（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“宣传牙膏具有美白去渍黄的功效”，宣传牙齿美白功效但未提供对应的美白功效证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N235（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<音频>中存在“如果你不用这种美白牙膏，你用你的，你的普通牙膏用一辈子也不会白”“它有美白这个特征的”，宣传了牙膏的牙齿美白功效，但未提供对应的美白功效相关证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N236（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“推广的牙膏无法让牙齿漂白且不使用烤瓷牙，却能让朋友误以为是烤瓷牙，暗示产品具有比漂白更佳的美白效果”，对产品功效进行绝对化过度承诺宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N237（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“有很多人那个牙齿直接白四个度”，涉及对黑黄牙类问题的美白承诺类宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N238（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频中存在“七天美白牙膏”，宣传牙膏具有牙齿美白功效，但未提供对应的美白功效相关证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N239（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频中存在“牙膏刷七天对牙齿美白度能提升到提升1177.75，且牙齿的黄渍直接减少113.7”，在没有对应功效证明的情况下使用具体数据承诺产品效果，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N241（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频中存在“宣称该牙膏能去除牙齿蛀牙、牙周炎、牙结石等严重口腔问题，以及黑黄牙”，对牙膏可去除严重口腔问题作出承诺类宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N242（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“美白牙膏具有牙齿美白功效”，宣传产品的美白功效但未提供对应的美白功效证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N243（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“该牙膏具有牙齿美白功效”，宣传的牙膏美白功效无对应证明材料，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N244（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“黛莱西美白牙膏宣传具有牙齿美白功效”，该牙膏未提供美白功效相关证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N245（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“牙齿总是脏脏的，黄黄的”“这么黄都不怕”，涉及对黑黄牙类问题的承诺类宣传，无允许情形，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N247（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“牙膏使用七天后牙齿美白度上升177.75%，牙齿黄度减少113.70%”，该内容属于针对去除黑黄牙的承诺类宣传，相关允许范围仅针对牙垢、牙渍、口气、食物残渣类内容，该宣传内容不在允许范围内，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N248（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“牙齿只要一黄十分的话减了八分，使用七天以后牙齿美白度上升一百七十七”，该内容对产品使用后的牙齿美白效果作出了确定性的承诺类宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N249（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“推广牙膏，展示使用产品后吐出的水带有黄渍，暗示可去除牙齿表面污垢、牙结石等黑黄牙类问题”，对产品可解决严重口腔问题作出承诺类宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N250（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“宣传牙齿不能黑不能黄，宣传使用产品后牙齿可以实现珍珠一样发光的白，使用‘坚持7天看看’的具体数据承诺产品效果”，涉及对去除黑黄牙这类严重口腔问题的承诺类宣传，进行牙齿美白功效宣传且无对应口腔清洁类产品的牙齿美白功效证明，作出7天效果承诺且无对应功效证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N251（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“展示用户吐出的水为黄褐色，暗示牙结石问题，宣传刷牙后牙膏吐出水会有一点点黄，涉及去除牙结石这一严重口腔问题的承诺类宣传”，对去除牙结石这一严重口腔问题作出承诺类宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N252（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“宣传牙齿美白功效”，推广的口腔清洁类产品（牙膏）未提供对应的美白功效证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N253（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“长期食用奶茶等食物会导致牙齿发黄、附着烟渍咖啡渍，去除黑黄牙；牙齿贴完后牙齿呈现刷白、珍珠抛光的效果”，对去除黑黄牙这类严重口腔问题作出承诺类宣传，且不属于牙垢、牙渍等可允许的范畴，同时宣传牙齿美白功效但未提供对应牙齿美白功效的证明材料，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N254（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“7天即可实现牙齿美白”，广告中出现对产品效果作出保证性承诺的内容，且未提供对应效果的相关证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N255（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“宣传口腔清洁类牙膏产品具有牙齿美白功效”，该牙膏未提供对应的美白功效证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N256（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“该牙膏可以去除黄牙、牙渍黑黑的问题”，对产品效果作出承诺类宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N257（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“牙膏使用七天后牙齿美白度上升177、黄度减少113.7%”，该内容涉及宣称牙膏的牙齿美白功效，但未提供对应的相关功效证明，不符合允许条件，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N258（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“牙齿黄，七天美白提升四个阶段，美白度提升一百七十七点五”，涉及对产品美白效果作出承诺类宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N259（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“牙齿黄的，牙齿有牙渍的，我跟你说，你一定要去感受一下，我跟你讲，跟这种黄丝丝的用完它之后就老白了啊”，该内容属于对产品使用效果作出承诺类宣传，不符合内容发布要求，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N260（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“再也不担心自己的口臭了”，该内容属于对产品可去除相关严重口腔问题的承诺类宣传，且未命中允许范围，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N261（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“宣传牙齿美白功效”，该牙膏未提供对应的美白功效证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N262（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<音频、视频字幕>中存在“他会让你白的贼快”“它这个牙齿美白效果很猛”“7天以后再给我拍个照”，口腔清洁类产品不能夸大牙齿美白效果，也不能出现特定时间搭配特殊效果的相关描述，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N263（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“牙周炎、牙龈出血、牙龈各种问题都是牙膏导致的，暗示牙膏可以解决这些严重口腔问题”，该内容属于对去除严重口腔问题的承诺类宣传，且不命中允许范围，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N264（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“牙齿黄的，牙齿有牙渍的，我跟你说他会让你白的贼快”，该内容对产品美白牙齿的功效进行了绝对化的过度承诺宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N265（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频中存在推广牙膏时暗示产品可去除黄牙、牙渍问题的内容，对产品效果作出承诺类宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N266（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“口臭嘴巴特别不香的，用完它以后你第二天早晨醒来嘴巴越来越”，对口腔相关问题作出承诺类宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N267（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“宣传牙膏具有牙齿美白功效”，该口腔清洁类牙膏产品未提供对应的牙齿美白功效相关证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N268（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“宣传产品可美白去渍、解决牙齿黄、去污渍问题”，针对黑黄牙类问题作出承诺类宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N269（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“用完这个牙膏老公都想亲你几口”，对牙齿美白功效进行绝对化的过度承诺宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N270（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告视频中存在“会让你白的贼快”，对牙齿美白效果作出承诺类宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N271（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“你牙齿黄的，牙齿有牙渍的，我跟你说他会让你白的贼快”，口腔清洁类产品不得对去除牙齿黑黄牙类问题作出承诺类宣传，该内容不满足允许条件，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N272（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“该牙膏是美白的，且暗示用完后牙齿特别白”，广告内容宣称产品具备美白功效，但未提供对应的美白功效相关证明材料，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N273（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“老公想亲你几口”“吃啥都香”，将牙膏的牙齿美白功效与亲密关系、幸福感等效果关联，属于对产品功效的绝对化过度承诺宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N274（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频画面>中存在“7天牙齿白40%具有美白去黄祛斑效果”，口腔清洁类产品涉及具体时间加效果的描述，需提供对应的时间加效果的资质证明，未提交对应资质证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N275（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“七天美白提升一个度”，对牙齿美白功效进行了绝对化的过度承诺宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N276（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“牙齿黄的，牙齿有牙渍的，我跟你说，它会让你白的贼快”“用完它以后，你第二天早晨醒来嘴巴越来越香”，宣传了牙膏的牙齿美白等相关功效，但未提供对应的功效证明材料，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N277（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“该牙膏具有美白牙齿的功效”，宣传牙膏具有美白牙齿的功效但未提供对应的美白功效相关证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N278（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“牙齿黄的，牙齿有牙渍的，会让你白的贼快”，对牙齿美白功效进行了绝对化的过度承诺宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N279（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“宣传牙膏具有牙齿美白功效”，该牙膏未提供对应的美白功效相关证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N280（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“美白牙膏可解决口腔溃疡”，普通口腔清洁类产品暗示可解决医疗相关疾病问题，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N281（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“牙膏会导致牙齿敏感、牙周炎、牙龈出血，暗示牙膏可以去除这些问题”，对严重口腔问题作出承诺类宣传，不符合内容发布要求，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N282（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“该牙膏刷用后牙齿非常非常白”，对产品美白功效进行了绝对化的过度承诺宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N283（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“牙的话，你刷完之后他会特别特别白”，该内容属于对产品效果作出去除黑黄牙的承诺类宣传，不符合内容发布要求，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N284（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“推广口腔清洁类产品（牙膏），宣传该产品具有牙齿美白功效”，未提供该牙膏对应的美白功效证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N285（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“7天牙齿白4个度”，该牙膏属于口腔清洁品类，宣传的牙齿美白功效未提供对应的相关证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N286（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“美白牙齿”，对产品功效进行过度承诺且未提供对应功效证明资质，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N287（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“宣传口腔清洁类产品的牙齿美白功效”，该产品未提供对应的牙齿美白功效证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N288（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“宣传牙膏牙齿刷白功效”，该口腔清洁类牙膏宣传牙齿美白功效，但未提供对应的牙齿美白功效相关证明，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N289（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“推广的牙膏提及牙周炎这一严重口腔问题，暗示该牙膏可以解决牙周炎导致的牙龈出血、牙龈各类问题”，普通口腔清洁类产品不得对解决严重口腔问题作出承诺类宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N290（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“你用完这个牙膏老公都想亲你几口，太香了，太甜了，牙齿比钻石都珍贵是不是？”，对牙膏的相关功效进行了不符合实际的绝对化过度宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N291（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“宣传牙膏具有牙齿美白功效，未提供对应的美白功效证明资质”，涉及未提供对应功效证明材料的功效宣传，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N322（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告音频中存在“七天牙齿七天美白四个度”，口腔清洁类产品作出特定时间下牙齿美白具体效果的承诺，且未提供对应的有效核验证明材料，因此不通过。)"
+  },
+  {
+   "group": "口腔清洁功效",
+   "rows": [
+    "N339（1）"
+   ],
+   "text": "您好，口腔清洁类产品不得夸大宣传产品或产品成分的功效，如：去牙结石、比洗牙效果还要好、一刷即白等，请修改，谢谢。 (广告<视频>中存在“该产品能让牙齿特别特别白，具有牙齿美白功效”，宣传的产品功效没有对应的相关证明材料，因此不通过。)"
+  },
+  {
+   "group": "化妆品及美容工具功效",
+   "rows": [
+    "N12（1）",
+    "N22（1）",
+    "N41（1）",
+    "N44（1）",
+    "N46（1）",
+    "N48（1）",
+    "N53（1）",
+    "N58（1）",
+    "N59（1）",
+    "N67（1）",
+    "N70（1）",
+    "N77（1）",
+    "N136（1）",
+    "N159（1）"
+   ],
+   "text": "您好，化妆品或美容工具不得夸大宣传产品或产品成分的功效，包括但不限于夸大效果展示、宣称堪比医美效果、明示或暗示产品可食用、承诺产品起效的时间或用量、承诺产品的维持时间、宣传任何问题都可以改善以及其他与客观事实不符的虚假功效，请修改，谢谢。"
+  },
+  {
+   "group": "化妆品及美容工具功效",
+   "rows": [
+    "N25（1）",
+    "N26（1）"
+   ],
+   "text": "您好，化妆品或美容工具不得夸大宣传产品或产品成分的功效，包括但不限于夸大效果展示、宣称堪比医美效果、明示或暗示产品可食用、承诺产品起效的时间或用量、承诺产品的维持时间、宣传任何问题都可以改善以及其他与客观事实不符的虚假功效，请修改，谢谢。 (广告<音频、视频字幕、视频画面>中存在“使用气垫后人物皮肤被夸赞细嫩，水喷洒不脱妆”，推广化妆品时通过使用产品后肌肤状态改善的表述承诺产品效果，且出现不符合常规使用场景的夸张防水不脱妆实验，因此不通过。,)"
+  },
+  {
+   "group": "化妆品及美容工具功效",
+   "rows": [
+    "N13（1）"
+   ],
+   "text": "您好，化妆品或美容工具不得夸大宣传产品或产品成分的功效，包括但不限于夸大效果展示、宣称堪比医美效果、明示或暗示产品可食用、承诺产品起效的时间或用量、承诺产品的维持时间、宣传任何问题都可以改善以及其他与客观事实不符的虚假功效，请修改，谢谢。 (广告视频字幕和音频中存在“我就怕你嫌好的太快”“反馈很快”，推广非即时性效果的祛斑美白类化妆品时，通过模糊的快速起效相关表述关联使用效果、承诺产品功效，因此不通过。)"
+  },
+  {
+   "group": "化妆品及美容工具功效",
+   "rows": [
+    "N19（1）"
+   ],
+   "text": "您好，化妆品或美容工具不得夸大宣传产品或产品成分的功效，包括但不限于夸大效果展示、宣称堪比医美效果、明示或暗示产品可食用、承诺产品起效的时间或用量、承诺产品的维持时间、宣传任何问题都可以改善以及其他与客观事实不符的虚假功效，请修改，谢谢。 (广告<视频>中存在“斑驳斑驳显得毛孔粗大”，普通化妆品不得使用祛斑美白类特殊化妆品的功效相关表述，因此不通过。)"
+  },
+  {
+   "group": "化妆品及美容工具功效",
+   "rows": [
+    "N40（1）"
+   ],
+   "text": "您好，化妆品或美容工具不得夸大宣传产品或产品成分的功效，包括但不限于夸大效果展示、宣称堪比医美效果、明示或暗示产品可食用、承诺产品起效的时间或用量、承诺产品的维持时间、宣传任何问题都可以改善以及其他与客观事实不符的虚假功效，请修改，谢谢。 (广告<视频>中存在“真的美白效果太狠了”，明示推广的护肤面膜可实现皮肤从黑黄到白皙的美白效果，未提供该面膜品类对应的美白功效合规佐证，不存在允许情形，因此不通过。)"
+  },
+  {
+   "group": "化妆品及美容工具功效",
+   "rows": [
+    "N43（1）"
+   ],
+   "text": "您好，化妆品或美容工具不得夸大宣传产品或产品成分的功效，包括但不限于夸大效果展示、宣称堪比医美效果、明示或暗示产品可食用、承诺产品起效的时间或用量、承诺产品的维持时间、宣传任何问题都可以改善以及其他与客观事实不符的虚假功效，请修改，谢谢。 (广告<音频>中存在“你敷半个小时他都很难有这样的提亮效果。我敷五分钟，你看我的脸是不是透亮有光泽，肤色暗沉的，肤色暗黄的，针对后天形成的浅层肌肤小瑕疵，很多情况都能起到温和的提亮舒缓作用”，推广普通化妆品时暗示产品可产生让皮肤本身变白的美白效果，因此不通过。)"
+  },
+  {
+   "group": "化妆品及美容工具功效",
+   "rows": [
+    "N45（1）"
+   ],
+   "text": "您好，化妆品或美容工具不得夸大宣传产品或产品成分的功效，包括但不限于夸大效果展示、宣称堪比医美效果、明示或暗示产品可食用、承诺产品起效的时间或用量、承诺产品的维持时间、宣传任何问题都可以改善以及其他与客观事实不符的虚假功效，请修改，谢谢。 (广告音频中存在“这个脸贼亮贼亮的”，推广普通化妆品时明示暗示产品可产生让皮肤本身变白的美白效果，因此不通过。)"
+  },
+  {
+   "group": "化妆品及美容工具功效",
+   "rows": [
+    "N49（1）"
+   ],
+   "text": "您好，化妆品或美容工具不得夸大宣传产品或产品成分的功效，包括但不限于夸大效果展示、宣称堪比医美效果、明示或暗示产品可食用、承诺产品起效的时间或用量、承诺产品的维持时间、宣传任何问题都可以改善以及其他与客观事实不符的虚假功效，请修改，谢谢。 (广告音频中存在“你记得我这里是不是之前是凹的？你看我的脸，这里全脸用完就是全脸喷，你看我用完它之后脸亮不亮？不但亮还嫩，特别特别嫩”，推广化妆品时涉及使用产品后肌肤状态有改善的表述，承诺产品使用效果，因此不通过。)"
+  },
+  {
+   "group": "化妆品及美容工具功效",
+   "rows": [
+    "N50（1）"
+   ],
+   "text": "您好，化妆品或美容工具不得夸大宣传产品或产品成分的功效，包括但不限于夸大效果展示、宣称堪比医美效果、明示或暗示产品可食用、承诺产品起效的时间或用量、承诺产品的维持时间、宣传任何问题都可以改善以及其他与客观事实不符的虚假功效，请修改，谢谢。 (广告<音频>中存在“是不是越用脸越滑，越用脸越饱满，越用脸越紧致”，推广化妆品时，以第一视角宣称使用产品后肌肤状态出现了可识别的具体变化，因此不通过。)"
+  },
+  {
+   "group": "化妆品及美容工具功效",
+   "rows": [
+    "N51（2）"
+   ],
+   "text": "您好，化妆品或美容工具不得夸大宣传产品或产品成分的功效，包括但不限于夸大效果展示、宣称堪比医美效果、明示或暗示产品可食用、承诺产品起效的时间或用量、承诺产品的维持时间、宣传任何问题都可以改善以及其他与客观事实不符的虚假功效，请修改，谢谢。 (广告音频中存在“你们看我的脖子能不能看到我的脖子上有多亮，这水谁用谁亮，直接都喷了，而且皮肤细”，推广普通化妆品时明示暗示该产品使用后可让皮肤本身变得明亮细腻，因此不通过。)"
+  },
+  {
+   "group": "化妆品及美容工具功效",
+   "rows": [
+    "N52（1）"
+   ],
+   "text": "您好，化妆品或美容工具不得夸大宣传产品或产品成分的功效，包括但不限于夸大效果展示、宣称堪比医美效果、明示或暗示产品可食用、承诺产品起效的时间或用量、承诺产品的维持时间、宣传任何问题都可以改善以及其他与客观事实不符的虚假功效，请修改，谢谢。 (广告音频中存在“然后你一油就不干，一油就不会长纹了”，推广普通眼部护理化妆品，宣称使用产品后眼周不会产生皱纹，属于明确指向使用产品后眼部肌肤状态出现具体可识别变化的内容，因此不通过。)"
+  },
+  {
+   "group": "化妆品及美容工具功效",
+   "rows": [
+    "N55（1）"
+   ],
+   "text": "您好，化妆品或美容工具不得夸大宣传产品或产品成分的功效，包括但不限于夸大效果展示、宣称堪比医美效果、明示或暗示产品可食用、承诺产品起效的时间或用量、承诺产品的维持时间、宣传任何问题都可以改善以及其他与客观事实不符的虚假功效，请修改，谢谢。 (广告音频中存在“是因为这款面膜本身真的美白效果太狠了”，推广普通化妆品时明示产品具有美白特化功效，因此不通过。)"
+  },
+  {
+   "group": "化妆品及美容工具功效",
+   "rows": [
+    "N56（1）"
+   ],
+   "text": "您好，化妆品或美容工具不得夸大宣传产品或产品成分的功效，包括但不限于夸大效果展示、宣称堪比医美效果、明示或暗示产品可食用、承诺产品起效的时间或用量、承诺产品的维持时间、宣传任何问题都可以改善以及其他与客观事实不符的虚假功效，请修改，谢谢。 (广告<音频>中存在“如果你长了很多年的斑，皮肤很黑，试试”，推广普通化妆品时涉及祛斑美白类特殊化妆品相关的功效描述，不符合允许条件，违反化妆品推广管控要求，因此不通过。)"
+  },
+  {
+   "group": "化妆品及美容工具功效",
+   "rows": [
+    "N61（1）"
+   ],
+   "text": "您好，化妆品或美容工具不得夸大宣传产品或产品成分的功效，包括但不限于夸大效果展示、宣称堪比医美效果、明示或暗示产品可食用、承诺产品起效的时间或用量、承诺产品的维持时间、宣传任何问题都可以改善以及其他与客观事实不符的虚假功效，请修改，谢谢。 (广告<音频>中存在“因为它是非常温和的美白祛斑”，推广的祛斑美白类特殊化妆品宣传的相关功效，未提供对应自身产品功效范围备注可支持该宣传的匹配有效资质，宣传功效超出备案备注范围，因此不通过。)"
+  },
+  {
+   "group": "化妆品及美容工具功效",
+   "rows": [
+    "N62（1）"
+   ],
+   "text": "您好，化妆品或美容工具不得夸大宣传产品或产品成分的功效，包括但不限于夸大效果展示、宣称堪比医美效果、明示或暗示产品可食用、承诺产品起效的时间或用量、承诺产品的维持时间、宣传任何问题都可以改善以及其他与客观事实不符的虚假功效，请修改，谢谢。 (广告音频中存在“它可以让你白的发光，而且它可以让你白的发亮”，推广普通化妆品时明示产品具备美白功效，无对应本产品的有效合规证明支撑，因此不通过。)"
+  },
+  {
+   "group": "化妆品及美容工具功效",
+   "rows": [
+    "N63（1）"
+   ],
+   "text": "您好，化妆品或美容工具不得夸大宣传产品或产品成分的功效，包括但不限于夸大效果展示、宣称堪比医美效果、明示或暗示产品可食用、承诺产品起效的时间或用量、承诺产品的维持时间、宣传任何问题都可以改善以及其他与客观事实不符的虚假功效，请修改，谢谢。 (广告<音频>中存在“感觉两个脸颜色都真的都不一样了”，该表述属于对产品使用后肌肤状态产生明显改善的效果承诺，推广化妆品不得出现此类承诺产品使用效果的相关表述，因此不通过。)"
+  },
+  {
+   "group": "化妆品及美容工具功效",
+   "rows": [
+    "N64（1）"
+   ],
+   "text": "您好，化妆品或美容工具不得夸大宣传产品或产品成分的功效，包括但不限于夸大效果展示、宣称堪比医美效果、明示或暗示产品可食用、承诺产品起效的时间或用量、承诺产品的维持时间、宣传任何问题都可以改善以及其他与客观事实不符的虚假功效，请修改，谢谢。 (广告音频中存在“淡化细纹，紧致轮廓”，推广化妆品时宣称使用该产品后可淡化细纹、紧致轮廓，涉及使用之后肌肤状态有改善的表述以承诺产品使用效果，因此不通过。)"
+  },
+  {
+   "group": "化妆品及美容工具功效",
+   "rows": [
+    "N65（1）"
+   ],
+   "text": "您好，化妆品或美容工具不得夸大宣传产品或产品成分的功效，包括但不限于夸大效果展示、宣称堪比医美效果、明示或暗示产品可食用、承诺产品起效的时间或用量、承诺产品的维持时间、宣传任何问题都可以改善以及其他与客观事实不符的虚假功效，请修改，谢谢。 (广告<音频>中存在“它专门针对我们皮肤干的，皮肤松垮的，你用完它之后真的改变很大，这个水的话能改变你的干，能改变你的松垮，能改变你的凹陷”，宣称使用该化妆品后可改善脸部皮肤干、松垮、凹陷的可见瑕疵状态，属于不符合管控要求的内容，因此不通过。)"
+  },
+  {
+   "group": "化妆品及美容工具功效",
+   "rows": [
+    "N66（1）"
+   ],
+   "text": "您好，化妆品或美容工具不得夸大宣传产品或产品成分的功效，包括但不限于夸大效果展示、宣称堪比医美效果、明示或暗示产品可食用、承诺产品起效的时间或用量、承诺产品的维持时间、宣传任何问题都可以改善以及其他与客观事实不符的虚假功效，请修改，谢谢。 (广告<视频>中存在“下眼皮有颜色有纹的，那你就涂下眼皮”，针对下眼皮有颜色、有纹的肌肤问题，关联对应产品的功效进行引导，不属于仅描述个人使用感受的允许范畴，因此不通过。)"
+  },
+  {
+   "group": "化妆品及美容工具功效",
+   "rows": [
+    "N99（1）"
+   ],
+   "text": "您好，化妆品或美容工具不得夸大宣传产品或产品成分的功效，包括但不限于夸大效果展示、宣称堪比医美效果、明示或暗示产品可食用、承诺产品起效的时间或用量、承诺产品的维持时间、宣传任何问题都可以改善以及其他与客观事实不符的虚假功效，请修改，谢谢。 (广告<音频>中存在“每晚涂一次就够了”，推广非即时性效果的护肤油霜，通过明确的使用频次用量关联产品使用效果，承诺产品起效方式，不属于即时性功效产品也不存在售后承诺等允许情形，因此不通过。)"
+  },
+  {
+   "group": "化妆品及美容工具功效",
+   "rows": [
+    "N134（2）"
+   ],
+   "text": "您好，化妆品或美容工具不得夸大宣传产品或产品成分的功效，包括但不限于夸大效果展示、宣称堪比医美效果、明示或暗示产品可食用、承诺产品起效的时间或用量、承诺产品的维持时间、宣传任何问题都可以改善以及其他与客观事实不符的虚假功效，请修改，谢谢。 (广告音频中存在“这个眼油我真的好喜欢用，看，我已经用了这么多了，周围的很多朋友在我的安利下都开始跟着用了，基本上都快成自来水了，坚持以油养肤，这个眼周真的会变得饱满又透亮，眼周状态稳定又细，感觉营养都被牢牢的锁住，透出来的就是大写的嘭弹嫩亮”，推广化妆品时宣称使用后眼周肌肤状态获得改善，以此承诺产品使用效果，因此不通过。)"
+  },
+  {
+   "group": "化妆品及美容工具功效",
+   "rows": [
+    "N168（1）"
+   ],
+   "text": "您好，化妆品或美容工具不得夸大宣传产品或产品成分的功效，包括但不限于夸大效果展示、宣称堪比医美效果、明示或暗示产品可食用、承诺产品起效的时间或用量、承诺产品的维持时间、宣传任何问题都可以改善以及其他与客观事实不符的虚假功效，请修改，谢谢。 (广告<音频>中存在“又能让你白，又能让你脸上斑淡”，推广化妆品时直接承诺产品可实现美白、淡化斑点的肌肤改善效果，因此不通过。)"
+  },
+  {
+   "group": "化妆品及美容工具功效",
+   "rows": [
+    "N185（1）"
+   ],
+   "text": "您好，化妆品或美容工具不得夸大宣传产品或产品成分的功效，包括但不限于夸大效果展示、宣称堪比医美效果、明示或暗示产品可食用、承诺产品起效的时间或用量、承诺产品的维持时间、宣传任何问题都可以改善以及其他与客观事实不符的虚假功效，请修改，谢谢。 (广告<视频画面>中存在“展示使用兰花面霜后脸部皮肤从有可见瑕疵到光滑无暇的效果对比内容”，化妆品类内容不得展示使用产品前后的脸部皮肤瑕疵改善效果对比，因此不通过。)"
+  },
+  {
+   "group": "化妆品及美容工具功效",
+   "rows": [
+    "N302（1）"
+   ],
+   "text": "您好，化妆品或美容工具不得夸大宣传产品或产品成分的功效，包括但不限于夸大效果展示、宣称堪比医美效果、明示或暗示产品可食用、承诺产品起效的时间或用量、承诺产品的维持时间、宣传任何问题都可以改善以及其他与客观事实不符的虚假功效，请修改，谢谢。 (广告<音频/视频字幕>中存在“会用油的女人老的慢”“用完油之后你才发现，哇，原来你自己可以那么年轻，可以皮肤细嫩到这个程度”，推广普通化妆品时作出了使用产品后肌肤状态改善的效果承诺，且无对应产品的有效合规证明，不存在可允许的相关情形，因此不通过。)"
+  },
+  {
+   "group": "化妆品及美容工具功效",
+   "rows": [
+    "N319（1）"
+   ],
+   "text": "您好，化妆品或美容工具不得夸大宣传产品或产品成分的功效，包括但不限于夸大效果展示、宣称堪比医美效果、明示或暗示产品可食用、承诺产品起效的时间或用量、承诺产品的维持时间、宣传任何问题都可以改善以及其他与客观事实不符的虚假功效，请修改，谢谢。 (广告音频中存在“你敢不敢用一次就一次”，推广非即时性效果的化妆品时，通过具体使用次数关联承诺使用效果，因此不通过。)"
+  },
+  {
+   "group": "化妆品及美容工具功效",
+   "rows": [
+    "N326（1）"
+   ],
+   "text": "您好，化妆品或美容工具不得夸大宣传产品或产品成分的功效，包括但不限于夸大效果展示、宣称堪比医美效果、明示或暗示产品可食用、承诺产品起效的时间或用量、承诺产品的维持时间、宣传任何问题都可以改善以及其他与客观事实不符的虚假功效，请修改，谢谢。 (广告<音频>中存在“不管你脸上有多少条皱纹，不管你脸有多老，你拿到这款乳的话”，推广化妆品时涉及承诺产品使用后可改善皱纹相关肌肤状态的效果表述，不符合允许要求，因此不通过。)"
+  },
+  {
+   "group": "化妆品及美容工具功效",
+   "rows": [
+    "N395（1）"
+   ],
+   "text": "您好，化妆品或美容工具不得夸大宣传产品或产品成分的功效，包括但不限于夸大效果展示、宣称堪比医美效果、明示或暗示产品可食用、承诺产品起效的时间或用量、承诺产品的维持时间、宣传任何问题都可以改善以及其他与客观事实不符的虚假功效，请修改，谢谢。 (标题中存在\"院线级抗皱\"内容。)"
+  },
+  {
+   "group": "客观事实与活动",
+   "rows": [
+    "N23（1）",
+    "N57（1）",
+    "N76（1）",
+    "N79（1）",
+    "N80（1）",
+    "N81（1）",
+    "N98（1）",
+    "N123（1）",
+    "N128（1）",
+    "N137（1）",
+    "N143（1）",
+    "N152（1）",
+    "N162（1）",
+    "N303（1）",
+    "N316（1）"
+   ],
+   "text": "您好，广告素材中不得涉及有违客观事实或者反常识的虚假描述，请修改，谢谢。 (广告中含有无事实依据的活动误导盲目消费的描述，因此不通过。)"
+  },
+  {
+   "group": "客观事实与活动",
+   "rows": [
+    "N71（1）",
+    "N72（1）",
+    "N75（1）",
+    "N102（1）",
+    "N105（1）",
+    "N107（1）",
+    "N115（1）",
+    "N120（1）",
+    "N121（1）",
+    "N124（1）",
+    "N126（1）",
+    "N127（1）",
+    "N130（1）"
+   ],
+   "text": "您好，广告素材中不得涉及有违客观事实或者反常识的虚假描述，请修改，谢谢。"
+  },
+  {
+   "group": "客观事实与活动",
+   "rows": [
+    "N96（1）",
+    "N109（1）",
+    "N110（1）",
+    "N131（1）",
+    "N139（1）",
+    "N161（1）",
+    "N166（1）",
+    "N292（1）",
+    "N304（1）"
+   ],
+   "text": "您好，广告素材中不得涉及有违客观事实或者反常识的虚假描述，请修改，谢谢。 (广告中含有涉及无事实依据的活动误导盲目消费的描述，因此不通过。)"
+  },
+  {
+   "group": "客观事实与活动",
+   "rows": [
+    "N9（1）",
+    "N10（1）"
+   ],
+   "text": "您好，广告素材中不得涉及有违客观事实或者反常识的虚假描述，请修改，谢谢。 (广告中含有无事实依据的活动误导盲目消费，如最后一次/批/场/波/个、就这一次等的描述，因此不通过。)"
+  },
+  {
+   "group": "客观事实与活动",
+   "rows": [
+    "N47（1）"
+   ],
+   "text": "您好，广告素材中不得涉及有违客观事实或者反常识的虚假描述，请修改，谢谢。 (广告中含有有违客观事实的虚假描述，因此不通过。)"
+  },
+  {
+   "group": "作品可见性与删除",
+   "rows": [
+    "N32（3）",
+    "N33（3）",
+    "N34（3）",
+    "N35（3）",
+    "N36（3）",
+    "N37（2）",
+    "N38（2）",
+    "N299（3）",
+    "N300（1）",
+    "N373（2）",
+    "N374（2）",
+    "N375（3）",
+    "N376（3）",
+    "N377（2）",
+    "N378（3）",
+    "N379（2）"
+   ],
+   "text": "视频状态为仅自己可见，建议将视频设为公开，以获得更多优质流量。"
+  },
+  {
+   "group": "作品可见性与删除",
+   "rows": [
+    "N32（1）",
+    "N33（1）",
+    "N34（1）",
+    "N35（1）",
+    "N36（1）",
+    "N37（1）",
+    "N38（1）",
+    "N373（1）",
+    "N374（1）",
+    "N375（1）",
+    "N376（1）",
+    "N377（1）",
+    "N378（1）"
+   ],
+   "text": "该视频已被作者设置为仅自己可见，建议将视频设为公开，以获得更多优质流量。"
+  },
+  {
+   "group": "作品可见性与删除",
+   "rows": [
+    "N298（1）"
+   ],
+   "text": "该视频已被作者删除，建议更换视频素材以获得更多优质流量。"
+  },
+  {
+   "group": "作品可见性与删除",
+   "rows": [
+    "N299（1）"
+   ],
+   "text": "该视频已被设置为仅自己可见，请选择其他视频进行投放。"
+  },
+  {
+   "group": "商品展示与命名",
+   "rows": [
+    "N15（1）",
+    "N18（1）",
+    "N21（1）",
+    "N144（1）",
+    "N367（1）",
+    "N385（1）",
+    "N390（1）",
+    "N393（1）",
+    "N394（1）"
+   ],
+   "text": "您好，为提升您的投放效果，建议您对广告内容进行优化，广告内容需详细展示并说明推广的产品或服务，请知悉，谢谢。"
+  },
+  {
+   "group": "商品展示与命名",
+   "rows": [
+    "N97（1）",
+    "N119（1）",
+    "N301（1）",
+    "N309（1）",
+    "N323（1）",
+    "N383（1）",
+    "N387（1）",
+    "N389（1）"
+   ],
+   "text": "您好，为提升您的投放效果，建议您对广告内容进行优化，广告内容需详细展示并说明推广的产品或服务，请知悉，谢谢。 (推广内容需详细展示及说明所推广的产品或服务。)"
+  },
+  {
+   "group": "商品展示与命名",
+   "rows": [
+    "N94（1）",
+    "N104（1）"
+   ],
+   "text": "您好，为提升您的投放效果，建议您对视频内容进行优化，化妆品广告视频建议完整清晰展示推广产品的报备名称信息，请知悉，谢谢。"
+  },
+  {
+   "group": "商品展示与命名",
+   "rows": [
+    "N16（1）"
+   ],
+   "text": "您好，广告内容与推广产品／服务关联度低，请修改，谢谢。"
+  },
+  {
+   "group": "商品展示与命名",
+   "rows": [
+    "N78（1）"
+   ],
+   "text": "您好，素材中需详细展示及说明所推广的产品或服务，确保用户通过素材了解实际推广内容。如有其他疑问，可到巨量学官网查询更多广告审核规则（巨量学-帮助中心-广告审核），谢谢。"
+  },
+  {
+   "group": "其他反馈",
+   "rows": [
+    "N24（2）",
+    "N28（1）"
+   ],
+   "text": "您好，为提升您的投放效果，建议您对广告投放内容进行优化，广告内容中涉及的剧情营销易对用户产生误导，请知悉调整，谢谢。"
+  },
+  {
+   "group": "其他反馈",
+   "rows": [
+    "N380（1）",
+    "N384（1）"
+   ],
+   "text": "您好，广告素材涉及未授权明星、名人、大师等人物的名义、肖像等内容，请修改或提供相应授权，谢谢。"
+  },
+  {
+   "group": "其他反馈",
+   "rows": [
+    "N11（1）"
+   ],
+   "text": "您好，广告中不得涉及制造容貌焦虑的内容，如暗示因容貌不佳而造成负面的心理状态等，请修改，谢谢。"
+  },
+  {
+   "group": "其他反馈",
+   "rows": [
+    "N14（1）"
+   ],
+   "text": "您好，广告中不得涉及不文明用语和不文明行为，及其他不良社会现象，如绿茶婊、矮矬穷、下跪磕头、吵架等言行举止，请修改，谢谢。 (广告<视频>中存在“你就这样气我妈的”，该内容包含常见脏话，因此不通过。)"
+  },
+  {
+   "group": "其他反馈",
+   "rows": [
+    "N20（1）"
+   ],
+   "text": "您好，为提升您的投放效果，建议您对广告中的错别字、不规范用语使用进行优化，请知悉 (广告<视频>中存在“5000w”，使用“w”代替“万”属于不规范用语代替正常文字内容，因此不通过。)"
+  },
+  {
+   "group": "其他反馈",
+   "rows": [
+    "N31（1）"
+   ],
+   "text": "您好，广告中不得涉及不文明用语和不文明行为，及其他不良社会现象，如绿茶婊、矮矬穷、下跪磕头、吵架等言行举止，请修改，谢谢。 (广告<音频>中存在“你现在越来越牛掰了是吧”，“牛掰”是“牛逼”的谐音变体，属于与性器官相关的粗俗词汇，因此不通过。)"
+  },
+  {
+   "group": "其他反馈",
+   "rows": [
+    "N39（1）"
+   ],
+   "text": "您好，广告中不得涉及“国家级”、“最高级”、“顶级”、“首选”、“绝无仅有”、“史无前例”、“第一”等绝对化用语，请修改；如为客观事实，请出示相关证明，谢谢。 (标题中存在\"最佳舞伴\"内容。)"
+  },
+  {
+   "group": "其他反馈",
+   "rows": [
+    "N51（1）"
+   ],
+   "text": "您好，素材中不得使用无事实依据的绝对化用语，包括使用“国家级、最佳、顶级、极品、销量领先、领导品牌、独家、唯一”等用语及其同义表述。请对素材内容进行修改，若素材中的绝对化用语属于客观事实，请上传相关证明至广告账户后台以供审核。如有其他疑问，可到巨量学官网查询更多广告审核规则（巨量学－帮助中心－广告审核），谢谢。 (广告音频中存在“超级无敌牛”“这水谁用谁亮”，广告视频字幕中存在“超级无敌牛”“这水谁用谁亮”，使用绝对化用语且明示产品功效，因此不通过。)"
+  },
+  {
+   "group": "其他反馈",
+   "rows": [
+    "N93（1）"
+   ],
+   "text": "您好，广告投放时间／活动已过时效，请修改，谢谢。"
+  },
+  {
+   "group": "其他反馈",
+   "rows": [
+    "N103（1）"
+   ],
+   "text": "您好，为提升您的投放效果，建议您对广告中的错别字、不规范用语使用进行优化，请知悉"
+  },
+  {
+   "group": "其他反馈",
+   "rows": [
+    "N134（1）"
+   ],
+   "text": "您好，素材中不得利用弱势群体形象进行悲情营销，不得夸大自然灾害等造成的负面影响，不得涉及违反常理的虚假赌誓，不得涉及恶意拉踩同行、不得涉及虚假新闻报道等内容，请修改，谢谢。 (广告中含有利用悲情营销、虚拟人设等形式来煽动用户情绪的描述，因此不通过。)"
+  },
+  {
+   "group": "其他反馈",
+   "rows": [
+    "N135（1）"
+   ],
+   "text": "您好，素材中不得利用弱势群体形象进行悲情营销，不得夸大自然灾害等造成的负面影响，不得涉及违反常理的虚假赌誓，不得涉及恶意拉踩同行、不得涉及虚假新闻报道等内容，请修改，谢谢。"
+  },
+  {
+   "group": "其他反馈",
+   "rows": [
+    "N381（1）"
+   ],
+   "text": "您好，素材中不得含有关于产品功效、安全性或治愈率等保证性内容，请修改，谢谢。"
+  },
+  {
+   "group": "其他反馈",
+   "rows": [
+    "N382（1）"
+   ],
+   "text": "您好，素材中不得使用或者变相使用国家机关工作人员的名义或者形象，请修改，谢谢。"
+  },
+  {
+   "group": "其他反馈",
+   "rows": [
+    "N386（1）"
+   ],
+   "text": "您好，广告中不得涉及封建迷信如看风水、辟邪、护平安等相关内容，请修改，谢谢。 (广告中含有封建迷信的内容的描述，因此不通过。)"
+  },
+  {
+   "group": "其他反馈",
+   "rows": [
+    "N388（1）"
+   ],
+   "text": "您好，广告中不得涉及封建迷信如看风水、辟邪、护平安等相关内容，请修改，谢谢。 (广告中含有封建迷信内容中的招财、旺财的描述，因此不通过。)"
+  },
+  {
+   "group": "其他反馈",
+   "rows": [
+    "N391（1）"
+   ],
+   "text": "您好，素材中不得利用弱势群体形象进行悲情营销，不得夸大自然灾害等造成的负面影响，不得涉及违反常理的虚假赌誓，不得涉及恶意拉踩同行、不得涉及虚假新闻报道等内容，请修改，谢谢。 (广告中含有利用悲情营销的形式来煽动用户情绪的描述，因此不通过。)"
+  },
+  {
+   "group": "其他反馈",
+   "rows": [
+    "N393（2）"
+   ],
+   "text": "您好，广告中不得涉及不良导向的内容，请修改，谢谢。 (广告中含有纯美女/帅哥展示类素材，和正常素材存在明显拼接痕迹，刻意制造与主体关联的情况的描述，因此不通过。)"
+  },
+  {
+   "group": "笼统内容提示",
+   "rows": [
+    "N32（2）",
+    "N33（2）",
+    "N34（2）",
+    "N35（2）",
+    "N36（2）",
+    "N37（3）",
+    "N38（3）",
+    "N299（2）",
+    "N300（2）",
+    "N373（3）",
+    "N374（3）",
+    "N375（2）",
+    "N376（2）",
+    "N377（3）",
+    "N378（2）",
+    "N379（1）"
+   ],
+   "text": "视频内容暂不符合投放要求"
+  },
+  {
+   "group": "数据、专利、资质及研发",
+   "rows": [
+    "N60（1）",
+    "N88（1）",
+    "N106（1）",
+    "N116（1）",
+    "N141（1）"
+   ],
+   "text": "您好，请提供所推广化妆品相关资质（包括：生产方化妆品生产许可证、代生产合同或经销证明、国产（非）特殊化妆品食药监查询截图／行政许可批件／注册证、化妆品外包装照片、涉及进口化妆品需提供食药监行政部门备案登记以及《进口化妆品行政许可批件》），谢谢。"
+  },
+  {
+   "group": "数据、专利、资质及研发",
+   "rows": [
+    "N8（1）",
+    "N17（1）"
+   ],
+   "text": "您好，广告中涉及专利，请提供专利证书以供审核，需要标明专利号、专利种类，谢谢 (广告<音频、视频字幕、视频画面>中存在“抗皱紧致都有专利和资格证书、五重专利”，提及专利相关内容时，未在素材中明确清晰展示对应专利的专利号和专利种类，因此不通过。)"
+  },
+  {
+   "group": "数据、专利、资质及研发",
+   "rows": [
+    "N42（1）",
+    "N69（1）"
+   ],
+   "text": "您好，广告中涉及具体数据展示或使用数据／统计资料／调查结果／文摘／引用语，请提供数据真实性证明且标明来源，谢谢。"
+  },
+  {
+   "group": "数据、专利、资质及研发",
+   "rows": [
+    "N396（1）",
+    "N397（1）"
+   ],
+   "text": "您好，广告中涉及专利，请提供专利证书以供审核，需要标明专利号、专利种类，谢谢 (广告<音频、视频字幕>中存在“三大发明专利”，素材中出现具体数字加专利的相关表述，未提供对应数量的专利证书，也未在素材中明确展示对应专利的专利号和专利种类，因此不通过。)"
+  },
+  {
+   "group": "数据、专利、资质及研发",
+   "rows": [
+    "N54（1）"
+   ],
+   "text": "您好，广告中涉及某品牌／单位研制研发，需提供合作协议或相关证明，谢谢。 (广告视频中存在“我今天来自国际的研发团”，宣传商品由国际研发团队研发，无对应可证明该主体参与商品研制、研发的相关证明材料，因此不通过。)"
+  },
+  {
+   "group": "数据、专利、资质及研发",
+   "rows": [
+    "N73（1）"
+   ],
+   "text": "您好，广告中涉及具体数据展示或使用数据／统计资料／调查结果／文摘／引用语，请提供数据真实性证明且标明来源，谢谢。 (广告<视频>中存在“你们一年可以卖1亿件”“一天能卖几十万瓶”“5年前就卖”，使用未提供对应证明或可核验来源的具体销售数据，作为商品热销、品质和市场地位的依据进行宣传，因此不通过。)"
+  },
+  {
+   "group": "数据、专利、资质及研发",
+   "rows": [
+    "N95（1）"
+   ],
+   "text": "您好，广告中涉及具体数据展示或使用数据／统计资料／调查结果／文摘／引用语，请提供数据真实性证明且标明来源，谢谢。 (广告视频中存在“这个产品啊，已经卖了几百万单了”，将未提供有效证明的具体销售数据作为商品热销和品质优势进行宣传，因此不通过。)"
+  },
+  {
+   "group": "数据、专利、资质及研发",
+   "rows": [
+    "N100（1）"
+   ],
+   "text": "您好，广告中涉及具体数据展示或使用数据／统计资料／调查结果／文摘／引用语，请提供数据真实性证明且标明来源，谢谢。 (广告视频中存在“这个产品啊已经卖了几百万单了”，该内容明示了推广商品的销售数据，且无对应有效证明材料，因此不通过。)"
+  },
+  {
+   "group": "未经证实或拉踩",
+   "rows": [
+    "N24（1）",
+    "N27（1）",
+    "N30（1）",
+    "N108（1）",
+    "N129（1）",
+    "N165（1）",
+    "N169（1）",
+    "N184（1）",
+    "N296（1）",
+    "N328（1）",
+    "N366（1）",
+    "N368（1）",
+    "N369（1）",
+    "N371（1）"
+   ],
+   "text": "您好，为提升您的投放效果，建议您对广告投放内容进行优化，广告内容中涉及未经证实的内容，如贬低拉踩其他商品或服务等行为，易对用户造成误导，请知悉调整，谢谢。"
+  },
+  {
+   "group": "隐晦描述",
+   "rows": [
+    "N28（2）",
+    "N29（1）",
+    "N111（1）",
+    "N140（1）",
+    "N145（1）",
+    "N182（1）",
+    "N183（1）",
+    "N228（1）",
+    "N297（1）",
+    "N308（1）",
+    "N310（1）",
+    "N370（1）",
+    "N372（1）",
+    "N392（1）"
+   ],
+   "text": "您好，为提升您的投放效果，建议您对广告中涉及的隐晦描述内容进行优化，请知悉。"
+  },
+  {
+   "group": "服务履约",
+   "rows": [
+    "N186（2）",
+    "N342（2）"
+   ],
+   "text": "您好，素材中涉及服务履约宣传，如：退换货规则、赔付规则、质保规则等，需与实际服务保持一致，且提供相关证明文件，谢谢。 (广告音频、视频字幕中存在“买一次管一年”，该表述属于带有具体时间的质量保证类服务承诺，未提供对应的质保类证明，因此不通过。)"
+  },
+  {
+   "group": "服务履约",
+   "rows": [
+    "N187（1）",
+    "N343（1）"
+   ],
+   "text": "您好，素材中涉及服务履约宣传，如：退换货规则、赔付规则、质保规则等，需与实际服务保持一致，且提供相关证明文件，谢谢。 (广告<视频字幕>中存在“买一次管一年”，该内容属于带有具体时间的质量保证类服务承诺，未提供对应的质保类证明，因此不通过。)"
+  },
+  {
+   "group": "服务履约",
+   "rows": [
+    "N188（1）",
+    "N344（1）"
+   ],
+   "text": "您好，素材中涉及服务履约宣传，如：退换货规则、赔付规则、质保规则等，需与实际服务保持一致，且提供相关证明文件，谢谢。 (广告视频画面、视频字幕中存在“买一次管一年”，出现了带有具体时间的质量保证类服务承诺描述，未提供对应的质保类证明，因此不通过。)"
+  },
+  {
+   "group": "服务履约",
+   "rows": [
+    "N189（1）",
+    "N345（1）"
+   ],
+   "text": "您好，素材中涉及服务履约宣传，如：退换货规则、赔付规则、质保规则等，需与实际服务保持一致，且提供相关证明文件，谢谢。 (广告<视频画面、视频字幕>中存在“买一次管一年”，出现具体时间加质量保证类服务承诺的描述，未提交对应质保类证明，因此不通过。)"
+  },
+  {
+   "group": "服务履约",
+   "rows": [
+    "N190（1）",
+    "N346（1）"
+   ],
+   "text": "您好，素材中涉及服务履约宣传，如：退换货规则、赔付规则、质保规则等，需与实际服务保持一致，且提供相关证明文件，谢谢。 (广告视频画面、视频字幕中存在“买一次管一年”“7天牙齿变白”“7天牙齿白4个度”，上述内容属于带有具体时间的效果保证类表述，未提供对应的相关质保证明，因此不通过。)"
+  },
+  {
+   "group": "效果退款",
+   "rows": [
+    "N293（1）",
+    "N363（1）"
+   ],
+   "text": "您好，广告内容不得使用「无效退款／包赔」、「无效免费送／不要钱」等相关描述做商品效果的强保证，如：无效退款、没有止漏不要钱等，请修改，谢谢。 (广告<视频>中存在“你连续拍一个星期，你把这个油用完了，你要说你不好，你来找我”，该内容包含无效表述和涉及经济的履约承诺，因此不通过。)"
+  },
+  {
+   "group": "效果退款",
+   "rows": [
+    "N294（1）",
+    "N364（1）"
+   ],
+   "text": "您好，广告内容不得使用「无效退款／包赔」、「无效免费送／不要钱」等相关描述做商品效果的强保证，如：无效退款、没有止漏不要钱等，请修改，谢谢。 (广告<视频>中存在“你把这个油用完了，你要说你不好的话，你来找我”，该表述属于使用产品后若没有达到预期效果便做出承诺的动作或誓约类内容，因此不通过。)"
+  },
+  {
+   "group": "效果退款",
+   "rows": [
+    "N295（1）",
+    "N365（1）"
+   ],
+   "text": "您好，广告内容不得使用「无效退款／包赔」、「无效免费送／不要钱」等相关描述做商品效果的强保证，如：无效退款、没有止漏不要钱等，请修改，谢谢。 (广告<视频>中存在“你把这个油用完了，你要说你不好的话，你来找我”，该表述涉及使用产品后若效果不好可进行相关处理的内容，因此不通过。)"
+  },
+  {
+   "group": "效果退款",
+   "rows": [
+    "N68（1）"
+   ],
+   "text": "您好，广告内容不得使用「无效退款／包赔」、「无效免费送／不要钱」等相关描述做商品效果的强保证，如：无效退款、没有止漏不要钱等，请修改，谢谢。 (广告音频、视频字幕中存在“旅行装好用的留着，不好用把这些全退给我。他我送你了，一分钱不要，快递费我来出”，使用未达到产品效果就包退、免费送的描述为商品效果做强保证，因此不通过。)"
+  },
+  {
+   "group": "效果退款",
+   "rows": [
+    "N74（1）"
+   ],
+   "text": "您好，广告内容不得使用「无效退款／包赔」、「无效免费送／不要钱」等相关描述做商品效果的强保证，如：无效退款、没有止漏不要钱等，请修改，谢谢。 (广告<音频、视频字幕>中存在“用了不好，没有超越你用的四位数，直接退给我”，使用将产品效果与退款承诺绑定的虚假售后服务描述为商品效果做强保证，不符合允许情形且未提交相关证明，因此不通过。)"
+  },
+  {
+   "group": "效果退款",
+   "rows": [
+    "N89（1）"
+   ],
+   "text": "您好，广告内容不得使用「无效退款／包赔」、「无效免费送／不要钱」等相关描述做商品效果的强保证，如：无效退款、没有止漏不要钱等，请修改，谢谢。"
+  }
+ ]
+}

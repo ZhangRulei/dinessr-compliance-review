@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.local/
+private/
+*.env
+.env*
+*.zip
+*.xlsx
+*.csv
+*.docx
+*.wav
+*.mp4
+*.mov
+*.jpg
+*.png
+*.srt
+*.tmp
