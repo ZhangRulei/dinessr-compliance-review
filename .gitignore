@@ -15,3 +15,5 @@ private/
 *.png
 *.srt
 *.tmp
+复核*.json
+review*.json

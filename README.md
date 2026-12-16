@@ -1,101 +1,121 @@
 # 黛莱皙内容审核 Skill
 
-内部使用。支持巨量千川、腾讯广告 ADQ 和磁力金牛。沿用原版五步流程，增加单品功效证据和同平台历史经验。仅有历史风险时由剪辑判断，不能单独据此要求改片。
+面向巨量千川、腾讯广告 ADQ 和快手磁力金牛的视频、文案与直播话术预审。沿用原版五步流程。**v1.1.0 会在读入素材时自动匹配单品、核对注册备案功效，并在出报告前检查是否漏掉内容。** 历史驳回只用于复核，单靠历史记录不要求改片。
 
-## 安装与使用
+[下载最新正式版](https://github.com/ZhangRulei/dinessr-compliance-review/releases/latest) · [实际审核指令](SKILL.md) · [商品核对方法](references/claim-audit.md) · [历史经验与原文](references/qianchuan-lessons.md)
 
-从 [正式发布](https://github.com/ZhangRulei/dinessr-compliance-review/releases/latest) 下载品牌版 ZIP，将其中的 dinessr-compliance-review 文件夹放入 Codex 的 skills 目录。打开新对话，用 $dinessr-compliance-review 指定审核素材和渠道。
+## 审核顺序及材料
 
-本机需要 Python 3.10 及以上。通过 gh 登录有仓库读取权限的 GitHub 账号后，每个新审核任务会自动检查正式版，发现新版只提醒。离线使用可设置 DINESSR_OFFLINE=1。可手动运行以下命令测试。
-
-~~~powershell
-python -B -X utf8 scripts/check_version.py --fresh
-python -B -X utf8 scripts/check.py --platform 千川 --text "我喜欢这款面霜的质地"
-python -B -X utf8 scripts/check.py --platform 千川 --lessons E03
+~~~mermaid
+flowchart TD
+    A["1. 确定投放平台与场景"] --> B["2. 看完整原片，合读口播、字幕、花字和演示"]
+    B --> C{"是否明示或暗示成品功效？"}
+    C -->|有| D["按编号、名称和简称定位单品，逐项核对公示"]
+    P[("01 单品清单 · 107 条记录")] --> D
+    D --> E["保留有依据、范围疑点和待核项"]
+    C -->|无| F["记录排除原因"]
+    E --> G["3. 扫词库，核白名单，回看未命中段"]
+    F --> G
+    G -->|发现新主张| D
+    G --> H["4. 对照指定平台规则，先独立初判"]
+    Q["02 千川规则原文或 ADQ、金牛对应依据"] --> H
+    H --> I["复核整段推介，回查同平台相似表达"]
+    J["03 历史卡审、台词摘录和去重经验"] --> I
+    I --> K{"输入每行和每条功效线索都已复核？"}
+    K -->|遗漏| B
+    K -->|已覆盖| L["5. 输出单品功效对照、必改、疑似、历史提醒和待核项"]
 ~~~
 
-## 数据和发布范围
+**商品信息什么时候用**　每次运行 check.py 都加载内置快照。输入台词、字幕或画面记录时自动找出功效线索并逐项比对。未识别的俗称、画面演示、跨句暗示由审核助手结合原片补入复核单，再由程序查证。脚本不直接理解视频，也不自动判定违规。
 
-包含内部单品快照、历史反馈摘录和规则资料，请保持仓库私有。原始表格、原始视频、模型、密钥及本机配置不随包分发。基础审核直接使用内置快照。需要逐条回查完整历史或重建索引时，请通过 DINESSR_SOURCE_DIR 指定本机原件目录，详见 references/sources.md。成片处理需要 FFmpeg 和 FFprobe，语音转写另需本地 Whisper 及已校验权重。
+**案例**　“胶原乳有抗皱功效”会查到苏G妆网备字2025004782，公示包括保湿、抗皱、紧致。“七天保证抚平皱纹”仍需按千川 Q05 审核见效承诺。若只说“胶原水”，两款候选都支持保湿，只有一款公示舒缓。此时仅舒缓的归属待核。名称差异本身不报错。
 
-发布新版本时更新 VERSION，在通过测试的提交上创建同名稳定版本 GitHub Release。普通提交不会触发新版提示。上游与定制版关系详见 references/provenance.md。
+## 安装包里有哪些资料
 
-## 原版说明及致谢
+| 数据 | 随包提供 | 何时使用 |
+| --- | --- | --- |
+| [单品清单](references/index.json) | products 含 107 条编号记录，含品名、注册备案号、类别、公示范围、来源和原表行号 | 逐项核对明确及暗示功效。91 条普通公示、2 条特殊化妆品摘要、9 条标签样稿、3 条仅核注册类别、2 条同名牙膏待核。证据不完整时明确说明 |
+| [千川规则原文](references/index.json) | rules 含 Q01–Q58 原文选编和出处 | 根据本片问题查适用条款和例外 |
+| [平台依据](references/platforms.md) | 千川 Q、腾讯 T1–T7、磁力金牛 K1–K4 的查阅指引 | 按渠道与版位分别审核，不跨平台套用 |
+| [早期历史卡审](references/index.json) | cases 含 18 个案例，feedback 含 233 组去重反馈 | 千川初判后复核 |
+| [台词及相似表达](references/expressions.json) | 千川 57 条可追溯引文，归为 27 组。ADQ 另有 6 组归纳提示 | 比对语义、前后镜头和关键条件，不依赖视频文件名 |
+| [历史经验](references/experience.json) 与 [千川案例](references/qianchuan-lessons.md) | 千川和 ADQ 去重统计，千川 17 组经验、39 条反馈引文及用户补充 | 查漏与排除误判。磁力金牛暂无品牌历史记录 |
+| [词库](data/word-library.json) 与 [白名单](references/whitelist.md) | 关键词、别名、正常语境 | 扫描后回到整片核实，未命中也要逐段看 |
 
-以下为原项目的通用说明，品牌版以本仓库 SKILL.md 为准。
+**公开范围**　仓库和安装包包含上述本地快照、规则资料及历史摘录。原始 Excel、Word、驳回 CSV、待审视频、语音模型、复核单、密钥和本机配置均不随包发布。普通审核无需原始文件。扩展检索完整驳回记录、核验历史引文或重建索引才需要相应原件。数据来源和更新方法见 [sources.md](references/sources.md)。
 
-## 内容合规审核 (Content Compliance Review)
+## 安装和使用
 
-对营销文案、短视频脚本、直播话术、商品详情页、信息流广告等商业内容进行「法律红线 + 平台规则」双重合规审查，输出分级风险报告与逐条合规改写建议。
+1. 下载正式发布页中的品牌 ZIP，解压后将 dinessr-compliance-review 文件夹放入 Codex 的 skills 目录。使用 Python 3.10 或更高版本。
+2. 新建对话，附上素材并输入 `$dinessr-compliance-review 只审千川，给我单品备案功效对照、原句、时间点和判断。`
+3. 成片处理需要本机 FFmpeg、FFprobe。语音转写可用本地 Whisper 和已校验权重，或提供字幕。画面文字由助手查看原片后记录。未取得的素材要标注缺口。
 
-## 功能特性
+日常由审核助手完成初查和逐行复核。以下命令可在 Skill 根目录验证本地功能。
 
-- **五步审核工作流**：识别场景 → 法律底线 → 违禁词扫描 → 平台规则 → 分级风险报告
-- **场景分级审核（S0-S5）**：投放场景六档矩阵（自然发布 / 内容加热 / 挂车带货 / 营销投放 / 千川引擎 / 直播加热），两级确认 + 自动识别信号表 + 兜底容错——第一层内容违禁全场景通用，第二层平台生态按场景差异化，杜绝"一刀切最严"
-- **投放预审模块**：Dou+ 两层审核模型（内容违禁 + 平台生态）、内容加热 vs 营销投放通道边界、实战卡审案例库、第三方平台引流 / 品牌IP露出 / 营销推荐词 / 奖励诱导识别；付费投放平台规则（千川、巨量引擎、腾讯广告、小红书聚光、快手磁力金牛、B站花火）
-- **结构化词库**：98 词条 / 678 检索项 / 27 类，三层分级（绝对违禁 / 高风险 / 边界），覆盖 13+ 平台公开规则及实战案例词条（第三方平台引流、营销推荐词、品牌IP露出、奖励诱导）
-- **谐音变体识别**：每个词条支持别名/变体（如"绿泡泡""V我""全网zui低价"），扫描联动命中
-- **白名单防误杀**：正常价格描述、非营销语境"最"、无导流意图的平台提及、非营销语境品牌IP提及等场景自动豁免，避免误杀正常表达
-- **视频/直播检测**：.srt/.vtt 字幕自动剥离时间轴与标签后扫描，多行对白自动合并
-- **专项规则**：AI 双标注与资质红线、电商三一致与功效证据等级 P0-P3、千川低质素材自查、流量表现预测（增值项）
-- **词库持续更新**：`wordlib.py` 提供检索 / 新增 / 校验 / 统计，新词条自动记录更新日志
+~~~powershell
+python -B -X utf8 scripts/check.py --offline --platform 千川 --text "胶原乳主打保湿和抗皱"
+python -B -X utf8 scripts/check.py --offline --claims-only --text "胶原水可以保湿和舒缓"
+python -B -X utf8 scripts/check.py --offline --platform 千川 --section Q05
+python -B -X utf8 scripts/check.py --offline --platform 千川 --lessons E03
+python -B -X utf8 scripts/verify_claim_audit.py
+~~~
 
-## 快速开始
-
-```bash
-# 全量扫描（直接传文本 / 文件 / stdin / 字幕文件均可）
-python scripts/scan_banned_words.py <待审核文本或文件>
-
-# 只扫某层级（absolute=绝对违禁 / high_risk=高风险 / boundary=边界类）
-python scripts/scan_banned_words.py --layer absolute <文本>
-
-# 检索某词条完整信息（来源平台、处罚后果、合规替换）
-python scripts/wordlib.py search --word 全网最低价
-
-# 新增词条并自动记录更新日志
-python scripts/wordlib.py add <新词条.json>
-python scripts/wordlib.py validate
-```
-
-> 所有脚本均为纯 Python 标准库实现，零第三方依赖（`tools/analyze_video.py` 可选依赖 ffmpeg）。
+初查不会自动放行。最终用同一份素材和 --review 校验，遗漏行、遗漏线索和不匹配的复核单均返回非零退出码。指纹覆盖实际输入的时间线、线索与相关单品依据。未提交的画面无法自动检查。详见 [逐段复核示例](references/claim-audit.md)。
 
 ## 目录结构
 
-```
-content-compliance-review/
-├── SKILL.md                       # 审核工作流主文档
-├── data/
-│   └── word-library.json          # 结构化词库（98 词条 / 678 检索项，唯一维护入口）
+~~~text
+dinessr-compliance-review/
+├── SKILL.md                         五步审核指令及报告要求
+├── VERSION                          品牌版版本号
+├── agents/openai.yaml               Skill 名称与默认提示
+├── data/word-library.json           通用词库
 ├── references/
-│   ├── legislation.md             # 法规核心条款与检查清单
-│   ├── platform-rules.md          # 六大平台运营规则与处罚阶梯
-│   ├── banned-words.md            # 八大类违禁词表与合规替换话术
-│   ├── whitelist.md               # 白名单防误杀判定
-│   ├── ai-labeling-rules.md       # AI 双标注与资质红线
-│   ├── ecommerce-evidence.md      # 电商三一致与功效证据等级
-│   ├── flow-prediction.md         # 流量表现预测模型
-│   ├── scenario-matrix.md         # 投放场景分级矩阵（S0-S5 差异基准）
-│   ├── douplus-rules.md           # Dou+ 投放专项（两层审核 / 通道边界 / 实战案例）
-│   └── paid-ad-rules.md           # 其他付费投放平台规则（千川/巨量引擎/腾讯/聚光等）
+│   ├── index.json                   单品 products、千川 rules、历史 cases 和 feedback
+│   ├── claim-audit.md               自动核对及逐段复核单
+│   ├── brand.md                     功效、语境、价格与历史判定边界
+│   ├── sources.md                   数据来源、原件及更新方法
+│   ├── video.md                     音视频取证与时间码
+│   ├── platforms.md                 千川、ADQ、金牛分平台依据
+│   ├── expressions.json             历史台词与相似表达
+│   ├── experience.json              同平台去重统计
+│   ├── history-map.json             历史主题与模板
+│   ├── lessons.json                 千川经验与引文
+│   ├── qianchuan-lessons.md         历史经验可读版
+│   ├── context-cases.md             语境复核用例
+│   ├── legislation.md               通用法规核对清单
+│   ├── scenario-matrix.md           投放场景
+│   ├── platform-rules.md            发布规范
+│   ├── paid-ad-rules.md             付费投放规范
+│   ├── douplus-rules.md             DOU+ 专项
+│   ├── ai-labeling-rules.md         AI 标识
+│   ├── ecommerce-evidence.md        电商活动和证据
+│   ├── banned-words.md              词库查阅版
+│   ├── whitelist.md                 正常语境与例外
+│   ├── flow-prediction.md           可选的流量分析参考
+│   └── provenance.md                上游来源与品牌改造
 ├── scripts/
-│   ├── scan_banned_words.py       # 违禁词自动扫描
-│   └── wordlib.py                 # 词库检索与维护
-└── tools/
-    ├── extract_claims.py          # 提取功效主张清单
-    ├── compare_product_link.py    # 商品信息 vs 宣称比对
-    ├── search_local_evidence.py   # 本地证据检索
-    └── analyze_video.py           # 视频证据准备（需 ffmpeg）
-```
+│   ├── check.py                     统一查询入口
+│   ├── claim_audit.py               自动匹配、逐项查证和漏项检查
+│   ├── check_version.py             检查正式版本
+│   ├── media.py                     本地抽帧与语音处理
+│   ├── review_context.py            多轨时间线与原始反馈检索
+│   ├── build.py                     从 01、02、03 原件重建索引
+│   ├── platforms.py                 平台和来源选择
+│   ├── expressions.py               历史台词匹配
+│   ├── experience.py                历史去重与归纳
+│   ├── lessons.py                   千川经验检索
+│   ├── scan_banned_words.py         词库扫描
+│   ├── wordlib.py                   词库维护
+│   └── verify_*.py                  功效、语境、历史、价格与版本测试
+└── tools/                           声明提取、交易比对、视频分析与本地证据检索
+~~~
 
-## 审核示例
+## 更新与来源
 
-输入直播话术："这是我们家的王炸产品，全网最低价，最后一天了再不买就下架，加V信xxx领券"
+每批审核通过 GitHub CLI 检查一次正式版标签。有新版只提示，不自动安装，也不自动同步飞书、药监网、平台规则或审核后台。可设置 DINESSR_OFFLINE=1 离线运行。使用本地原件时将 DINESSR_SOURCE_DIR 指向原件目录。发布新版需要同时更新 VERSION 和 GitHub 正式发布标签，普通提交不会触发新版提示。
 
-输出要点：
-- 命中：绝对化用语（王炸、全网最低价）、虚假逼单（最后一天、再不买就下架）、站外导流（加V信xxx）
-- 平台风险：抖音口播 ASR 实时拦截（当场断播风险）；视频号价格类独禁词
-- 改写建议："这是我们店里口碑很好的一款产品，活动期间价格有优惠，活动结束恢复日常售价。更多优惠可以点击直播间小黄车查看。"
-- 结论：高风险，修改后发布
+基于 [fujjx973-eng/content-compliance-review](https://github.com/fujjx973-eng/content-compliance-review/tree/b67f84c81be8ee3a8a56c85f87ce9c3058308ad6) 的五步审核流程、场景矩阵、词库和工具改造，保留原作者的 MIT 许可声明、[修改记录及来源](references/provenance.md)。上游涵盖场景识别、法律底线、违禁词筛查、平台规则和分级报告。品牌版额外核对单品功效及同平台历史经验。仅用于预审参考，不保证平台通过。
 
 ## 许可与致谢
 

@@ -1,4 +1,4 @@
 interface:
   display_name: "黛莱皙多平台审核"
-  short_description: "按单品功效和各平台规则审核千川、腾讯 ADQ、快手磁力金牛素材"
-  default_prompt: "使用 $dinessr-compliance-review 审核黛莱皙素材，分平台给出功效判断、投放风险和可直接使用的改稿。"
+  short_description: "自动匹配单品并按备案功效与各平台规则审核千川、腾讯 ADQ、快手磁力金牛素材"
+  default_prompt: "使用 $dinessr-compliance-review 审核黛莱皙素材，自动匹配单品、逐项核对备案功效并校验覆盖范围，分平台给出功效判断、投放风险和可直接使用的改稿。"

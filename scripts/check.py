@@ -1,4 +1,4 @@
-"""Local evidence retrieval with optional private release check. Output is a precheck, never automatic clearance."""
+"""Local evidence retrieval with optional release check. Output is a precheck, never automatic clearance."""
 import sys, re, json, argparse, hashlib, unicodedata
 from pathlib import Path
 from collections import Counter
@@ -9,14 +9,14 @@ def norm(s):
     return re.sub(r'[\s·（）()【】#-]','',unicodedata.normalize('NFKC',s).lower()).removeprefix('dinessr').removeprefix('黛莱皙').removeprefix('黛莱晳')
 ALIASES={'蜂皇浆水':'苏G妆网备字2024011863','蜂皇浆胶原水':'苏G妆网备字2024011863','胶原抗皱蜂皇浆精华水':'苏G妆网备字2024011863','贵妇胶原乳':'苏G妆网备字2025004782','胶原乳':'苏G妆网备字2025004782'}
 def find(q):
+    from claim_audit import SHORT, Catalog, key
     qn=norm(q)
     if not qn:return []
     exact=[p for p in DB['products'] if norm(p['number'])==qn]
     if exact:return exact
     if qn in ALIASES:return [p for p in DB['products'] if p['number']==ALIASES[qn]]
-    if qn=='胶原水':
-        return [x for x in DB['products'] if '胶原' in x['name'] and x['name'].endswith('精华水')]
-    if qn=='美白面膜':return [p for p in DB['products'] if '美白' in p['name'] and ('面膜' in p['name'] or '面贴膜' in p['name'])]
+    if key(q) in SHORT:
+        return Catalog(DB['products'],ALIASES,claimcheck).candidates(q)
     return sorted([p for p in DB['products'] if qn in norm(p['name'])],key=lambda p:len(p['name']))
 def claimcheck(p,c):
     c=c.strip()
@@ -80,7 +80,8 @@ def main():
     ap.add_argument('--actual-price',help='同条件实际到手金额')
     ap.add_argument('--price-cutoff',action='store_true',help='口播收尾不完整')
     ap.add_argument('--context-only',action='store_true',help='按原顺序查看整片，暂不加载历史检索结果和扫描提示')
-    ap.add_argument('--visual-file',type=Path,help='另轨画面记录，优先使用带时间码的 SRT/VTT')
+    ap.add_argument('--visual-file',type=Path,help='功效初查和复核的另轨画面记录，优先使用带时间码的 SRT/VTT')
+    ap.add_argument('--review',type=Path,help='出结论前校验整片逐行复核 JSON，并对每条实际宣称重新查单品')
     ap.add_argument('--related',nargs='+',help='复核语境后，批量检索同平台历史原因中的不同说法')
     ap.add_argument('--lessons',nargs='*',help='千川历史经验、边界与原文，按编号或主题查询，省略关键词则列全部')
     ap.add_argument('--offline',action='store_true',help='本次跳过联网版本检查')
@@ -91,21 +92,37 @@ def main():
     try: channels=pf.route(a.platform)
     except KeyError as e:ap.error('本地历史仅覆盖三平台的指定范围 '+str(e))
     if a.claims and not a.product:ap.error('功效比对需要单品')
-    if a.claims_only and not a.product:ap.error('仅功效查询需传 --product')
+    has_input = a.text is not None or a.file is not None
+    if a.claims_only and not (a.product or has_input):ap.error('仅功效查询需传单品或素材')
     source_lookup=any([a.rejection,a.video,a.title,a.video_id])
     channel_data=source_lookup or a.experience is not None or bool(a.related) or a.lessons is not None
     if a.lessons is not None and (channels!=['千川'] or a.scene not in (None,'S4','S5')):
         ap.error('历史经验卡仅供千川付费预审，须单独指定 --platform 千川')
-    if a.visual_file and not a.context_only:ap.error('--visual-file 仅供整片阅读，后续分别扫描每条轨道')
-    if a.context_only:
-        if not (a.text or a.file) or any((channel_data,a.section,a.history,a.rule,a.product,a.claims,a.list,a.claims_only,a.spoken_price,a.screen_price,a.actual_price,a.price_cutoff)):
-            ap.error('--context-only 只配合 --file 或 --text 以及可选 --visual-file 独立使用')
+    if (a.visual_file or a.review or a.context_only) and not has_input:
+        ap.error('需传入 --text 或 --file')
+    if (a.context_only or a.review) and any((channel_data,a.section,a.history,a.rule,a.claims,a.list,a.spoken_price,a.screen_price,a.actual_price,a.price_cutoff)):
+        ap.error('整片初读和复核须独立运行，不混入历史或其他查询')
+    if has_input:
         from review_context import timeline,read_track
+        from claim_audit import Catalog,automatic,finalize
         try:
-            track=timeline(read_track(a.file) if a.file else a.text,read_track(a.visual_file) if a.visual_file else '')
+            text=read_track(a.file) if a.file else a.text
+            visual=read_track(a.visual_file) if a.visual_file else ''
+            if not text.strip() or (a.visual_file and not visual.strip()):raise ValueError('素材轨道为空')
+            track=timeline(text,visual)
+            if a.visual_file and len({r['来源'] for r in track}) != 2:raise ValueError('有轨道未读到有效内容')
+            catalog=Catalog(DB['products'],ALIASES,claimcheck)
+            auto=automatic(track,catalog,a.product or '')
+            if a.review:
+                review=json.loads(a.review.read_text(encoding='utf-8-sig'))
+                result=finalize(track,auto,review,catalog)
+                print(json.dumps({'快照检查':freshness(),'功效复核':result},ensure_ascii=False,indent=1))
+                return
+            if a.context_only:
+                print(json.dumps({'整片时间线':track,'功效初查':auto,'快照检查':freshness(),
+                    '说明':'逐段理解完整原片。行号从 1 起。时间接近不代表因果。先看原片，后查历史。'},ensure_ascii=False))
+                return
         except (OSError,ValueError) as e:ap.error(str(e))
-        print(json.dumps({'整片时间线':track,'说明':'逐段理解完整原片。未提供时间码的记录保留原顺序，不能自行推断同步。时间接近不代表因果。'},ensure_ascii=False))
-        return
     if a.related and (not a.platform or source_lookup or a.experience is not None):
         ap.error('--related 需指定目标平台并与其他历史检索分开运行')
     qc_only=any([a.section,a.rule,a.history])
@@ -143,15 +160,14 @@ def main():
         o['去重经验']=lessons(channels,a.experience,a.limit)
     if source_lookup:
         o['历史检索']=pf.lookup(channels,video=a.video,term=a.rejection,title=a.title,vid=a.video_id,version=a.version,limit=a.limit)
-    if a.text or a.file:
+    if has_input:
+        o['功效初查']=auto
         o['语境复核提示']='即使下列检索为空，也须按整片语境独立复核并回看画面。疑似风险与历史提醒分开。'
         from scan_banned_words import scan,load_json_library,strip_captions
-        if a.file and (not a.file.is_file() or a.file.suffix.lower() not in ['.txt','.md','.vtt','.srt']):ap.error('仅支持本地文本或字幕')
-        text=a.text or a.file.read_text(encoding='utf-8-sig')
         from expressions import use_results
         links=use_results(text)
         if links:o['本片使用与结果用语（待核语境）']=links
-        if a.scene not in ('S0','S1','S2'):
+        if not a.claims_only and a.scene not in ('S0','S1','S2'):
             from expressions import inspect
             o['按表达查历史（只作复核线索）']=inspect(text,channels,only_claims=a.claims_only)
             if '千川' in channels and not a.claims_only:
